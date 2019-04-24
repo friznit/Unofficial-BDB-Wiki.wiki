@@ -1,14 +1,11 @@
-* **[Home](Home)**
-* **[FAQ](FAQ)** :question:
-
 ### Launch Vehicles
 - - - -
 * 0.9375m
    * [Scout](Scout)
-   * Vanguard
+   * [Vanguard]Vanguard
 * 1.25m
-   * Diamont
-   * Jupiter-C/Juno I
+   * ~~Diamont~~ To be removed from BDB
+   * [Juno]Jupiter-C/Juno I
    * Mercury-Redstone
    * [Early Rockets](Early-Rockets)
 * 1.5m
