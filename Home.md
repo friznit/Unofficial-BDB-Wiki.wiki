@@ -1,20 +1,21 @@
 ## Background
 Rocket that launched stuff into orbit.  Includes concepts that never flew in real life.
 
-## Variants
+## Stage Information
 
-|Launch Vehicle|BDB Name|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
+|Launch Vehicle|VAB Tags|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
 |---|---|---|---|---|---|---|---|
 |xxx|xxx|xxx|xxx|xxx|xxx|xxx|xxx|
 |xxx|xxx|xxx|xxx|xxx|xxx|<ul><li>Option 1</li><li>Option 2</li></ul>|xxx|
 
 Optional stages in _Italics_
 
-### Variant Numbering
+### Other Variants
 Where appropriate
 
-## Build Guide
-### Payload
+## Basic Build Guide
+From top to bottom
+
 ### Upper Stage
 ### Interstages
 ### First Stage & Boosters
