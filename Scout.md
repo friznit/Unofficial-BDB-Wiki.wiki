@@ -1,1 +1,31 @@
+## Background
 The smallest canon launch vehicle in the inventory, Scout can be a bit tricky to fly. It may be necessary to adjust the maximum thrust for each stage (dependent on payload) to keep it controllable. Additionally, while the second and third stage both have RCS, it is probably advisable to link them to action groups to make sure only the stage currently firing is active.
+
+## Variants
+
+|Launch Vehicle|BDB Name|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
+|---|---|---|---|---|---|---|---|
+|Scout A|Dioscuri/Staara|Algol|   |Castor|Antares|Altair|   |
+
+### Other Variants
+X-2 Antares IIB upgrade
+X-3 Algol IIA upgrade
+A-1 Castor IIA upgrade
+B-1 Altair III upgrade
+D-1 Algol III upgrade
+G 1974 until retirement in 1994
+
+## Build Guide
+### Upper Stage
+Staara-10-LYC or Staara-20-IIA for the Scout B-1 and later variants
+Viklun-3125 Fairing Base
+
+### Interstages
+Staara-31-IIIA
+Viklun 0.625m Decoupler
+Discouri-4 SRM
+Fenris 0.9375m Decoupler
+
+### First Stage & Boosters
+Dioscuri-MGU27 SRB
+4x Dioscuri-AFD1 Control Surfaces
