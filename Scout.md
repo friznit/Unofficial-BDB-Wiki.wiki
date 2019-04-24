@@ -3,9 +3,9 @@ The smallest canon launch vehicle in the inventory, Scout can be a bit tricky to
 
 ## Stage Information
 
-|Launch Vehicle|BDB Name|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
+|Launch Vehicle|VAB Tags|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
 |---|---|---|---|---|---|---|---|
-|Scout A|Dioscuri/Staara|Algol|   |Castor|Antares|Altair|   |
+|Scout A|Scout|Algol|   |Castor|Antares|Altair|   |
 
 ### Other Variants
 * X-2 Antares IIB upgrade
