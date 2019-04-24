@@ -4,8 +4,8 @@ Rocket that launched stuff into orbit.  Includes concepts that never flew in rea
 ## Variants
 Optional stages in _Italics_
 Launch Vehicle|BDB Name|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks
----|---|---|---|---|---|---|---
-xxx|xxx|xxx|xxx|xxx|xxx|xxx|xxx
+|---|---|---|---|---|---|---|---|
+|xxx|xxx|xxx|xxx|xxx|xxx|xxx|xxx|
 
 ### Variant Numbering
 Where appropriate
