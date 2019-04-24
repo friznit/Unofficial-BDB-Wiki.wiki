@@ -12,8 +12,8 @@ Optional stages in _Italics_
 ### Variant Numbering
 Where appropriate
 
-##Build Guide
-#Payload
-#Upper Stage
-#Interstages
-#First Stage & Boosters
+## Build Guide
+### Payload
+### Upper Stage
+### Interstages
+### First Stage & Boosters
