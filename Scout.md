@@ -16,7 +16,7 @@ The smallest canon launch vehicle in the inventory, Scout can be a bit tricky to
 * G 1974 until retirement in 1994
 
 ## Basic Build Guide
-Top to bottom
+From top to bottom
 
 ### Upper Stage
 * Staara-10-LYC or Staara-20-IIA for the Scout B-1 and later variants
