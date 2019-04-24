@@ -7,6 +7,6 @@
 There must be at least 3 dashes separating each header cell.
 The outer pipes (|) are optional
 
-:Launch Vehicle:|:BDB Name:|:First Stage:|:Boosters:|:Second Stage:|:Third Stage:|:Remarks:
+Launch Vehicle|BDB Name|First Stage|Boosters|Second Stage|Third Stage|Remarks
 ---|---|---|---|---|---|---
 xxx|xxx|xxx|xxx|xxx|xxx|xxx
