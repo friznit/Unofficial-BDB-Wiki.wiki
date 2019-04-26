@@ -5,19 +5,19 @@
 
 |Launch Vehicle|VAB Tags|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|
 |---|---|---|---|---|---|---|---|
-|Titan I              | Prometheus        | Prom I         |                     |              |                  |                                      |
-|Titan II             | Prometheus II     | Prom II        |                     |              |                  |                                       |
-| Titan II GLV         | Prometheus II Leo | Prom II        |                     | LR-91        |                  | Leo                                   |
-| Titan 23G            | Prometheus II     | LR-87          |                     | LR-91        | Star 37 / 37S    | Bossart 1.875m Fairing                |
-| Titan 34D            | Prometheus III    | Prom 3B-1      | 2x UA1206           | Prom 3B-2    | Prom-T / IUS     |                                       |
-| Titan IIIB           | Prometheus III    | Prom 23B/33B   |                     | Prom 3A-2    | Belle D          | Titan 23B Agena; 33B Agena in Fairing |
-| Titan IIIC           | Prometheus III    | Prom 3A-1      | 2x Prom-III-5       | Prom 3A-2    | Prom-T           |                                       |
-| Titan IIID           | Prometheus III    | Prom 3A-1      | 2x Prom-III-5       | Prom 3A-2    | None             |                                       |
-| Titan IIIE           | Prometheus III    | Prom 3A-1      | 2x Prom-III-5       | Prom 3A-2    | Inon D-1T        | Optional Star 37 Fifth Stage          |
-| Titan III Commercial | Prometheus        |                |                     |              |                  |                                       |
-| Titan IV             | Prometheus IV     | Prom IV        |                     | Inon T       | IUS              |                                       |
-| Titan IVA            | Prometheus IV     | Prom IV        | 2x Prom-III-7       | Inon T       |                  | SRB Stage 0                           |
-| Titan IVB            | Prometheus IV     | Prom IV        | 2x Prom SRBU        | Inon T       |                  | SRB Stage 0                           |
+|Titan I              | Prometheus        | Prom I         |                     |              |                  | |Titan II             | Prometheus II     | Prom II        |                     |              |                  |
+|Titan II GLV         | Prometheus II Leo | Prom II        |                     | LR-91        |                  |
+|Titan 23B            | Prometheus III    | Prom 23B       |                     | Prom 3A-2    | Belle D          |
+|Titan 23G            | Prometheus II     | LR-87          |                     | LR-91        | Star 37 / 37S    |
+|Titan 33B            | Prometheus III    | Prom 33B       |                     | Prom 3A-2    | Belle D (Fairing)|
+|Titan 34D            | Prometheus III    | Prom 3B-1      | 2x UA1206           | Prom 3B-2    | Prom-T / IUS     |
+|Titan IIIC           | Prometheus III    | Prom 3A-1      | 2x Prom-III-5       | Prom 3A-2    | Prom-T           |
+|Titan IIID           | Prometheus III    | Prom 3A-1      | 2x Prom-III-5       | Prom 3A-2    | None             |
+|Titan IIIE           | Prometheus III    | Prom 3A-1      | 2x Prom-III-5       | Prom 3A-2    | Inon D-1T+_Star37_|
+|Titan III Commercial | Prometheus        |                |                     |              |                  |
+| Titan IV             | Prometheus IV     | Prom IV       |                     | Inon T       | _IUS_            |
+| Titan IVA            | Prometheus IV     | Prom IV        | 2x Prom-III-7       | Inon T      |                  |
+| Titan IVB            | Prometheus IV     | Prom IV        | 2x Prom SRBU        | Inon T      |                  |
 
 Optional stages in _Italics_
 
