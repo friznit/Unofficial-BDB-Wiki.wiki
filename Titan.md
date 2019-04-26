@@ -4,7 +4,7 @@
 ## Stage Information
 
 |Launch Vehicle|VAB Tags|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|
-|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 |Titan I              | Prometheus        | Prom I         |                     |              |                  | |Titan II             | Prometheus II     | Prom II        |                     |              |                  |
 |Titan II GLV         | Prometheus II Leo | Prom II        |                     | LR-91        |                  |
 |Titan 23B            | Prometheus III    | Prom 23B       |                     | Prom 3A-2    | Belle D          |
@@ -15,9 +15,9 @@
 |Titan IIID           | Prometheus III    | Prom 3A-1      | 2x Prom-III-5       | Prom 3A-2    | None             |
 |Titan IIIE           | Prometheus III    | Prom 3A-1      | 2x Prom-III-5       | Prom 3A-2    | Inon D-1T+_Star37_|
 |Titan III Commercial | Prometheus        |                |                     |              |                  |
-| Titan IV             | Prometheus IV     | Prom IV       |                     | Inon T       | _IUS_            |
-| Titan IVA            | Prometheus IV     | Prom IV        | 2x Prom-III-7       | Inon T      |                  |
-| Titan IVB            | Prometheus IV     | Prom IV        | 2x Prom SRBU        | Inon T      |                  |
+| Titan IV            | Prometheus IV     | Prom IV        |                     | Inon T       | _IUS_            |
+| Titan IVA           | Prometheus IV     | Prom IV        | 2x Prom-III-7       | Inon T       |                  |
+| Titan IVB           | Prometheus IV     | Prom IV        | 2x Prom SRBU        | Inon T       |                  |
 
 Optional stages in _Italics_
 
