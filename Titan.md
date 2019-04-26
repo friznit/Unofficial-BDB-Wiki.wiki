@@ -11,13 +11,13 @@
 |Titan 23G            | Prometheus II     | LR-87          |                     | LR-91        | Star 37 / 37S    |
 |Titan 33B            | Prometheus III    | Prom 33B       |                     | Prom 3A-2    | Belle D (Fairing)|
 |Titan 34D            | Prometheus III    | Prom 3B-1      | 2x UA1206           | Prom 3B-2    | Prom-T / IUS     |
-|Titan IIIC           | Prometheus III    | Prom 3A-1      | 2x Prom-III-5       | Prom 3A-2    | Prom-T           |
-|Titan IIID           | Prometheus III    | Prom 3A-1      | 2x Prom-III-5       | Prom 3A-2    | None             |
-|Titan IIIE           | Prometheus III    | Prom 3A-1      | 2x Prom-III-5       | Prom 3A-2    | Inon D-1T+_Star37_|
-|Titan III Commercial | Prometheus        |                |                     |              |                  |
+|Titan IIIC           | Prometheus III    | Prom 3A-1      | 2x UA1205           | Prom 3A-2    | Prom-T           |
+|Titan IIID           | Prometheus III    | Prom 3A-1      | 2x UA1205           | Prom 3A-2    | None             |
+|Titan IIIE           | Prometheus III    | Prom 3A-1      | 2x UA1205           | Prom 3A-2    | Inon D-1T+_Star37_|
+|Titan III Commercial | Prometheus III    |                |                     |              |                  |
 | Titan IV            | Prometheus IV     | Prom IV        |                     | Inon T       | _IUS_            |
-| Titan IVA           | Prometheus IV     | Prom IV        | 2x Prom-III-7       | Inon T       |                  |
-| Titan IVB           | Prometheus IV     | Prom IV        | 2x Prom SRBU        | Inon T       |                  |
+| Titan IVA           | Prometheus IV     | Prom IV        | 2x UA1207           | Inon T       |                  |
+| Titan IVB           | Prometheus IV     | Prom IV        | 2x SRBU             | Inon T       |                  |
 
 Optional stages in _Italics_
 
@@ -28,5 +28,13 @@ Where appropriate
 From top to bottom
 
 ### Upper Stage
+Belle D
+Inon D-1T
+IUS
+
 ### Interstages
+Prometheus-T Interstage
+Prometheus 3A-2
+Prometheus 3B-2
+
 ### First Stage & Boosters
