@@ -3,9 +3,9 @@
 
 ## Stage Information
 
-|Launch Vehicle|VAB Tags|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
+|Launch Vehicle|VAB Tags|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|
 |---|---|---|---|---|---|---|---|
-|Titan I              | Prometheus        | Prom I         |                     |              |                  |                                       |
+|Titan I              | Prometheus        | Prom I         |                     |              |                  |                                      |
 |Titan II             | Prometheus II     | Prom II        |                     |              |                  |                                       |
 | Titan II GLV         | Prometheus II Leo | Prom II        |                     | LR-91        |                  | Leo                                   |
 | Titan 23G            | Prometheus II     | LR-87          |                     | LR-91        | Star 37 / 37S    | Bossart 1.875m Fairing                |
