@@ -1,3 +1,12 @@
+## Background
+Rocket that launched stuff into orbit.  Includes concepts that never flew in real life.
+
+## Stage Information
+
+|Launch Vehicle|VAB Tags|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
+|---|---|---|---|---|---|---|---|
+|xxx|xxx|xxx|xxx|xxx|xxx|xxx|xxx|
+|xxx|xxx|xxx|xxx|xxx|xxx|<ul><li>Option 1</li><li>Option 2</li></ul>|xxx|
 | 1959-1965    | Titan I              | Prometheus        | Prom I         |                     |              |                  |                                       |
 | 1962-2003    | Titan II             | Prometheus II     | Prom II        |                     |              |                  |                                       |
 | 1964-1966    | Titan II GLV         | Prometheus II Leo | Prom II        |                     | LR-91        |                  | Leo                                   |
@@ -12,3 +21,15 @@
 | 1989-2005    | Titan IV             | Prometheus IV     | Prom IV        |                     | Inon T       | IUS              |                                       |
 |              | Titan IVA            | Prometheus IV     | Prom IV        | 2x Prom-III-7       | Inon T       |                  | SRB Stage 0                           |
 |              | Titan IVB            | Prometheus IV     | Prom IV        | 2x Prom SRBU        | Inon T       |                  | SRB Stage 0                           |
+
+Optional stages in _Italics_
+
+### Other Variants
+Where appropriate
+
+## Basic Build Guide
+From top to bottom
+
+### Upper Stage
+### Interstages
+### First Stage & Boosters
