@@ -28,13 +28,13 @@ Where appropriate
 From top to bottom
 
 ### Upper Stage
-Belle D
-Inon D-1T
-IUS
+* Belle D
+* Inon D-1T
+* IUS
 
 ### Interstages
-Prometheus-T Interstage
-Prometheus 3A-2
-Prometheus 3B-2
+* Prometheus-T Interstage
+* Prometheus 3A-2
+* Prometheus 3B-2
 
 ### First Stage & Boosters
