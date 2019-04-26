@@ -4,10 +4,10 @@
    * [Scout](Scout)
    * [Vanguard](Vanguard)
 * 1.25m
-   * [Juno I](Jupiter-C/Juno-I)
+   * [Juno I](Juno-I)
    * [Redstone](Redstone)
 * 1.5m
-   * [Juno II](Jupiter/Juno-II)
+   * [Juno II](Juno-II)
    * [MX/Minotaur/Athena](MX)
    * [Thor](Thor)
    * [Delta](Delta)
