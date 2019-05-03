@@ -10,7 +10,7 @@ Tags: Muo, Inon
 ## Stage Information
 
 |Launch Vehicle|Boosters|Second Stage|Remarks|
-|---|---|---|---|---|---|---|
+|---|---|---|---|
 | Atlas V 4xx | 0-3x AJ-60A | Inon V | 2.5m Interstage & Fairing on Centaur  |
 | Atlas V 5xx | 0-5x AJ-60A | Inon V | Centaur inside 3.5m Fairing           |
 | Atlas V Heavy|
