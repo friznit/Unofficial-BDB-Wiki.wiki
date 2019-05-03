@@ -5,9 +5,9 @@ Tags: Viklun
 
 ## Stage Information
 
-|Launch Vehicle|First Stage|Second Stage|Third Stage|Remarks|
-|---|---|---|---|---|
-|Vanguard|Viklun||Alpha|Staara-20-II-A SRM||
+|Launch Vehicle|First Stage|Second Stage|Remarks|
+|---|---|---|---|
+|Viklun|Alpha|Staara-20-II-A SRM||
 
 ## Basic Build Guide
 From top to bottom
