@@ -34,6 +34,7 @@ There are three generations of engine pairs with switchable models, and five gen
 ### Upper Stages
 * Belle D
 * Inon D-1T
+* Inon T
 * IUS
 
 ### Interstages
