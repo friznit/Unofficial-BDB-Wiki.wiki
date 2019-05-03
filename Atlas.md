@@ -1,5 +1,5 @@
 ## Background
-Rocket that launched stuff into orbit.  Includes concepts that never flew in real life.
+Atlas D derived variants have a unique stage and a half design. As a rough guide, jettison the booster stage at 2.5 to 3Gs or with 30 seconds of fuel remaining.  Burn time will extend to about 2 minutes at around 1G.  Refer to Atlas payload performance graphs for specifics.
 
 Tags: Bossart, Muo, Belle, Inon
 
@@ -28,11 +28,12 @@ Tags: Bossart, Muo, Belle, Inon
 | Atlas V 5xx          |                | Inon V       | Centaur inside 3.5m Fairing |
 | Atlas-Vega           | LV3-C          | Vejur        | Optional JPL6K 3rd stage    |
 
-### Other Variants
-Where appropriate
-
 ## Basic Build Guide
-From top to bottom
+All stage and a half designs are built from a common set of parts. The large fuel tank is the Base(B) with an adapter tank and single MUO-105 "Vulture" sustainer engine.  The booster fairing fits twin booster engines. Two "Crow" verniers go on the flat spot on side of the tank.  On top of the Base goes various combinations of Medium(M), Small(S) and Tapered(T) tanks.  Refer to the table above for details.
+
+The booster engines have two upgrades representing the LR79-5, LR79-7 and RS56-OBA.  Starting with Atlas III the stage and a half section is replaced by the single part RD-180 engine. The model of the RD-180 can be switched to fit either Atlas III or Atlas V.
+
+For second stages, Belle (Agena) sees heavy use in the early days, while Inon (Centaur) is continuously upgraded alongside Atlas. Atlas-Centaur is a capable platform for moderate geostationary and interplanetary payloads.
 
 ### Upper Stage
 ### Interstages
