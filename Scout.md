@@ -5,7 +5,7 @@ Tags: Scout
 
 ## Stage Information
 
-|Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
+|Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|Remarks|
 |---|---|---|---|---|---|---|
 |Scout A|Algol|   |Castor|Antares|Altair|   |
 
