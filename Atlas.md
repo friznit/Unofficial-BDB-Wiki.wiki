@@ -8,9 +8,9 @@ Tags: Bossart, Belle, Inon, Vega
 |Launch Vehicle|First Stage & Booster|Second Stage|Remarks|
 |---|---|---|---|
 | Atlas-Able           | BMT LR79-5            | Alpha        |                  |
-| Atlas-Agena LV-3A    | BMT LR79-5            | Belle        | Belle A or B     |
+| Atlas-Agena LV-3A    | BMT LR79-5            | Belle A/B    |                  |
 | Atlas-Mercury LV-3B  | BMS LR79-5            | Hermes       |                  |
-| Atlas-Centaur LV-3C  | BMS LR79-5            | Inon D       | Inon A , B, C, D |
+| Atlas-Centaur LV-3C  | BMS LR79-5            | Inon A/B/C/D |                  |
 | Atlas-Vega           | BMS LR79-5            | Vejur        | Optional JPL6K 3rd stage|
 | Atlas SLV-3A         | BMST LR79-7           | Belle D      |                  |
 | Atlas SLV-3B         | BMMT LR79-7           | Belle D      |                  |
