@@ -1,11 +1,13 @@
 ## Background
 Vanguard rockets were used by Project Vanguard from 1957 to 1959. Of the eleven Vanguard rockets which the project attempted to launch, three successfully placed satellites into orbit.  Vanguard 1 and its third stage remain in orbit as the oldest man-made artifacts in space. Vanguard SLV-4 successfully launched the first weather satellite, Vanguard 2, in 1959.
 
+Tags: Viklun
+
 ## Stage Information
 
-|Launch Vehicle|VAB Tags|First Stage|Second Stage|Third Stage|Remarks|
-|---|---|---|---|---|---|
-|Vanguard|Viklun|Viklun||Alpha|Staara-20-II-A SRM||
+|Launch Vehicle|First Stage|Second Stage|Third Stage|Remarks|
+|---|---|---|---|---|
+|Vanguard|Viklun||Alpha|Staara-20-II-A SRM||
 
 ## Basic Build Guide
 From top to bottom
