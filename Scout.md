@@ -1,11 +1,13 @@
 ## Background
 The smallest canon launch vehicle in the inventory, Scout can be a bit tricky to fly. It may be necessary to adjust the maximum thrust for each stage (dependent on payload) to keep it controllable. Additionally, while the second and third stage both have RCS, it is probably advisable to link them to action groups to make sure only the stage currently firing is active.
 
+Tags: Scout
+
 ## Stage Information
 
-|Launch Vehicle|VAB Tags|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
-|---|---|---|---|---|---|---|---|
-|Scout A|Scout|Algol|   |Castor|Antares|Altair|   |
+|Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
+|---|---|---|---|---|---|---|
+|Scout A|Algol|   |Castor|Antares|Altair|   |
 
 ### Other Variants
 * X-2 Antares IIB upgrade
