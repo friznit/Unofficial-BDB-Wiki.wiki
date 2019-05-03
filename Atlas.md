@@ -25,19 +25,20 @@ Tags: Bossart, Belle, Inon, Vega
 | Atlas IIAS           | BMMM RS56-OBA         | Inon II      | 4x Dioscuri Perseir SRB |
 | Atlas IIIA           | BMMMM RD-180          | Inon II      | Single Engine Centaur |
 | Atlas IIIB           | BMMMM RD-180          | Inon V       | Dual Engine Centaur   |
-| Atlas V 4xx          |                | Inon V       | 2.5m Interstage & Fairing above Centaur |
-| Atlas V 5xx          |                | Inon V       | Centaur inside 3.5m Fairing |
-
 
 ## Basic Build Guide
-All stage and a half designs are built from a common set of parts. The large fuel tank is the Base(B) with an adapter tank and single MUO-105 "Vulture" sustainer engine.  The booster fairing fits twin booster engines. Two "Crow" verniers go on the flat spot on side of the tank.  On top of the Base goes various combinations of Medium(M), Small(S) and Tapered(T) tanks.  Refer to the table above for details.
 
-The booster engines have two upgrades representing the LR79-5, LR79-7 and RS56-OBA.  Starting with Atlas III the stage and a half section is replaced by the single part RD-180 engine. The model of the RD-180 can be switched to fit either Atlas III or Atlas V.
-
-For second stages, Belle (Agena) sees heavy use in the early days, while Inon (Centaur) is continuously upgraded alongside Atlas. Atlas-Centaur is a capable platform for moderate geostationary and interplanetary payloads.
+### Upper Stages
+Belle (Agena) sees heavy use in the early days, while Inon (Centaur) is continuously upgraded alongside Atlas. Atlas-Centaur is a capable platform for moderate geostationary and interplanetary payloads.
 
 Atlas-Vega is an Atlas LV3-C with a Vega second stage powered by a Vanguard first stage engine. In the three stage variant, a JPL 6K stage taken from Juno IV (Chryslus) can be added.  Vega is a drop in replacement for Centaur and uses the same interstage and fairing base under the avionics Unit, just like Centaur. The 6K stage has an angled tank, engine and 4x Micro RCS booms.
 
-### Upper Stage
-### Interstages
+* Alpha
+* Belle
+* Inon
+* Vejur
+
 ### First Stage & Boosters
+All stage and a half designs are built from a common set of parts. The large fuel tank is the Base(B) with an adapter tank and single sustainer engine.  The booster fairing fits twin booster engines. Two "Crow" verniers go on the flat spot on side of the tank.  On top of the Base goes various combinations of Medium(M), Small(S) and Tapered(T) tanks.  Refer to the table above for details.
+
+The booster engines have two upgrades representing the LR79-5, LR79-7 and RS56-OBA.  Starting with Atlas III the stage and a half section is replaced by the single part RD-180 engine. The model of the RD-180 can be switched to fit either Atlas III or Atlas V.
