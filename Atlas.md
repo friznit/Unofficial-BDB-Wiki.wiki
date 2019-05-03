@@ -5,7 +5,7 @@ Tags: Bossart, Muo, Belle, Inon
 
 ## Stage Information
 
-|Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|Remarks|
+|Launch Vehicle|First Stage|xxx|Second Stage|Third Stage|Fourth Stage|Remarks|
 |---|---|---|---|---|---|---|
 | Atlas-Able           | BMT            |              | Alpha        |                  | AJ10-101                              |
 | Atlas-Agena LV-3A    | BMT            |                     | Belle        |                  | Belle A or B                          |
