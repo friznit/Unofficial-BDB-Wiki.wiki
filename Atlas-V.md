@@ -3,17 +3,16 @@ The need to replace the aging ICBM based launch vehicles brought together the Ti
 
 Atlas V versions are referred to by a 3 digit number. The first digit is the fairing size, 4 for 2.5m and 5 for 3.5m (4m and 5m in real life). The second digit is the number of boosters, 0-5. The third digit is the number of engines on the Centaur, typically 1. An Atlas V 551 would be a 3.5m fairing, 5 AJ-60A's, and a single engine Centaur.
 
-The Atlas V Heavy launch vehicle is also available, using three Common Core Boosters strapped together.
-
 Tags: Muo, Inon
 
 ## Stage Information
 
 |Launch Vehicle|Boosters|Second Stage|Remarks|
 |---|---|---|---|
-| Atlas V 4xx | 0-3x AJ-60A | Inon V | 2.5m Interstage & Fairing on Centaur  |
-| Atlas V 5xx | 0-5x AJ-60A | Inon V | Centaur inside 3.5m Fairing           |
-| Atlas V Heavy|
+| Atlas V 4x1 | 0-3x AJ-60A | Inon V SEC | 2.5m Interstage & Fairing on Centaur  |
+| Atlas V 5x1 | 0-5x AJ-60A | Inon V SEC | Single Engine Centaur inside 3.5m Fairing |
+| Atlas V 552 | 5x AJ-60A   | Inon V DEC | Dual Engine Centaur                   |
+| Atlas V Heavy| 2x CCB     | Inon V DEC | |
 
 ### Other Variants
 Where appropriate
@@ -26,8 +25,10 @@ The 400 and 500 series typically use a Single Engine Centaur V (Common Centaur) 
 * Centaur V (Common Centaur)
 
 ### First Stage & Boosters
-The Common Core Booster consists of four parts. The upper and lower tanks and the engine. The RD-180 engine has multiple meshes. The 2.5 meter with pipe is used on Atlas V. 6 Star-5F retro motors should be placed on the intertank, aligning the nozzles with the shrouds modelled into the lower core tank.
+The Common Core Booster (CCB) consists of four parts. The upper and lower tanks and the engine. The RD-180 engine has multiple meshes. The 2.5 meter with pipe is used on Atlas V. 6 Star-5F retro motors should be placed on the intertank, aligning the nozzles with the shrouds modelled into the lower core tank.
 
 There are five AJ-60A mounting positions around the base of the core. Align the bottom pin on the booster with the holes on the core. Due to the asymmetric layout of the boosters they should be place either singly or in pairs using mirror symmetry mode. Holding down the shift key will allow finer placement using angle snap.
 
 To minimise the destablising effect of the asymmetric layout, the core should be rotated so the side with the most boosters is on top when in flight.
+
+The Atlas V Heavy consists of three Common Core Boosters strapped together with a Dual Engine Centaur second stage under a 3.5m fairing
