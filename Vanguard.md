@@ -3,9 +3,9 @@ Vanguard rockets were used by Project Vanguard from 1957 to 1959. Of the eleven 
 
 ## Stage Information
 
-|Launch Vehicle|VAB Tags|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
-|---|---|---|---|---|---|---|---|
-|Vanguard|Viklun|Viklun||Alpha|Staara-20-II-A SRM|||
+|Launch Vehicle|VAB Tags|First Stage|Second Stage|Third Stage|Remarks|
+|---|---|---|---|---|---|
+|Vanguard|Viklun|Viklun||Alpha|Staara-20-II-A SRM||
 
 ## Basic Build Guide
 From top to bottom
