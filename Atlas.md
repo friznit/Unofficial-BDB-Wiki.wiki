@@ -1,7 +1,7 @@
 ## Background
 Atlas D derived variants have a unique stage and a half design. As a rough guide, jettison the booster stage at 2.5 to 3Gs or with 30 seconds of fuel remaining.  Burn time will extend to about 2 minutes at around 1G.  Refer to Atlas payload performance graphs for specifics.
 
-Tags: Bossart, Muo, Belle, Inon, Vega
+Tags: Bossart, Belle, Inon, Vega
 
 ## Stage Information
 
