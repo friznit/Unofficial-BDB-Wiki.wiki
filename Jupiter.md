@@ -16,13 +16,11 @@ From top to bottom
 
 ### Upper Stages
 * Vicenza
-
-* Chryslus-320 fuel tank
-* Chryslus-6K Seeker liquid engine
-
-* Fenris-625 stacker decoupler
-* Chryslus-700 long fuel tank
-* Chryslus-45K Hunter liquid engine
++ Chryslus-320 fuel tank
++ Chryslus-6K Seeker liquid engine
+- Fenris-625 stacker decoupler
+- Chryslus-700 long fuel tank
+- Chryslus-45K Hunter liquid engine
 
 ### First Stage
 * Chryslus-5SA structual adapter
