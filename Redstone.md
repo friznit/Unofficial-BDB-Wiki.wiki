@@ -9,7 +9,7 @@ Tags: Etoh
 |---|---|---|---|
 |Jupiter-A|Etoh-1400|Vincenza||
 |Juno 1|Etoh-1400+Etoh-400||Explorer 1 payload|
-|Mercury-Redstone|Etoh-1400+Etoh400||Hermes Crew Capsule| 
+|Mercury-Redstone|Etoh-1400+Etoh-400||Hermes Crew Capsule| 
 
 ## Basic Build Guide
 From top to bottom
