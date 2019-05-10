@@ -10,10 +10,11 @@ Tags: mx, minotaur, athena
 ## Stage Information
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|Remarks|
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 |Peacekeeper/Mx|SR-118|SR-119|SR-120|Paxus Post Boost Vehicle|Black paint|
 |Minotaur|SR-118|SR-119|SR-120|Pulgasari Guidance & Control Assembly|White paint|
-|Athena||||Minerva Post Boost Vehicle|
+|Athena I|Castor 120|Castor 30||Minerva Orbit Adjust Module||
+|Athena II|Castor 120|Castor 120|Castor 30|Minerva Orbit Adjust Module||
 
 ## Basic Build Guide
 There are 4 primary engines that are combined to make the two core stacks plus alternates. They are the dual role SR-118/Castor 120, SR-119, SR-120 and Castor 30. There is also a Castor 30XL, a related motor that is not used in the canon build for any of these rockets.
@@ -22,6 +23,4 @@ Peacekeeper, Minotaur and Athena each have a unique control unit that mounts bel
 
 The Minotaur GCA has a hollow interior that can mount parts up to 0.9375m wide, such as a Star 48 or Super HAPS. There are two interior node positions, recessed and flush mount, and the variable height interstage part adds up to 0.8 meters of vertical space.
 
-### Upper Stage
-
-### First Stage & Boosters
+The Athena first stage Castor 120 is a civilian variant of the MX missile's SR-118.  The Castor 120's are tailored to the mission, so the engine thrust slider should be set for an appropriate acceleration on the first stage and on the Athena II second stage. The Castor 30 stage uses a bell type thrust curve, with low initial thrust not reaching 100% until half fuel, then falling off again. The net effect is a slow buildup of acceleration for the first half of the burn and somewhat steady acceleration the second half.
