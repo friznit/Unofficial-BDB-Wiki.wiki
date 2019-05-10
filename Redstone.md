@@ -13,7 +13,7 @@ Tags: Etoh
 ## Basic Build Guide
 From top to bottom
 
-<Insert image from existing wiki>
+_Insert image from existing wiki_
 
 ### Upper Stage
 * Vicenza (Jupiter-A)
