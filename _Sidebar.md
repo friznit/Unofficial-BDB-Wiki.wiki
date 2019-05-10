@@ -6,7 +6,7 @@
 * 1.25m
    * [Redstone/Juno I](Redstone)
 * 1.5m
-   * [Jupter/Juno II-IV](Jupiter)
+   * [Jupiter/Juno II-IV](Jupiter)
    * [MX/Minotaur/Athena](MX)
    * [Thor](Thor)
    * [Delta](Delta)
