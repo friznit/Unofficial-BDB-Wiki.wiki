@@ -14,11 +14,14 @@ From top to bottom
 
 ### Upper Stage
 * Staara-20-II-A SRM
-* 2x Brun-60 liquid fuel tanks
-* Brun-12 Alpha engine
+* HLR-VD03 0.3125m stack seperator
+* Viklun-3125 fairing
+* Viklun-60 liquid fuel tank
+* Viklun-12 Alpha engine
 
 ### First Stage & Boosters
-* Brun-625 decoupler
-* Brun-40 adapter
-* Brun-800 liquid fuel tank
-* Brun-50 Viking engine
+* Viklun-625 decoupler
+* Viklun-40 adapter
+* Viklun-800 liquid fuel tank
+* 4x Fenris-TF aerodynamic fins
+* Viklun-50 Viking engine
