@@ -4,8 +4,7 @@
    * [Scout](Scout)
    * [Vanguard](Vanguard)
 * 1.25m
-   * [Juno I](Juno-I)
-   * [Redstone](Redstone)
+   * [Redstone/Juno I](Redstone)
 * 1.5m
    * [Juno II](Juno-II)
    * [MX/Minotaur/Athena](MX)
