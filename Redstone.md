@@ -5,9 +5,11 @@ Tags: Etoh
 
 ## Stage Information
 
-|Launch Vehicle|First Stage|Second Stage|Remarks|
+|Launch Vehicle|First Stage|Second Stage|Third Stage|
 |---|---|---|---|
 |Jupiter-A|Etoh-1400|Vincenza||
+|Jupiter-C|Etoh-1400+Chryslus-320|||
+|Jupiter Satevis|Etoh-1400|Staar-31-III|Staara-10-LYC|
 |Juno 1|Etoh-1400+Etoh-400||Explorer 1 payload|
 |Mercury-Redstone|Etoh-1400+Etoh-400||Hermes Crew Capsule| 
 
