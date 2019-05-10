@@ -1,9 +1,7 @@
 ## Background
-Peacekeeper is a very high thrust rocket that will flip if not flown properly. Pitch over should begin right away after launch, ending at 65-75 degrees before hitting mach 1 at around 3000 metres and then following the prograde marker, keeping the angle of attack at a minimum. The second stage should be hot-staged at first stage burnout. Once above 25000 metres deviation from prograde should be safe. If a coast will be used before third stage ignition, the vessel should be returned to prograde again or it will tumble while still in the atmosphere.
+Peacekeeper is a very high thrust rocket that will flip if not flown properly. Pitch over immediately after launch, ending at 65-75 degrees before hitting mach 1 at around 3000 metres and then following the prograde marker, keeping the angle of attack at a minimum. Hot-stag the second stage at first stage burnout. Once above 25000 metres, deviation from prograde should be safe but return to prograde during the coast phase to avoid tumbling while still in the atmosphere.
 
-Athena's Castor 120 first stage is derived from the Peacekeeper SR-118 first stage, with the significant difference being the thrust, so the same part is used for both engines. When used on Athena the thrust slider should be set to 75% or so to reduce dynamic pressure loads and permit more steering during ascent.
-
-All of these rockets require RCS turned on for roll control. It is advisable to start with the RCS of your payload disabled so it is not being used during ascent.
+Athena first stage thrust slider should be set to 75% or so to reduce dynamic pressure loads and permit more steering during ascent.  All rockets require RCS turned on for roll control. It is advisable to start with the RCS of your payload disabled so it is not used during ascent.
 
 Tags: mx, minotaur, athena
 
@@ -15,6 +13,7 @@ Tags: mx, minotaur, athena
 |Minotaur|SR-118|SR-119|SR-120|Pulgasari Guidance & Control Assembly|White paint|
 |Athena I|Castor 120|Castor 30||Minerva Orbit Adjust Module||
 |Athena II|Castor 120|Castor 120|Castor 30|Minerva Orbit Adjust Module||
+Athena's Castor 120 first stage is derived from the Peacekeeper SR-118 first stage so the same part is used for both engines.
 
 ## Basic Build Guide
 There are 4 primary engines that are combined to make the two core stacks plus alternates. They are the dual role SR-118/Castor 120, SR-119, SR-120 and Castor 30. There is also a Castor 30XL, a related motor that is not used in the canon build for any of these rockets.
