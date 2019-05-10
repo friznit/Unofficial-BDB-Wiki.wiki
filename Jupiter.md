@@ -5,17 +5,30 @@ Tags: Chryslus
 
 ## Stage Information
 
-|Launch Vehicle|First Stage|Second Stage|Remarks|
-|---|---|---|---|
-|Jupiter-A|Etoh-1400|Vincenza||
-|Juno 1|Etoh-1400+Etoh-400||Explorer 1 payload|
-|Mercury-Redstone|Etoh-1400+Etoh-400||Hermes Crew Capsule| 
+|Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|
+|---|---|---|---|---|
+|Juno II|Chryslus-3DS Polaris|Vincenza|||
+|Juno IVA|Chryslus-3DS Polaris|Chryslus-6K Seeker|Vincenza||
+|Juno IVB|Chryslus-3DS Polaris|Chryslus-45K Hunter|Chryslus-6K Seeker|Vincenza|
 
 ## Basic Build Guide
 From top to bottom
 
-_Insert image from existing wiki_
+### Upper Stages
+* Vicenza
 
-### Upper Stage
-* Vicenza (Jupiter-A)
-* Hermes Spacecraft (Jupiter-C MRLV)
+* Chryslus-320 fuel tank
+* Chryslus-6K Seeker liquid engine
+
+* Fenris-625 stacker decoupler
+* Chryslus-700 long fuel tank
+* Chryslus-45K Hunter liquid engine
+
+### First Stage
+* Chryslus-5SA structual adapter
+* Chryslus-700 short fuel tank
+* Chryslus-1200 fuel tank
+* Chryslus engine fairing
+* 1x Chryslus-EE5 Rhesus Vernier Engine side attached
+* Chryslus-3DS Polaris engine
+* _Optional:_ 2/4x Dioscuri-1 Solid Rocket Boosters
