@@ -1,5 +1,5 @@
  ## Background
-
+Juno II was derived from the Jupiter missile and used as a launch vehicle in the 1950's and 60's for Pioneer and Explorer satellites.  Designed to fill the same role as the Thor, it had a similar performance and payload capacity.  It used the same Sergeant (Vicenza) upper stage as Juno I, though sometimes ommitting the fourth stage to allow for extra payload.
 
 Tags: Chryslus
 
