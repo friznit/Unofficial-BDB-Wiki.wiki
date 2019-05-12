@@ -11,7 +11,7 @@ Outside of the Saturn family, the Titan IV is one of the heaviest launch vehicle
 * Prometheus-II-875 Stack decoupler
 * Prometheus-IV-2800 Liquid fuel tank
 * Prometheus-IV-3300 Liquid fuel tank
-* Prometheus-IV LR87-11A "Astreous" Liquid engine
+* Prometheus-IV LR87-605 "Astreous" Liquid engine
 ### Boosters (Stage 0)
 * 2x Prometheus-III-7 (Titan IVA)
 * 2x Prometheus-IV SRBU (Titan IVB)
