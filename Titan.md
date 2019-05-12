@@ -37,8 +37,4 @@ Titan III is a combination of Titan II and Titan IV parts. Other than Titan I's 
 * Inon D-1T
 * Inon T
 * IUS
-
-### Interstages
-* Prometheus-T Interstage
-* Prometheus 3A-2
-* Prometheus 3B-2
+* Titan-T Transtage
