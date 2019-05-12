@@ -1,6 +1,6 @@
 Titan II(23)G (or Titan 23G) was a re-purposed Titan II ICBM. It was a medium-lift launch vehicle that carried payloads for USAF, NASA and NOAA including the famous manned Gemini Launch Vehicle.  Titan 23B was a Titan II with an Agena D third stage.  Modified Titan II SLVs were launched from Vandenberg Air Force Base up until 2003.  BDB Titan II parts have switchable subtypes and paint jobs to match the different variants.
 
-### Third Stage
+### Upper Stages
 * Staara-37 optional for Prometheus 23G
 * Agena D for Prometheus 23B
 * Gemini capsule for Prometheus II GLV
