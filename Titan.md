@@ -7,14 +7,13 @@ Tags: Prometheus I, Prometheus II, Prometheus III, Prometheus IV
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
-|Titan I              | Prom I         |                     |              |                  | 
-|Titan II             | Prom II        |                     |              |                  |
-|Titan 23B            | Prom 23B       |                     | Prom 3A-2    | Belle D          |
-|Titan 23G            | LR-87          |                     | LR-91        | Star 37 / 37S    |
-|Titan 33B            | Prom 33B       |                     | Prom 3A-2    | Belle D (Fairing)|
-|Titan IIIC           | Prom 3A-1      | 2x UA1205           | Prom 3A-2    | Prom-T           |
-|Titan IIID           | Prom 3A-1      | 2x UA1205           | Prom 3A-2    | None             |
-|Titan IIIE           | Prom 3A-1      | 2x UA1205           | Prom 3A-2    | Inon D-1T+_Star37_|
+|Titan I              | LR-87-548      |                     |              |                  | 
+|Titan II(23)G        | LR-87-548      |                     | LR-91        | _Staara 37 / 37S_|
+|Titan 23B            | LR-87-548      |                     | LR-91        | Belle D          |
+|Titan 33B            | Prom 33B       |                     | LR-91        | Belle D (Fairing)|
+|Titan IIIC           | Prom 3A-1      | 2x UA1205           | LR-91        | Prom-T           |
+|Titan IIID           | Prom 3A-1      | 2x UA1205           | LR-91        | None             |
+|Titan IIIE           | Prom 3A-1      | 2x UA1205           | LR-91        | Inon D-1T+_Star37_|
 |Titan III Commercial |                |                     |              |                  |
 |Titan 34D            | Prom 3B-1      | 2x UA1206           | Prom 3B-2    | Prom-T / IUS     |
 | Titan IV            | Prom IV        |                     | Inon T       | _IUS_            |
