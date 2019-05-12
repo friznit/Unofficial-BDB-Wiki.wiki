@@ -1,7 +1,11 @@
-Prometheus II parts have switchable subtypes and paint jobs to match different variants.
+Titan II(23)G (or Titan 23G) was a re-purposed Titan II ICBM. It was a medium-lift launch vehicle that carried payloads for USAF, NASA and NOAA including the famous manned Gemini Launch Vehicle.  Titan 23B was a Titan II with an Agena D third stage.  Modified Titan II SLVs were launched from Vandenberg Air Force Base up until 2003.  Titan II parts have switchable subtypes and paint jobs to match the different variants.
 
+### Third Stage
+* Staara-37 optional for Prometheus 23G
+* Agena D for Prometheus 23B
+* Gemini capsule for Prometheus II GLV
 ### Second Stage
-* Prometheus-II fairing base or -875 low profile stack decoupler for the Gemini Launch Vehicle
+* Prometheus-II fairing base or -875 low profile stack decoupler for the GLV
 * Prometheus-II-1160 Liquid fuel tank
 * Prometheus-II LR91-167 “Lelantos” liquid engine
 ### First Stage
