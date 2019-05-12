@@ -36,5 +36,6 @@ Titan III is a combination of Titan II and Titan IV parts. Other than Titan I's 
 * Belle D
 * Inon D-1T
 * Inon T
-* IUS
+* Inertial Upper Stage
+* Transfer Orbit stage
 * Titan-T Transtage
