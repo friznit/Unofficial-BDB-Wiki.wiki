@@ -31,6 +31,11 @@ Titan III is a combination of Titan II and Titan IV parts. The Atlas (Bossart) 1
 
 There are three generations of engine pairs with switchable models, and five generations of large solid boosters. Auto struts or KJR is mandatory when using the solid boosters due to the weight.
 
+* [Prometheus I](Prometheus-I)
+* [Prometheus II](Prometheus-II)
+* [Prometheus III](Prometheus-III)
+* [Prometheus IV](Prometheus-IV)
+
 ### Upper Stages
 * Belle D
 * Inon D-1T
@@ -41,5 +46,3 @@ There are three generations of engine pairs with switchable models, and five gen
 * Prometheus-T Interstage
 * Prometheus 3A-2
 * Prometheus 3B-2
-
-### First Stage & Boosters
