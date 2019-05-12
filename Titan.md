@@ -9,8 +9,7 @@ Tags: Prometheus I, Prometheus II, Prometheus III, Prometheus IV
 |---|---|---|---|---|
 |Titan I              | LR-87-548      |                     |              |                  | 
 |Titan II(23)G        | LR-87-548      |                     | LR-91        | _Staara 37 / 37S_|
-|Titan 23B            | LR-87-548      |                     | LR-91        | Belle D          |
-|Titan 33B            | Prom 33B       |                     | LR-91        | Belle D (Fairing)|
+|Titan IIIB           | LR-87-548      |                     | LR-91        | Belle D          |
 |Titan IIIC           | Prom 3A-1      | 2x UA1205           | LR-91        | Prom-T           |
 |Titan IIID           | Prom 3A-1      | 2x UA1205           | LR-91        | None             |
 |Titan IIIE           | Prom 3A-1      | 2x UA1205           | LR-91        | Inon D-1T+_Star37_|
