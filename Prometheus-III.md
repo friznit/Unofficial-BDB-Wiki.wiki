@@ -8,13 +8,14 @@ Titan IIIB was the collective name for four derivatives of the Titan II launch v
 
 Titan 34D featured stretched first and second stages with a pair of UA1206 boosters.  It used a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage.
 
-### Third Stage
+### Upper Stages
 * Prometheus-T Transtage (Titan 3A & 3C)
 * Belle D (Titan 3B)
-* Inon D-1 (Titan 3E)
-
+* Inon D-1 plus optional Staara-37 fourth stage (Titan 3E)
+* Inertial Upper Stage (Titan 34D)
+* Transfer Orbit Stage (Titan 34D)
 ### Second Stage
-* Prometheus-II fairing base or -875 low profile stack decoupler for the GLV
+* Prometheus-II fairing base (or -875 low profile stack decoupler for the GLV)
 * Prometheus-II-1160 Liquid fuel tank
 * Prometheus-II LR91-167 “Lelantos” liquid engine
 ### First Stage
