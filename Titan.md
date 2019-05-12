@@ -7,17 +7,17 @@ Tags: Prometheus I, Prometheus II, Prometheus III, Prometheus IV
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
-|Titan I              | LR-87-548      |                     |              |                  | 
-|Titan II(23)G        | LR-87-548      |                     | LR-91        | _Staara 37 / 37S_|
-|Titan IIIB           | LR-87-548      |                     | LR-91        | Belle D          |
-|Titan IIIC           | Prom 3A-1      | 2x UA1205           | LR-91        | Prom-T           |
-|Titan IIID           | Prom 3A-1      | 2x UA1205           | LR-91        | None             |
-|Titan IIIE           | Prom 3A-1      | 2x UA1205           | LR-91        | Inon D-1T+_Star37_|
-|Titan III Commercial |                |                     |              |                  |
-|Titan 34D            | Prom 3B-1      | 2x UA1206           | Prom 3B-2    | Prom-T / IUS     |
-| Titan IV            | Prom IV        |                     | Inon T       | _IUS_            |
-| Titan IVA           | Prom IV        | 2x UA1207           | Inon T       |                  |
-| Titan IVB           | Prom IV        | 2x SRBU             | Inon T       |                  |
+|Titan I              | LR-87-3        |                     | LR-91-3      |                  | 
+|Titan II(23)G        | LR-87-5        |                     | LR-91-7      | _Staara 37 / 37S_|
+|Titan IIIB           | LR-87-5        |                     | LR-91-7      | Belle D          |
+|Titan IIIC           | LR-87-5        | 2x UA1205           | LR-91-7      | Prom-T           |
+|Titan IIID           | LR-87-5        | 2x UA1205           | LR-91-7      | None             |
+|Titan IIIE           | LR-87-5        | 2x UA1205           | LR-91-7      | Inon D-1T+_Star37_|
+|Titan III Commercial | LR-87-5        |                     | LR-91-7      |                  |
+|Titan 34D            | LR-87-5        | 2x UA1206           | LR-91-7      | Prom-T / IUS     |
+| Titan IV            | LR-87-6        |                     | Inon T       | _IUS_            |
+| Titan IVA           | LR-87-6        | 2x UA1207           | Inon T       |                  |
+| Titan IVB           | LR-87-6        | 2x SRBU             | Inon T       |                  |
 
 Optional stages in _Italics_
 
