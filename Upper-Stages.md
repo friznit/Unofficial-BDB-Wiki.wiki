@@ -1,15 +1,15 @@
-Vicenza (Sergeant)
-Alpha (Able)
-Alphastar (Ablestar)
-Belle (Agena)
-Daleth (Delta)
-Vejur (Vega)
-Inon (Centaur)
-Prometheus-T (Titan Transtage)
-Sarnus (Saturn)
-_Inertial Upper Stage (IUS)*_
-_EPS*_
-_ECSA*_
+* Vicenza (Sergeant)
+* Alpha (Able)
+* Alphastar (Ablestar)
+* Belle (Agena)
+* Daleth (Delta)
+* Vejur (Vega)
+* Inon (Centaur)
+* Prometheus-T (Titan Transtage)
+* Sarnus (Saturn)
+* _Inertial Upper Stage (IUS)*_
+* _EPS*_
+* _ECSA*_
 *Not included in BDB mod
 
 ## Sergeant
