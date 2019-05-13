@@ -15,7 +15,7 @@ Titan 34D featured stretched first and second stages with a pair of UA1206 boost
 * Inertial Upper Stage (Titan 34D)
 * Transfer Orbit Stage (Titan 34D)
 ### Second Stage
-* Prometheus-II fairing base (or -875 low profile stack decoupler for the GLV)
+* Prometheus-II fairing base
 * Prometheus-II-1160 Liquid fuel tank
 * Prometheus-II LR91-167 “Lelantos” liquid engine
 ### First Stage
