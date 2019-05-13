@@ -3,7 +3,7 @@ Vanguard rockets were used by Project Vanguard from 1957 to 1959. Of the eleven 
 
 Tags: Viklun
 
-## Stage Information
+## Variants
 
 |Launch Vehicle|First Stage|Second Stage|Remarks|
 |---|---|---|---|
