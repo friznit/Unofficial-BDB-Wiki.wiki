@@ -10,7 +10,6 @@
 * [Sarnus (Saturn)](#Saturn)
 * [Payload Assist Module (PAM)](#PAM)
 * [_Inertial Upper Stage (IUS)*_](#IUS)
-* _Exploration Upper Stage*_
 
 *Not included in BDB mod
 
