@@ -3,7 +3,7 @@ Juno II was derived from the USAF Jupiter missile and used as a launch vehicle i
 
 Tags: Chryslus
 
-## Stage Information
+## Variants
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|
 |---|---|---|---|---|
