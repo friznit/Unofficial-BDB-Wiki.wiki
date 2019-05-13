@@ -1,16 +1,17 @@
 * [Vicenza (Sergeant)](#Sergeant)
-* Alpha (Able)
-* Alphastar (Ablestar)
-* Belle (Agena)
-* Daleth (Delta)
-* Vejur (Vega)
-* Inon (Centaur)
-* Prometheus-T (Titan Transtage)
-* Konan (Titan LDC-2)
-* Sarnus (Saturn)
-* Payload Assist Module (PAM)
-* _Inertial Upper Stage (IUS)*_
+* [Alpha (Able)](#Able)
+* [Alphastar (Ablestar)](#Ablestar)
+* [Belle (Agena)](#Agena)
+* [Daleth (Delta)](#Delta)
+* [Vejur (Vega)](#Vega)
+* [Inon (Centaur)](#Centaur)
+* [Prometheus-T (Titan Transtage)](#Transtage)
+* [Konan (Titan LDC-2)](#Large Diameter Core 2)
+* [Sarnus (Saturn)](#Saturn)
+* [Payload Assist Module (PAM)](#Payload Assist Module (PAM))
+* [_Inertial Upper Stage (IUS)*_](#Inertial Upper Stage (IUS))
 * _Exploration Upper Stage*_
+
 *Not included in BDB mod
 
 ## Sergeant
@@ -102,11 +103,11 @@ Used on:
 * Saturn H03 (Third Stage)
 * Titan 3L2 (Third Stage)
 
-## Titan Transtage
+## Transtage
 Used on:
 * Titan IIIA, IIIC, 34D
 
-## Large Diameter Core 2 (LDC-2)
+## Large Diameter Core 2
 Used on:
 * Titan 3L2
 
