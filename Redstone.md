@@ -15,9 +15,6 @@ Tags: Etoh
 
 ## Basic Build Guide
 From top to bottom
-
-_Insert image from existing wiki_
-
 ### Upper Stage
 * Vicenza (Jupiter-A)
 * Hermes Spacecraft (Jupiter-C MRLV)
