@@ -18,3 +18,10 @@ From top to bottom
 ### Upper Stage
 ### Interstage
 ### First Stage
+
+# Hints & Tips
+Kick motor = small solid rocket motor used for 'kicking' payloads from the parking orbit into their final orbit positions.
+
+BDB Kerbalized names are used throughout the wiki.  A real names patch is available in the BDB Optionals folder.
+
+Some variants and upper stages are not fully supported by BDB (yet) but can be augmented by other mods or a little artistic license in the best spirit of KSP.
