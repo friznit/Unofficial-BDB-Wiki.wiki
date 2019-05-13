@@ -5,7 +5,7 @@ Atlas V versions are referred to by a 3 digit number. The first digit is the fai
 
 Tags: Muo, Inon
 
-## Stage Information
+## Variants
 
 |Launch Vehicle|Boosters|Second Stage|Remarks|
 |---|---|---|---|
@@ -14,9 +14,6 @@ Tags: Muo, Inon
 | Atlas V 552 | 5x AJ-60A   | Inon V DEC | Dual Engine Centaur                   |
 | Atlas V Heavy| 2x CCB     | Inon V DEC | |
 
-### Other Variants
-Where appropriate
-
 ## Basic Build Guide
 From top to bottom
 
@@ -24,7 +21,7 @@ From top to bottom
 The 400 and 500 series typically use a Single Engine Centaur V (Common Centaur) as the second stage, though Dual Engine Centaur is available.
 * Centaur V (Common Centaur)
 
-### First Stage & Boosters
+### First Stage
 The Common Core Booster (CCB) consists of four parts. The upper and lower tanks and the engine. The RD-180 engine has multiple meshes. The 2.5 meter with pipe is used on Atlas V. 6 Star-5F retro motors should be placed on the intertank, aligning the nozzles with the shrouds modelled into the lower core tank.
 
 There are five AJ-60A mounting positions around the base of the core. Align the bottom pin on the booster with the holes on the core. Due to the asymmetric layout of the boosters they should be place either singly or in pairs using mirror symmetry mode. Holding down the shift key will allow finer placement using angle snap.
