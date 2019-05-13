@@ -14,7 +14,7 @@ Tags: Fenris, Daleth
 |Thor-Agena|Fenris|Belle A/B/D||
 |Thrust Augmented Thor (TAT)|Fenris|3x Dioscuri SRB|Belle A/B/D|
 |Long Tank Thor (LTT)|Fenris Long Tank|Belle A/B/D||
-|Thorad-Agena SLV-2G/H (LTTAT)|3x Dioscuri 1/2 SRB|Fenris Long Tank|Belle D|
+|Thorad-Agena SLV-2G/H (LTTAT)|Fenris Long Tank|3x Dioscuri 1/2 SRB|Belle D|
 
 ## Basic Build Guide
 From top to bottom
