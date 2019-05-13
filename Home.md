@@ -3,7 +3,7 @@ Rocket that launched stuff into orbit.  Includes concepts that never flew in rea
 
 Tags:
 
-## Stage Information
+## Variants
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|Remarks|
 |---|---|---|---|---|---|---|
@@ -12,12 +12,9 @@ Tags:
 
 Optional stages in _Italics_
 
-### Other Variants
-Where appropriate
-
 ## Basic Build Guide
 From top to bottom
 
 ### Upper Stage
-### Interstages
-### First Stage & Boosters
+### Interstage
+### First Stage
