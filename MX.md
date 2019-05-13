@@ -5,7 +5,7 @@ Athena first stage thrust slider should be set to 75% or so to reduce dynamic pr
 
 Tags: mx, minotaur, athena
 
-## Stage Information
+## Variants
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|Remarks|
 |---|---|---|---|---|---|
