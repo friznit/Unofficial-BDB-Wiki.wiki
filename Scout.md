@@ -3,7 +3,7 @@ The smallest canon launch vehicle in the inventory, Scout can be a bit tricky to
 
 Tags: Scout
 
-## Stage Information
+## Variants
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|Remarks|
 |---|---|---|---|---|---|
