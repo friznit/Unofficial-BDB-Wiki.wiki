@@ -20,12 +20,14 @@ Tags: Daleth
 | Delta L     | Ext Long Tank  |                     | Alphastar    | Staara-31-IIIA   |                  |
 | Delta M     | Ext Long Tank  | 3/6x Dioscuri 2     | Alphastar    | Staara-37BV      |                  |
 | Delta N     | Ext Long Tank  | 3/6x Dioscuri 2     | Alphastar    |                  |                  |
-| Delta II-6K | Daleth XLT     | 9x Dioscuri-4       | Delta K      |_Staara-37BV/48BV_|                  |
-| Delta II-7K | Daleth XLT     | 3/4/9x Ruby         | Delta K      |_Staara-37BV/48BV_|                  |
-| Delta II-7K Heavy|Daleth XLT | 9x Emerald          | Delta K      | Staara-48BV      | Delta 7925H      |
+| Delta II-6K | Ext Long Tank  | 9x Dioscuri-4       | Delta K      |_Staara-37BV/48BV_|                  |
+| Delta II-7K | Ext Long Tank  | 3/4/9x Ruby         | Delta K      |_Staara-37BV/48BV_|                  |
+| Delta II-7K Heavy|Ext Long Tank| 9x Emerald        | Delta K      | Staara-48BV      | Delta 7925H      |
 | Delta III   |                |                     | DCSS 4m      |                  |                  |
 | Delta IV Medium|             |                     | DCSS 4m      |                  |                  |
 | Delta IV Heavy |             |                     | DCSS 5m      |                  |                  |
+
+[Delta Numbering System](https://en.wikipedia.org/wiki/Delta_(rocket_family)#Delta_numbering_system)
 
 ## Basic Build Guide
 From top to bottom
@@ -34,3 +36,5 @@ From top to bottom
 ### First Stage
 
 ### Other Builds
+
+### Delta Numbering System
