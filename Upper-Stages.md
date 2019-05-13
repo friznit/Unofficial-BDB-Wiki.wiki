@@ -6,10 +6,10 @@
 * [Vejur (Vega)](#Vega)
 * [Inon (Centaur)](#Centaur)
 * [Prometheus-T (Titan Transtage)](#Transtage)
-* [Konan (Titan LDC-2)](#Large Diameter Core 2)
+* [Konan (Titan LDC-2)](#LDC-2)
 * [Sarnus (Saturn)](#Saturn)
-* [Payload Assist Module (PAM)](#Payload Assist Module (PAM))
-* [_Inertial Upper Stage (IUS)*_](#Inertial Upper Stage (IUS))
+* [Payload Assist Module (PAM)](#Payload Assist Module)
+* [_Inertial Upper Stage (IUS)*_](#Inertial Upper Stage)
 * _Exploration Upper Stage*_
 
 *Not included in BDB mod
@@ -107,7 +107,7 @@ Used on:
 Used on:
 * Titan IIIA, IIIC, 34D
 
-## Large Diameter Core 2
+## LDC-2
 Used on:
 * Titan 3L2
 
@@ -133,13 +133,13 @@ Used on:
 * Saturn V (Second Stage)
 * Saturn II INT-21
 
-### Payload Assist Module (PAM)
+### Payload Assist Module
 Used optionally on:
 * Thor-Burner
 * Delta
 * Titan II
 
-### Inertial Upper Stage (IUS)
+### Inertial Upper Stage
 Used on:
 * Titan 34D
 * Titan IV (Third Stage)
