@@ -1,7 +1,7 @@
  ## Background
-Derived from the PGM-17 Thor intermediate-range ballistic missile, the Thor rocket was the first in a family of space launch vehicles that came to be known as Delta. The last derivative of Thor was finally retired in 2018.
+Derived from the PGM-17 Thor intermediate-range ballistic missile, the Thor rocket was the first in a family of space launch vehicles that evolved through four iterations into Delta. The last derivative of Thor was finally retired in 2018.
 
-Tags: Fenris
+Tags: Fenris, Daleth
 
 ## Variants
 
@@ -10,15 +10,30 @@ Tags: Fenris
 |Thor-Able|Fenris|Alpha||
 |Thor-Ablestar|Fenris|Alphastar||
 |Thor-Burner|Fenris|Staara-37BV||
-|Thor-Delta|Fenris|Belle D||
-|Thorad-Agena|3x Dioscuri SRB|Fenris Long Tank|Belle D|
+|Thor-Delta|Fenris|Daleth|Altair SRM|
+|Thor-Agena|Fenris|Belle A/B/D||
+|Thrust Augmented Thor (TAT)|Fenris|3x Dioscuri SRB|Belle A/B/D|
+|Long Tank Thor (LTT)|Fenris Long Tank|Belle A/B/D||
+|Thorad-Agena SLV-2G/H (LTTAT)|3x Dioscuri 1/2 SRB|Fenris Long Tank|Belle D|
 
 ## Basic Build Guide
 From top to bottom
-### Upper Stage
+### Upper Stages
 * Alpha
 * Alphastar
 * Star-37BV PAM
-* Agena D
+* Belle
+* Daleth
 
 ### First Stage
+* Fenris-860 Adapter fuel tank
+* Fenris-880 Liquid fuel tank
+* Fenris-360 Liquid fuel Tank
+* Fenris-215 "Odin" Liquid engine
+* 4x Fenris-TF Aerodynamic fins placed at 45 degree angles around the base
+* 3x Dioscuri SRB for Thrust Augmented Thor (TAT)
+
+### Other Builds
+* Long Tank Thor swaps out the tapered adapter tank for a cylindrical tank and both main tanks are extended
+* Thorad-Agena or Long Tank Thrust Augmented Thor (LTTAT), adds 3x Dioscuri 1 (for the SLV-2G) or Dioscuri 2 (for the SLV-2H)
+
