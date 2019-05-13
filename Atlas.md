@@ -3,7 +3,7 @@ Atlas D derived variants have a unique stage and a half design. As a rough guide
 
 Tags: Bossart, Belle, Inon, Vega
 
-## Stage Information
+## Variants
 
 |Launch Vehicle|First Stage & Booster|Second Stage|Remarks|
 |---|---|---|---|
