@@ -21,9 +21,6 @@ Tags: Prometheus I, Prometheus II, Prometheus III, Prometheus IV
 
 Optional stages in _Italics_
 
-### Variants Information
-
-
 ## Basic Build Guide
 Titan III is a combination of Titan II and Titan IV parts. Other than Titan I's 1.5m second stage and the "Sultan" booster these are all 1.875m parts.  There are three generations of engine pairs with switchable models, and five generations of large solid boosters. Auto struts or KJR is mandatory when using the solid boosters due to the weight.
 
