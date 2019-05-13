@@ -3,7 +3,7 @@ The Restone family of rockets were derived from the PGM-11 ballistic missile.  J
 
 Tags: Etoh
 
-## Stage Information
+## Variants
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|
 |---|---|---|---|
