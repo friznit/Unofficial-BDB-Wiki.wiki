@@ -7,9 +7,9 @@
 * Inon (Centaur)
 * Prometheus-T (Titan Transtage)
 * Sarnus (Saturn)
+* Payload Assist Module (PAM)
 * _Inertial Upper Stage (IUS)*_
-* _EPS*_
-* _ECSA*_
+* _Exploration Upper Stage*_
 *Not included in BDB mod
 
 ## Sergeant
@@ -33,18 +33,21 @@ Used on:
 Used on:
 * Atlas
 * Thor
-* Titan
+* Thorad
+* Titan IIIB
 
 ### Agena-B
 Used on:
 * Atlas
 * Thor
-* Titan
+* Thorad
+* Titan IIIB
 
 ### Agena-D
 * Atlas
 * Thor
-* Titan
+* Thorad
+* Titan IIIB
 
 ## Delta
 ### Delta K
@@ -53,22 +56,21 @@ Used on:
 
 ### Delta Cryogenic Upper Stage (DCSS)
 Used on:
-* Delta IV Heavy
+* Delta III, IV
 
 ## Vega
 Used on:
-* Atlas
+* Atlas-Vega
 
 ## Centaur
 ### Centaur D
 Used on:
-* Atlas V
-* Titan
+* Atlas G, I, II
 
 ### Centaur D-1
 Used on:
-* Atlas (Centaur D-1A)
-* Titan (Centaur D-1T)
+* Atlas III, V (Centaur D-1A)
+* Titan IIIE (Centaur D-1T)
 
 ### Centaur G
 Used on:
@@ -80,7 +82,7 @@ Used on:
 
 ## Titan Transtage
 Used on:
-* Titan III
+* Titan IIIA, IIIC, 34D
 
 ## Saturn
 ### S-IV
@@ -102,6 +104,8 @@ Used on:
 * Saturn V
 * Saturn II
 
-## Inertial Upper Stage (IUS)
+### Payload Assist Module (PAM)
 Used on:
-* Titan
+* Delta 3000, 4000, II
+* Space Shuttle
+Is a Star-48B
