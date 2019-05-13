@@ -3,7 +3,7 @@ Titan rockets flew between 1959 and 2005. A total of 368 rockets of the family w
 
 Tags: Prometheus I, Prometheus II, Prometheus III, Prometheus IV
 
-## Stage Information
+## Variants
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
