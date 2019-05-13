@@ -6,6 +6,7 @@
 * Vejur (Vega)
 * Inon (Centaur)
 * Prometheus-T (Titan Transtage)
+* Konan (Titan LDC-2)
 * Sarnus (Saturn)
 * Payload Assist Module (PAM)
 * _Inertial Upper Stage (IUS)*_
@@ -15,48 +16,53 @@
 ## Sergeant
 Used on:
 * Redstone
-* Juno
+* Juno I
+* Juno II
 
 ## Able
 ### Able
 Used on:
 * Vanguard
-* Atlas
-* Thor
+* Atlas-Able
+* Thor-Able
+* Delta B, C, D
 
 ### Ablestar
 Used on:
-* Thor
+* Thor-Ablestar
+* Delta 0100, 1000, E, G, L, M, N
 
 ## Agena
 ### Agena-A
 Used on:
-* Atlas
+* Atlas LV-3A
 * Thor
-* Thorad
-* Titan IIIB
 
 ### Agena-B
 Used on:
-* Atlas
+* Atlas LV-3A
 * Thor
-* Thorad
-* Titan IIIB
 
 ### Agena-D
-* Atlas
-* Thor
-* Thorad
+* Atlas SLV-3A/B
+* Thor-Delta
+* Thorad-Agena
 * Titan IIIB
 
 ## Delta
 ### Delta K
 Used on:
 * Delta 2000
+* Delta II-6K, 7K, 7K Heavy
 
-### Delta Cryogenic Upper Stage (DCSS)
+### Delta Cryogenic Upper Stage (DCSS) 4m
 Used on:
-* Delta III, IV
+* Delta 3000, 4000, 5000
+* Delta III, IV Medium
+
+### Delta Cryogenic Upper Stage (DCSS) 5m
+Used on:
+* Delta IV Medium+, Heavy
 
 ## Vega
 Used on:
@@ -65,24 +71,44 @@ Used on:
 ## Centaur
 ### Centaur D
 Used on:
-* Atlas G, I, II
+* Atlas Centaur LV-3C, SLV-3C, G
+* Saturn IB-CE (S-V Third Stage)
+* Titan 3L2 (Third Stage)
 
 ### Centaur D-1
 Used on:
-* Atlas III, V (Centaur D-1A)
-* Titan IIIE (Centaur D-1T)
+* Atlas I, SLV-3D (Centaur D-1A)
+* Titan IIIE Third Stage (Centaur D-1T)
 
-### Centaur G
+### Centaur II
 Used on:
-* Titan IV
+* Atlas II, IIA, IIAS, IIIA
 
 ### Centaur T
 Used on:
+* Titan IV
+
+### Centaur G
+Used on:
 * Space Shuttle
+
+### Centaur V (Common Centaur)
+Used on:
+* Atlas IIIB
+* Atlas IV, V, V Heavy
+
+### Centaur E
+Used on:
+* Saturn H03 (Third Stage)
+* Titan 3L2 (Third Stage)
 
 ## Titan Transtage
 Used on:
 * Titan IIIA, IIIC, 34D
+
+## Large Diameter Core 2 (LDC-2)
+Used on:
+* Titan 3L2
 
 ## Saturn
 ### S-IV
@@ -91,21 +117,28 @@ Used on:
 
 ### S-IVB
 Used on:
-* Saturn IB
-* Saturn V
+* Saturn IB, IC
+* Saturn IB-CE (Second Stage)
+* Saturn II INT-18, INT-20
+* Saturn V (Third Stage)
+* Saturn M42
 
 ### S-IVC
 Used on:
-* Saturn V
-* Saturn II
+* Saturn M43, H03
 
 ### S-II
 Used on:
-* Saturn V
-* Saturn II
+* Saturn V (Second Stage)
+* Saturn II INT-21
 
 ### Payload Assist Module (PAM)
+Used optionally on:
+* Thor-Burner
+* Delta
+* Titan II
+
+### Inertial Upper Stage (IUS)
 Used on:
-* Delta 3000, 4000, II
-* Space Shuttle
-Is a Star-48B
+* Titan 34D
+* Titan IV (Third Stage)
