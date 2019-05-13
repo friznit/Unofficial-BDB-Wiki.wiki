@@ -1,4 +1,4 @@
-* [here](##Sergeant) Vicenza (Sergeant)
+* [Vicenza (Sergeant)](#Sergeant)
 * Alpha (Able)
 * Alphastar (Ablestar)
 * Belle (Agena)
