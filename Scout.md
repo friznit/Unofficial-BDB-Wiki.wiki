@@ -16,20 +16,16 @@ Tags: Scout
 * B-1 Altair III upgrade
 * D-1 Algol III upgrade
 * G 1974 until retirement in 1994
-
 ## Basic Build Guide
 From top to bottom
-
 ### Upper Stage
 * Staara-10-LYC or Staara-20-IIA for the Scout B-1 and later variants
 * Viklun-3125 Fairing Base
-
 ### Interstages
 * Staara-31-IIIA
 * Viklun 0.625m Decoupler
 * Discouri-4 SRM
 * Fenris 0.9375m Decoupler
-
-### First Stage & Boosters
+### First Stage
 * Dioscuri-MGU27 SRB
 * 4x Dioscuri-AFD1 Control Surfaces
