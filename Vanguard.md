@@ -5,9 +5,9 @@ Tags: Viklun
 
 ## Variants
 
-|Launch Vehicle|First Stage|Second Stage|Remarks|
-|---|---|---|---|
-|Viklun|Alpha|Staara-20-II-A SRM||
+|Launch Vehicle|First Stage|Second Stage|
+|---|---|---|
+|Viklun|Alpha|Staara-20-II-A SRM|
 
 ## Basic Build Guide
 From top to bottom
