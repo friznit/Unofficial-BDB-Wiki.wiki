@@ -10,17 +10,15 @@ After the Delta N, a four-digit [Delta Numbering System](https://en.wikipedia.or
 
 The Delta II included the Delta 6000 and 7000 series, with an additional Heavy variant of the latter using 9x GEM boosters.  Delta III (8000 series) replaced the two upper stages with a single Delta Cryogenic Second Stage (DCSS).  Delta IV (9000 series) introduced a widened first stage liquid hydrogen (LH2) Common Booster Core with RS-68 engine.
 
-Some of the more successful US launch vehicles are listed here for reference but in the true spirit of Kerbal, Delta should be tailored to the mission.  Note that Delta IV is not included in BDB but a reasonable analog can be built with stock parts.
+Some of the more significant upgrades are listed here for reference but in the true spirit of Kerbal, Delta should be tailored to the mission.  Note that Delta IV is not included in BDB but a reasonable analog can be built with stock parts.  Refer to the numbering guide if you want to emulate the Delta naming convention.
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
 | Delta N 'Super Six' | Long Tank Thor; MB-3 Engine | 6x Dioscuri 2         | Delta E      | Staara-37    |
 | Delta 1K 'Straight Eight'| Ext Long tank; MB-3    | 9x Dioscuri 2         | Delta P      | Staara-37    |
-| Delta 2K            | ELT; RS-27                  | 4/6/9x Dioscuri 2     | Delta F      |              |
-| Delta 5K            | ELT; RS-27                  | 4/6/9x Dioscuri 4A    | Delta K      | Staara-48BV  |
-| Delta II-6K         | Extra ELT; RS-27            | 9x Dioscuri 4A        | Delta K      | Staara-37BV  |                  | Delta II-7925 Heavy | Extra ELT; RS-27A           | 9x Emerald            | Delta K      | Staara-48BV  |
+| Delta II-7925 Heavy | Extra ELT; RS-27A           | 9x Emerald            | Delta K      | Staara-48BV  |
 | Delta III-8K        | Extra ELT; RS-27A           | 9x Emerald            | DCSS 4m      |              |
-| Delta IV Medium     | Common Booster Core         | 2/4x Emerald (Medium+)| DCSS 4m      |              |
+| Delta IV Medium     | Common Booster Core         | 2/4x Emerald          | DCSS 4m      |              |
 | Delta IV-9250 Heavy | Common Booster Core         | 2x CBC                | DCSS 5m      |              |
 
 ## Basic Build Guide
@@ -29,14 +27,15 @@ While Thor (Fenris) parts continued to be used up to Delta 5000 series, the Extr
 Delta III modifies the Delta II by shortening and widening the upper half of the tank, giving a wider fairing base with the same amount of fuel. The Delta K second stage is replaced by a Delta Cryogenic Second Stage. Delta III uses 9x GEM-46 (Emerald) boosters.
 
 ### Upper Stages
-Delta E/P/F - essentially the same AJ10-118 powered Alpha or Alphastar upper stage as used on Thor
-Delta-K - for ease of build, the distinctively shaped parts are named Delta-K-1 through Delta-K-5
+* Delta E/P/F - essentially the same AJ10-118 powered Alpha or Alphastar upper stage as used on Thor
+* Delta-K - for ease of build, the distinctively shaped parts are named Delta-K-1 through Delta-K-5
+* DCSS - Not yet available in BDB but a reasonable mockup can be built with stock parts
 
 ### First Stage
 
 ### Boosters
 Early Delta II's in the 6000 series use nine Castor 4 (Dioscuri-4) boosters. The 7000 series uses three to nine GEM-40 (Ruby) boosters. The "Heavy" version uses the larger GEM-46 (Emerald) boosters.
 
-The boosters cannot be easily placed due to the 9x symmetry of the mounts. The easiest way to assemble the boosters is placing radial decoupler aligned with the only mount on a cardinal axis. Add the SRB to the radial decoupler. Then, via the translation gizmo, vertically align the SRB using the tiny struts on the bottom and the red holes on the engine housing (it might have to be shifted towards the core to make the struts visually contact the holes). Separation solids aren't necessary if the radial decoupler is near the top of the SRB, but add them now if you want them. Once the first set of three solids is aligned, alt+click the decoupler to copy it, and proceed to place the other two sets of three. Holding shift will change the angle snap from 15 degrees to 5 - because the SRB mounts are spaced 40 degrees apart, this lets you accurately attach the remaining SRBs.
+The boosters cannot be easily placed due to the 9x symmetry of the mounts. The easiest way to assemble the boosters is placing radial decoupler aligned with the only mount on a cardinal axis. Add the SRB to the radial decoupler. Then, via the translation gizmo, vertically align the SRB using the tiny struts on the bottom and the red holes on the engine housing (it might have to be shifted towards the core to make the struts visually contact the holes). Separation solids aren't necessary if the radial decoupler is near the top of the SRB but add them now if you want them. Once the first set of three solids is aligned, alt+click the decoupler to copy it and proceed to place the other two sets of three. Holding shift will change the angle snap from 15 degrees to 5 - because the SRB mounts are spaced 40 degrees apart, this lets you accurately attach the remaining SRBs.
 
 The usual arrangement is 3x, 4x, or 9x boosters. With 9x boosters, 6 light on the ground and the other three in the air. The 6 spent boosters can be jettisoned then or all 9 can be jettisoned at the same time after the second set burns out.
