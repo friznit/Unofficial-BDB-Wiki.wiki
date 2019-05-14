@@ -9,6 +9,7 @@
 * [Konan (Titan LDC-2)](#LDC-2)
 * [Sarnus (Saturn)](#Saturn)
 * [Payload Assist Module (PAM)](#PAM)
+* [Transfer Orbit Stage (TOS)](#TOS)
 * [_Inertial Upper Stage (IUS)*_](#IUS)
 
 *Not included in BDB mod
@@ -133,6 +134,12 @@ Used optionally on:
 * Thor-Burner
 * Delta
 * Titan II
+
+### TOS
+Used on:
+* Titan 34D
+* Commercial Titan III
+* Space Shuttle
 
 ### IUS
 Used on:
