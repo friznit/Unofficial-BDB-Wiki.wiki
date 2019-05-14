@@ -4,19 +4,20 @@ The first Delta rockets were a modified version of the PGM-17 Thor.  Originally 
 Tags: Daleth
 
 ## Variants
-Delta A to N gradually expanded on the core concept with extended tanks and up to six strap on Castor (Dioscuri) boosters.  The Able upper stage was used initially, giving way to the Ablestar for Delta E onwards.  Star Solid Rocket Motors were frequently used as a third stage.
+Over its long lifetime, Delta gradually expanded on the core concept with extended tanks and up to six strap on Castor (Dioscuri) boosters.  The Able upper stage was used initially, giving way to the AJ10-118 powered Delta upper stage from the E onwards.  Star Solid Rocket Motors were frequently used as a third stage.
 
 After the Delta N, a four-digit [Delta Numbering System](https://en.wikipedia.org/wiki/Delta_(rocket_family)#Delta_numbering_system) replaced the letter-naming system.  The development direction remained the same, with the introduction of Extended (and Extra Extended) Long tanks, the more powerful RS-27 engine, a cryogenic second stage and up to 9 SRBs.
 
-The Delta II included the Delta 6000 and 7000 series, with an additional Heavy variant of the latter using 9x GEM boosters from the Delta III.  Delta III (8000 series) replaced the two upper stages with a single Delta Cryogenic Second Stage (DCSS).  Delta IV (9000 series) introduced a widened first stage liquid hydrogen (LH2) Common Booster Core with RS-68 engine.
+The Delta II included the Delta 6000 and 7000 series, with an additional Heavy variant of the latter using 9x GEM boosters.  Delta III (8000 series) replaced the two upper stages with a single Delta Cryogenic Second Stage (DCSS).  Delta IV (9000 series) introduced a widened first stage liquid hydrogen (LH2) Common Booster Core with RS-68 engine.
 
-Delta IV parts are not included in BDB but the variants are listed here for completeness.
+Some of the more successful US launch vehicles are listed here for reference but in the true spirit of Kerbal, Delta should be tailored to the mission.  Note that Delta IV is not included in BDB but a reasonable analog can be built with stock parts.
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
-| Delta N 'Super Six' | Long Tank Thor; MB-3 Engine | 6x Dioscuri 2         | Delta        | Staara-37    |
-| Delta 2000          | Ext Long Tank; RS-27        | 4/6/9x Dioscuri 2     | Delta K      |              |
-| Delta 5000          | ELT; RS-27                  | 4/6/9x Dioscuri 4A    | Delta K      | Staara-48BV  |
+| Delta N 'Super Six' | Long Tank Thor; MB-3 Engine | 6x Dioscuri 2         | Delta E      | Staara-37    |
+| Delta 1K 'Straight Eight'| Ext Long tank; MB-3    | 9x Dioscuri 2         | Delta P      | Staara-37    |
+| Delta 2K            | ELT; RS-27                  | 4/6/9x Dioscuri 2     | Delta F      |              |
+| Delta 5K            | ELT; RS-27                  | 4/6/9x Dioscuri 4A    | Delta K      | Staara-48BV  |
 | Delta II-6K         | Extra ELT; RS-27            | 9x Dioscuri 4A        | Delta K      | Staara-37BV  |                  | Delta II-7925 Heavy | Extra ELT; RS-27A           | 9x Emerald            | Delta K      | Staara-48BV  |
 | Delta III-8K        | Extra ELT; RS-27A           | 9x Emerald            | DCSS 4m      |              |
 | Delta IV Medium     | Common Booster Core         | 2/4x Emerald (Medium+)| DCSS 4m      |              |
@@ -28,7 +29,8 @@ While Thor (Fenris) parts continued to be used up to Delta 5000 series, the Extr
 Delta III modifies the Delta II by shortening and widening the upper half of the tank, giving a wider fairing base with the same amount of fuel. The Delta K second stage is replaced by a Delta Cryogenic Second Stage. Delta III uses 9x GEM-46 (Emerald) boosters.
 
 ### Upper Stages
-Delta-K parts are named Delta-K-1 through Delta-K-5 from top to bottom
+Delta E/P/F - essentially the same AJ10-118 powered Alpha or Alphastar upper stage as used on Thor
+Delta-K - for ease of build, the distinctively shaped parts are named Delta-K-1 through Delta-K-5
 
 ### First Stage
 
