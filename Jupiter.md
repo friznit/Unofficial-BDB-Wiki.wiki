@@ -9,7 +9,7 @@ Tags: Chryslus
 |---|---|---|---|---|
 |Juno II|Chryslus-3DS Polaris|Vincenza|||
 |Juno IVA|Chryslus-3DS Polaris|Chryslus-6K Seeker|Vicenza||
-|Juno IVB|Chryslus-3DS Polaris|Chryslus-45K Hunter|Chryslus-6K Seeker|Vicenza|
+|Juno IVB|Chryslus-3DS Polaris|Chryslus-45K Hunter|Chryslus-6K Seeker|_Vicenza_|
 
 ## Basic Build Guide
 From top to bottom
