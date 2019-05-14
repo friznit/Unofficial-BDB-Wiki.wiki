@@ -16,10 +16,10 @@ Some of the more significant upgrades are listed here for reference but in the t
 |---|---|---|---|---|
 | Delta N 'Super Six' | Long Tank Thor; MB-3 Engine | 6x Dioscuri 2         | Delta E      | Staara-37    |
 | Delta 1K 'Straight Eight'| Ext Long tank; MB-3    | 9x Dioscuri 2         | Delta P      | Staara-37    |
-| Delta II-7925 Heavy | Extra ELT; RS-27A           | 9x Emerald            | Delta K      | Staara-48BV  |
+| Delta II-7925H      | Extra ELT; RS-27A           | 9x Emerald            | Delta K      | Staara-48BV  |
 | Delta III-8K        | Extra ELT; RS-27A           | 9x Emerald            | DCSS 4m      |              |
-| Delta IV Medium     | Common Booster Core         | 2/4x Emerald          | DCSS 4m      |              |
-| Delta IV-9250 Heavy | Common Booster Core         | 2x CBC                | DCSS 5m      |              |
+| Delta IV-M / M+     | Common Booster Core         | 2/4x Emerald          | DCSS 4m      |              |
+| Delta IV-9250H      | Common Booster Core         | 2x CBC                | DCSS 5m      |              |
 
 ## Basic Build Guide
 While Thor (Fenris) parts continued to be used up to Delta 5000 series, the Extra Extended Long Tank used on the Delta (Daleth) II and III is a distinctive blue colour. Delta II is topped with a Delta-K second stage resting inside a long engine fairing and has an optional Star kick motor.
