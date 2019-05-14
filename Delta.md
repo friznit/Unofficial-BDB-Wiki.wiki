@@ -6,7 +6,7 @@ Tags: Daleth
 ## Variants
 Delta A to N gradually expanded on the core concept with extended tanks and up to six strap on Castor (Dioscuri) boosters.  The Able upper stage was used initially, giving way to the Ablestar for Delta E onwards.  Star Solid Rocket Motors were frequently used as a third stage.
 
-After the Delta N, a four-digit [Delta Numbering System](https://en.wikipedia.org/wiki/Delta_(rocket_family)#Delta_numbering_system) replaced the letter-naming system.  The development direction remained the same, with the introduction of Extended (and Extra Extended) Long tanks, the more powerful RS-27 engine, a cryogenic second stage and up to 9 Castor SRBs.
+After the Delta N, a four-digit [Delta Numbering System](https://en.wikipedia.org/wiki/Delta_(rocket_family)#Delta_numbering_system) replaced the letter-naming system.  The development direction remained the same, with the introduction of Extended (and Extra Extended) Long tanks, the more powerful RS-27 engine, a cryogenic second stage and up to 9 SRBs.
 
 The Delta II included the Delta 6000 and 7000 series, with an additional Heavy variant of the latter using 9x GEM boosters from the Delta III.  Delta III (8000 series) replaced the two upper stages with a single Delta Cryogenic Second Stage (DCSS).  Delta IV (9000 series) introduced a widened first stage liquid hydrogen (LH2) Common Booster Core with RS-68 engine.
 
