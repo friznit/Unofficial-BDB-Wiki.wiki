@@ -13,8 +13,8 @@ Tags: Prometheus I, Prometheus II, Prometheus III, Prometheus IV
 |Titan IIIC           | LR-87-5        | 2x UA1205           | LR-91-7      | Transtage        |
 |Titan IIID           | LR-87-5        | 2x UA1205           | LR-91-7      | None             |
 |Titan IIIE           | LR-87-5        | 2x UA1205           | LR-91-7      | Inon D-1T+_Star37_|
-|Titan III Commercial | LR-87-5        |                     | LR-91-7      |                  |
 |Titan 34D            | LR-87-5        | 2x UA1206           | LR-91-7      | Transtage / IUS  |
+|Titan III Commercial | LR-87-5        | 2x UA1206           | LR-91-7      | IUS / TOS        |
 | Titan IV            | LR-87-6        |                     | LR-91-11     | _IUS_            |
 | Titan IVA           | LR-87-6        | 2x UA1207           | LR-91-11     |                  |
 | Titan IVB           | LR-87-6        | 2x SRBU             | LR-91-11     |                  |
