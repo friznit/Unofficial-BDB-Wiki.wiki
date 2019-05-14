@@ -1,5 +1,5 @@
  ## Background
-Derived from the PGM-17 Thor intermediate-range ballistic missile, the Thor rocket was the first in a family of space launch vehicles that evolved through four iterations into Delta. The last derivative of Thor was finally retired in 2018.
+Derived from the PGM-17 Thor intermediate-range ballistic missile, the Thor rocket was the first in a family of space launch vehicles that evolved through four major iterations.  Thor-Delta introduced the Delta (Daleth) upper stage and eventually the whole rocket came to be known as just Delta.  The last derivative of Thor was finally retired in 2018.
 
 Tags: Fenris, Daleth
 
@@ -10,8 +10,8 @@ Tags: Fenris, Daleth
 |Thor-Able|Fenris|Alpha||
 |Thor-Ablestar|Fenris|Alphastar||
 |Thor-Burner|Fenris|Staara-37BV||
-|Thor-Delta|Fenris|Daleth|Altair SRM|
 |Thor-Agena|Fenris|Belle A/B/D||
+|Thor-Delta|Fenris|Daleth|Altair SRM|
 |Thrust Augmented Thor (TAT)|Fenris|3x Dioscuri SRB|Belle A/B/D|
 |Long Tank Thor (LTT)|Fenris Long Tank|Belle A/B/D||
 |Thorad-Agena SLV-2G/H (LTTAT)|Fenris Long Tank|3x Dioscuri 1/2 SRB|Belle D|
