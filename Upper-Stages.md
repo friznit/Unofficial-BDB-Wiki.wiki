@@ -30,6 +30,7 @@ Used on:
 ### Ablestar
 Used on:
 * Thor-Ablestar
+* Thor-Delta
 * Delta 0100, 1000, E, G, L, M, N
 
 ## Agena
@@ -45,7 +46,6 @@ Used on:
 
 ### Agena-D
 * Atlas SLV-3A/B
-* Thor-Delta
 * Thorad-Agena
 * Titan IIIB
 
@@ -72,13 +72,14 @@ Used on:
 ### Centaur D
 Used on:
 * Atlas Centaur LV-3C, SLV-3C, G
-* Saturn IB-CE (S-V Third Stage)
+* Saturn IB-CE (as S-V Third Stage)
 * Titan 3L2 (Third Stage)
+* Saturn H03 (Third Stage)
 
 ### Centaur D-1
 Used on:
-* Atlas I, SLV-3D (Centaur D-1A)
-* Titan IIIE Third Stage (Centaur D-1T)
+* Atlas I, SLV-3D (as Centaur D-1A)
+* Titan IIIE Third Stage (as Centaur D-1T)
 
 ### Centaur II
 Used on:
@@ -96,11 +97,6 @@ Used on:
 Used on:
 * Atlas IIIB
 * Atlas IV, V, V Heavy
-
-### Centaur E
-Used on:
-* Saturn H03 (Third Stage)
-* Titan 3L2 (Third Stage)
 
 ## Transtage
 Used on:
