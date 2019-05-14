@@ -5,9 +5,9 @@ Tags: Scout
 
 ## Variants
 
-|Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|Remarks|
-|---|---|---|---|---|---|
-|Scout A|Algol|Castor|Antares|Altair|   |
+|Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|
+|---|---|---|---|---|
+|Scout A|Algol|Castor|Antares|Altair|
 
 ### Other Variants
 * X-2 Antares IIB upgrade
