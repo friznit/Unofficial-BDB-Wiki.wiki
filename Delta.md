@@ -32,6 +32,11 @@ Delta III modifies the Delta II by shortening and widening the upper half of the
 * DCSS - Not yet available in BDB but a reasonable mockup can be built with stock parts
 
 ### First Stage
+* Daleth-K Interstage decoupler for Daleth II or 2.5m Fairing for Daleth III
+* Daleth-2-1700 or Daleth-3-1700 Liquid fuel tank
+* Daleth-2-2300 Liquid fuel tank
+* Daleth-SSR-27a "Darkah" Liquid engine
+* 9x Daleth-CGR-40 Ruby SRB (or CGR-46 Emerald for the Heavy)
 
 ### Boosters
 Early Delta II's in the 6000 series use nine Castor 4 (Dioscuri-4) boosters. The 7000 series uses three to nine GEM-40 (Ruby) boosters. The "Heavy" version uses the larger GEM-46 (Emerald) boosters.
