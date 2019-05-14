@@ -8,8 +8,8 @@ Tags: Chryslus
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|
 |---|---|---|---|---|
 |Juno II|Chryslus-3DS Polaris|Vincenza|||
-|Juno IVA|Chryslus-3DS Polaris|Chryslus-6K Seeker|Vincenza||
-|Juno IVB|Chryslus-3DS Polaris|Chryslus-45K Hunter|Chryslus-6K Seeker|Vincenza|
+|Juno IVA|Chryslus-3DS Polaris|Chryslus-6K Seeker|Vicenza||
+|Juno IVB|Chryslus-3DS Polaris|Chryslus-45K Hunter|Chryslus-6K Seeker|Vicenza|
 
 ## Basic Build Guide
 From top to bottom
