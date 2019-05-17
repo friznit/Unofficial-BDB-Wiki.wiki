@@ -158,6 +158,8 @@ Used on:
 * Titan II
 
 ### TOS
+Three axis stabilised Orbus-21.  Basically 1st stage of IUS.
+
 * Titan 34D
 * Commercial Titan III
 * Space Shuttle
