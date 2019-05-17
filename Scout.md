@@ -29,3 +29,5 @@ From top to bottom
 ### First Stage
 * Dioscuri-MGU27 SRB
 * 4x Dioscuri-AFD1 Control Surfaces
+
+![image](https://user-images.githubusercontent.com/12999059/57931904-7ccf0f80-78b1-11e9-90e9-6b4e6efd4626.png)
