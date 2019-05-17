@@ -8,9 +8,8 @@ Tags: Etoh
 |Launch Vehicle|First Stage|Second Stage|Third Stage|
 |---|---|---|---|
 |Jupiter-A|Etoh-1400|Vincenza||
-|Jupiter-C|Etoh-1400+Chryslus-320|||
-|Juno 1|Etoh-1400+Etoh-400|||
-|Sparta|Etoh-1400|Staar-31-III|Staara-10-LYC|
+|Jupiter-C / Juno I|Etoh-1400+Etoh 400|||
+|SPARTA|Etoh-1400|Staar-31-III|Staara-10-LYC|
 |Mercury-Redstone|Etoh-1400+Etoh-400||Hermes Crew Capsule| 
 
 ## Basic Build Guide
