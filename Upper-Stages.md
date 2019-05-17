@@ -74,7 +74,7 @@ Centaur C with upgraded RL10A-3 engines.
 * Atlas Centaur LV-3C, SLV-3C, G
 ![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
 
-###Centaur D-1A
+### Centaur D-1A
 Centaur D-1A uses an extended Inon-D3-1800 fuel tank
 * Atlas SLV-3D, G (Centaur D-1A / D-1AR)
 * Atlas I (Centaur I)
