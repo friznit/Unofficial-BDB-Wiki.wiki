@@ -25,4 +25,4 @@ From top to bottom
 * Etoh-140 Sandstone Liquid engine
 * 4x Etoh-CS Control Surface
 
-![Redstone](https://user-images.githubusercontent.com/12999059/57920143-3fa75500-7892-11e9-95d1-f81809c17ea0.png)
+![Redstone](https://user-images.githubusercontent.com/12999059/57920236-7a10f200-7892-11e9-8a65-9dab97b78e4b.png)
