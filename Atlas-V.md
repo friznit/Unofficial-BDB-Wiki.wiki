@@ -7,12 +7,12 @@ Tags: Muo, Inon
 
 ## Variants
 
-|Launch Vehicle|Boosters|Second Stage|Remarks|
-|---|---|---|---|
-| Atlas V 4x1 | 0-3x AJ-60A | Inon V SEC | 2.5m Interstage & Fairing on Centaur  |
-| Atlas V 5x1 | 0-5x AJ-60A | Inon V SEC | Single Engine Centaur inside 3.5m Fairing |
-| Atlas V 552 | 5x AJ-60A   | Inon V DEC | Dual Engine Centaur                   |
-| Atlas V Heavy| 2x CCB     | Inon V DEC | |
+|Launch Vehicle|First Stage|Boosters|Second Stage|Remarks|
+|---|---|---|---|---|
+| Atlas V 4x1 | |0-3x AJ-60A | Inon V SEC | 2.5m Interstage & Fairing on Centaur  |
+| Atlas V 5x1 | |0-5x AJ-60A | Inon V SEC | Single Engine Centaur inside 3.5m Fairing |
+| Atlas V 552 | |5x AJ-60A   | Inon V DEC | Dual Engine Centaur                   |
+| Atlas V Heavy| |2x CCB     | Inon V DEC | |
 
 ## Basic Build Guide
 From top to bottom
