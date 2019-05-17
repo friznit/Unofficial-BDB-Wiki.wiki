@@ -43,7 +43,7 @@
 ### Agena-B
 * Atlas LV-3A
 * Thor
-![Belle B](https://user-images.githubusercontent.com/12999059/57923472-50f45f80-789a-11e9-89fa-b72ee62d5ec4.png)
+![Belle B](https://user-images.githubusercontent.com/12999059/57924061-f6f49980-789b-11e9-8c2f-e97aca8b6048.png)
 
 ### Agena-D
 * Atlas SLV-3A/B
