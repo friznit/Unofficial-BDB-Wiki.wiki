@@ -15,6 +15,7 @@
 *Not included in BDB mod
 
 ## Sergeant
+https://github.com/CobaltWolf/Bluedog-Design-Bureau/wiki/img/Sargeant.png
 Used on:
 * Redstone
 * Juno I
