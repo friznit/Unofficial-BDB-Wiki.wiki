@@ -17,7 +17,6 @@
 ## Sergeant
 ![image](https://user-images.githubusercontent.com/12999059/57921791-20aac200-7896-11e9-971a-286098f6a61e.png)
 
-Used on:
 * Redstone
 * Juno I
 * Juno II
@@ -26,7 +25,6 @@ Used on:
 ### Able
 ![image](https://user-images.githubusercontent.com/12999059/57921820-37e9af80-7896-11e9-8473-fea7fdb1cfae.png)
 
-Used on:
 * Vanguard
 * Atlas-Able
 * Thor-Able
