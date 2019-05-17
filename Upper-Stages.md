@@ -68,8 +68,12 @@
 * Delta 3000, 4000, 5000
 * Delta III, IV Medium
 
+_In development_
+
 ### Delta Cryogenic Upper Stage (DCSS) 5m
 * Delta IV Medium+, Heavy
+
+_In development_
 
 ## Vega
 * Atlas-Vega
@@ -158,6 +162,10 @@ Used on:
 * Commercial Titan III
 * Space Shuttle
 
+_Not Yet Available_
+
 ### IUS
 * Titan 34D
 * Titan IV (Third Stage)
+
+_Not Yet Available_
