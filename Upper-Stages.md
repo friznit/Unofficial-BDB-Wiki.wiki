@@ -70,22 +70,26 @@
 
 ## Centaur
 ### Centaur D
-Atlas Centaur A uses 2x RL10A engines.  Centaur D and derivatives use the upgraded RL10A-3.
-* Atlas Centaur LV-3C, SLV-3C, G (Centaur D)
-* Atlas SLV-3D, G (Centaur D1A / D1AR)
+Centaur C with upgraded RL10A-3 engines.
+* Atlas Centaur LV-3C, SLV-3C, G
+![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
+
+###Centaur D-1A
+Centaur D-1A uses an extended Inon-D3-1800 fuel tank
+* Atlas SLV-3D, G (Centaur D-1A / D-1AR)
 * Atlas I (Centaur I)
 * Titan IIIE Third Stage (Centaur D-1T)
 * Saturn IB-CE (as S-V Third Stage)
 * Titan 3L2 (Third Stage)
 * Saturn H03 (Third Stage)
-![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
 
 ### Centaur II
-Centaur II / Centaur III is a further upgrade and uses one (Atlas IIIA) or two (Atlas IIIB) RL10A-4 engines
+Centaur II / Centaur II upgrade extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas IIIB) RL10A-4 engines.
 * Atlas II, III
 ![Inon II](https://user-images.githubusercontent.com/12999059/57926486-50ac9200-78a3-11e9-9c17-f032b748d556.png)
 
 ### Centaur V (Common Centaur)
+
 * Atlas V, V Heavy, Vulcan
 
 ### Centaur T
