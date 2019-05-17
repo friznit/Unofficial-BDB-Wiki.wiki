@@ -26,6 +26,8 @@ While Thor (Fenris) parts continued to be used up to Delta 5000 series, the Extr
 
 Delta III modifies the Delta II by shortening and widening the upper half of the tank, giving a wider fairing base with the same amount of fuel. The Delta K second stage is replaced by a Delta Cryogenic Second Stage. Delta III uses 9x GEM-46 (Emerald) boosters.
 
+![image](https://user-images.githubusercontent.com/12999059/57934492-c3276d00-78b7-11e9-8f0e-6b0bec499fb8.png)
+
 ### Upper Stages
 * Delta E/P/F - essentially the same AJ10-118 powered Alpha or Alphastar upper stage as used on Thor
 * Delta-K - for ease of build, the distinctively shaped parts are named Delta-K-1 through Delta-K-5
