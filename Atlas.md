@@ -5,7 +5,7 @@ Tags: Bossart
 
 ## Variants
 
-|Launch Vehicle|First Stage & Booster|Second Stage|Remarks|
+|Launch Vehicle|First Stage|Second Stage|Remarks|
 |---|---|---|---|
 | Atlas-Able           | BMT LR79-5            | Alpha        |                  |
 | Atlas-Agena LV-3A    | BMT LR79-5            | Belle A/B    |                  |
