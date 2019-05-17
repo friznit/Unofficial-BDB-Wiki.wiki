@@ -70,7 +70,7 @@
 
 ## Centaur
 ### Centaur D
-Atlas LV3C Centaur A uses 2x RL10A engines.  Centaur B,C,D and derivatives use the upgraded RL10A-3.
+Atlas Centaur A uses 2x RL10A engines.  Centaur D and derivatives use the upgraded RL10A-3.
 * Atlas Centaur LV-3C, SLV-3C, G (Centaur D)
 * Atlas SLV-3D, G (Centaur D1A / D1AR)
 * Atlas I (Centaur I)
