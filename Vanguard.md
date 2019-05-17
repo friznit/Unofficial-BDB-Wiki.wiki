@@ -26,4 +26,4 @@ From top to bottom
 * 4x Fenris-TF aerodynamic fins
 * Viklun-50 Viking engine
 
-![Viklun](https://user-images.githubusercontent.com/12999059/57932535-06cba800-78b3-11e9-8a75-a0d02c0e5f1b.png)
+![Viklun](https://user-images.githubusercontent.com/12999059/57932620-3aa6cd80-78b3-11e9-9b3b-12ad15e9d6d5.png)
