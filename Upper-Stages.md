@@ -18,6 +18,7 @@
 * Redstone
 * Juno I
 * Juno II
+
 ![image](https://user-images.githubusercontent.com/12999059/57921791-20aac200-7896-11e9-971a-286098f6a61e.png)
 
 ## Able
@@ -32,29 +33,34 @@
 * Thor-Ablestar
 * Thor-Delta
 * Delta 0100, 1000, E, G, L, M, N
+
 ![image](https://user-images.githubusercontent.com/12999059/57921858-4768f880-7896-11e9-905e-4872178e39a7.png)
 
 ## Agena
 ### Agena-A
 * Atlas LV-3A
 * Thor
+
 ![image](https://user-images.githubusercontent.com/12999059/57924101-14296800-789c-11e9-8de0-24aec423367e.png)
 
 ### Agena-B
 * Atlas LV-3A
 * Thor
+
 ![Belle B](https://user-images.githubusercontent.com/12999059/57924061-f6f49980-789b-11e9-8c2f-e97aca8b6048.png)
 
 ### Agena-D
 * Atlas SLV-3A/B
 * Thorad-Agena
 * Titan IIIB
+
 ![image](https://user-images.githubusercontent.com/12999059/57921923-6c5d6b80-7896-11e9-800f-1c93e5d6da90.png)
 
 ## Delta
 ### Delta K
 * Delta 2000
 * Delta II-6K, 7K, 7K Heavy
+
 ![image](https://user-images.githubusercontent.com/12999059/57921986-931ba200-7896-11e9-8611-6b3a69286f55.png)
 
 ### Delta Cryogenic Upper Stage (DCSS) 4m
@@ -66,16 +72,18 @@
 
 ## Vega
 * Atlas-Vega
+
 ![image](https://user-images.githubusercontent.com/12999059/57922003-a464ae80-7896-11e9-960e-4de486a6639a.png)
 
 ## Centaur
 ### Centaur D
 Centaur C with upgraded RL10A-3 engines.
 * Atlas Centaur LV-3C, SLV-3C, G
+
 ![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
 
 ### Centaur D-1A
-Centaur D-1A uses an extended Inon-D3-1800 fuel tank
+Centaur D-1A uses an extended Inon-D3-1800 fuel tank but is otherwise similar to the D.
 * Atlas SLV-3D, G (Centaur D-1A / D-1AR)
 * Atlas I (Centaur I)
 * Titan IIIE Third Stage (Centaur D-1T)
@@ -86,23 +94,28 @@ Centaur D-1A uses an extended Inon-D3-1800 fuel tank
 ### Centaur II
 Centaur II / Centaur II upgrade extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas IIIB) RL10A-4 engines.
 * Atlas II, III
+
 ![Inon II](https://user-images.githubusercontent.com/12999059/57926486-50ac9200-78a3-11e9-9c17-f032b748d556.png)
 
 ### Centaur V (Common Centaur)
 Like Centaur II, Centaur V can use either one (Single Engine Centaur) or two (Dual Engine Centaur) RL10A-4 engines although one is more common.
 * Atlas V, V Heavy, Vulcan
+
 ![Inon V](https://user-images.githubusercontent.com/12999059/57928814-9c623a00-78a9-11e9-8f0b-982372d5d206.png)
 
 ### Centaur T
 * Titan IV
+
 ![image](https://user-images.githubusercontent.com/12999059/57922040-be05f600-7896-11e9-936a-141b6f7363b8.png)
 
 ### Centaur G
 * Space Shuttle
+
 ![image](https://user-images.githubusercontent.com/12999059/57922630-14bfff80-7898-11e9-975c-1b50a15fa986.png)
 
 ## Transtage
 * Titan IIIA, IIIC, 34D
+
 ![Transtage](https://user-images.githubusercontent.com/12999059/57930237-5a3af780-78ad-11e9-8650-ae4417e65f17.png)
 
 ## LDC-2
@@ -111,6 +124,7 @@ Like Centaur II, Centaur V can use either one (Single Engine Centaur) or two (Du
 ## Saturn
 ### S-IV
 * Saturn I
+
 ![image](https://user-images.githubusercontent.com/12999059/57922674-2bfeed00-7898-11e9-9fb0-3cbb301d1def.png)
 
 ### S-IVB
@@ -119,6 +133,7 @@ Like Centaur II, Centaur V can use either one (Single Engine Centaur) or two (Du
 * Saturn II INT-18, INT-20
 * Saturn V (Third Stage)
 * Saturn M42
+
 ![image](https://user-images.githubusercontent.com/12999059/57922693-3caf6300-7898-11e9-8475-09bc5a2666ef.png)
 
 ### S-IVC
