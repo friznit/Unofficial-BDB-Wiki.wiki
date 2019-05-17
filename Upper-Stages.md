@@ -141,6 +141,8 @@ Like Centaur II, Centaur V can use either one (Single Engine Centaur) or two (Du
 Used on:
 * Saturn M43, H03
 
+![S-IVC](https://user-images.githubusercontent.com/12999059/57931673-e0a50880-78b0-11e9-85ee-cb46d4c7fd54.png)
+
 ### S-II
 * Saturn V (Second Stage)
 * Saturn II INT-21
