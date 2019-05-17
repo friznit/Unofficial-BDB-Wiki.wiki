@@ -19,7 +19,7 @@ From top to bottom
 * Viklun-60 liquid fuel tank
 * Viklun-12 Alpha engine
 
-### First Stage & Boosters
+### First Stage
 * Viklun-625 decoupler
 * Viklun-40 adapter
 * Viklun-800 liquid fuel tank
