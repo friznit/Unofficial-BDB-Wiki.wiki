@@ -11,6 +11,7 @@
 * [Payload Assist Module (PAM)](#PAM)
 * [_Transfer Orbit Stage (TOS)*_](#TOS)
 * [_Inertial Upper Stage (IUS)*_](#IUS)
+* [_Exploration Upper Stage (EUS)*_](#EUS)
 
 *Not included in BDB mod
 
@@ -169,5 +170,9 @@ _Not Yet Available_
 ### IUS
 * Titan 34D
 * Titan IV (Third Stage)
+
+_Not Yet Available_
+
+### EUS
 
 _Not Yet Available_
