@@ -9,11 +9,18 @@ Tags: Etoh
 |---|---|---|---|
 |Jupiter-A|Etoh-1400|Vincenza||
 |Jupiter-C / Juno I|Etoh-1400+Etoh 400|||
-|SPARTA|Etoh-1400|Staar-31-III|Staara-10-LYC|
+|SPARTA|Etoh-1400|Staara-31-III|Staara-10-LYC|
 |Mercury-Redstone|Etoh-1400+Etoh-400||Hermes Crew Capsule| 
 
 ## Basic Build Guide
 From top to bottom
+
 ### Upper Stage
-* Vicenza (Jupiter-A)
-* Hermes Spacecraft (Jupiter-C MRLV)
+* Vicenza (Jupiter-A/C)
+* Staara (SPARTA)
+* Hermes (Jupiter-C MRLV)
+
+### First Stage
+* Etoh-1400 Liquid fuel tank
+* Etoh-140 Sandstone Liquid engine
+* 4x Etoh-CS Control Surface
