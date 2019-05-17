@@ -70,19 +70,22 @@
 
 ## Centaur
 ### Centaur D
-* Atlas Centaur LV-3C, SLV-3C, G
+Atlas LV3C Centaur A uses 2x RL10A engines.  Centaur B,C,D and derivatives use the upgraded RL10A-3.
+* Atlas Centaur LV-3C, SLV-3C, G (Centaur D)
+* Atlas SLV-3D, G (Centaur D1A / D1AR)
+* Atlas I (Centaur I)
+* Titan IIIE Third Stage (Centaur D-1T)
 * Saturn IB-CE (as S-V Third Stage)
 * Titan 3L2 (Third Stage)
 * Saturn H03 (Third Stage)
 ![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
 
-### Centaur D-1
-* Atlas I (Centaur D-1A)
-* Atlas SLV-3D, G (Centaur D1-AR)
-* Titan IIIE Third Stage (Centaur D-1T)
-
 ### Centaur II
-* Atlas II, IIA, IIAS, IIIA
+Centaur II / Centaur III is a further upgrade and uses one (Atlas IIIA) or two (Atlas IIIB) RL10A-4 engines
+* Atlas II, III
+
+### Centaur V (Common Centaur)
+* Atlas V, V Heavy, Vulcan
 
 ### Centaur T
 * Titan IV
@@ -91,10 +94,6 @@
 ### Centaur G
 * Space Shuttle
 ![image](https://user-images.githubusercontent.com/12999059/57922630-14bfff80-7898-11e9-975c-1b50a15fa986.png)
-
-### Centaur V (Common Centaur)
-* Atlas IIIB
-* Atlas IV, V, V Heavy
 
 ## Transtage
 * Titan IIIA, IIIC, 34D
