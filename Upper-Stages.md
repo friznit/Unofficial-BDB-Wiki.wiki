@@ -9,7 +9,7 @@
 * [Konan (Titan LDC-2)](#LDC-2)
 * [Sarnus (Saturn)](#Saturn)
 * [Payload Assist Module (PAM)](#PAM)
-* [Transfer Orbit Stage (TOS)](#TOS)
+* [_Transfer Orbit Stage (TOS)*_](#TOS)
 * [_Inertial Upper Stage (IUS)*_](#IUS)
 
 *Not included in BDB mod
