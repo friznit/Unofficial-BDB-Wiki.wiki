@@ -168,7 +168,7 @@ Three axis stabilised Orbus-21.  Basically 1st stage of IUS.
 _Not Yet Available_
 
 ### IUS
-The Two Stage IUS (as built) was an Orbus-6 atop an Orbus-21. The Twin Stage  IUS would have been two Orbus-21s, and the Three Stage IUS would have combined the two for a two Orbus-21 stack and an Orbus-6 on the top.
+The Two Stage IUS (as built) was an Orbus-6 atop an Orbus-21. The Twin Stage  IUS would have been two Orbus-21s, and the Three Stage IUS would have combined the two for a two Orbus-21 stack and an Orbus-6 on the top.  (Cormorant dev version has an IUS)
 
 * Titan 34D
 * Titan IV (Third Stage)
