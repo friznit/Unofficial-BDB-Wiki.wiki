@@ -20,8 +20,8 @@ Athena's Castor 120 first stage is derived from the Peacekeeper SR-118 first sta
 There are 4 primary engines that are combined to make the two core stacks plus alternates. They are the dual role SR-118/Castor 120, SR-119, SR-120 and Castor 30. There is also a Castor 30XL, a related motor that is not used in the canon build for any of these rockets.
 
 ![image](https://user-images.githubusercontent.com/12999059/57975902-9cf2f180-79cb-11e9-9163-a20297b25158.png)
-
 <p align="center">Peacekeeper</p>
+
 
 Peacekeeper, Minotaur and Athena each have a unique control unit that mounts below the payload fairing and provides vehicle roll control and a small engine for insertion manoeuvres or a littl extra dV. Probe cores and antennae are not included.
 
