@@ -3,12 +3,14 @@
 * [Kane (Apollo)](#Apollo)
 
 ## Mercury
+This one man capsule sees use on the Etoh (Mercury-Redstone Launch Vehicle) for sub-orbital test flights and later the Bossart-D (Atlas-D Mercury) for orbital flights.
 
 Tags: Hermes
 
 ![Hermes](https://user-images.githubusercontent.com/12999059/57970694-60e47000-797c-11e9-8c59-f97e25938dcf.png)
 
 ## Gemini
+Bridging the gap between Hermes (Mercury) and Kane (Apollo), the two man Leo (Gemini) Command Pod introduces a number of innovations including a docking port and a service module that also serves as an adaptor for the Titan II Gemini Launch Vehicle.  Gemini B, developed for the Titan IIIC MOL, is externally similar but has a shorter service module and does away with the Orbital Attitude Manoeuvre Systems.
 
 Tags: Leo
 
