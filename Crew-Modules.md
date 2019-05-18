@@ -12,6 +12,8 @@ Tags: Hermes
 
 Tags: Leo
 
+![Leo](https://user-images.githubusercontent.com/12999059/57970790-9047ac80-797d-11e9-831c-c4848bb4ac32.png)
+
 ## Apollo
 Block 1 was abandoned during testing and replaced with the safer and more capable Block 2. With a 3 man crew, the design was meant to be a general purpose orbiter but was modified for a Direct Ascent Mun landing before being pressed into service for Munar Orbit Rendezvous. The flexibility of the design is testament to its superb engineering.
 
