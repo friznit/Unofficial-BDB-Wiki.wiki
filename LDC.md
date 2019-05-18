@@ -16,5 +16,8 @@ From top to bottom
 * Centaur D
 + LDC-2
 
-### First Stage
+### First Stage & Boosters
 * LDC-1
+* 2/4x UA1207 SRB
+
+![3L2](https://user-images.githubusercontent.com/12999059/57971547-64c9bf80-7987-11e9-9e51-9ceb699cc34b.png)
