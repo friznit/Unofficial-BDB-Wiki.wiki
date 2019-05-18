@@ -21,7 +21,7 @@ There are 4 primary engines that are combined to make the two core stacks plus a
 
 ![image](https://user-images.githubusercontent.com/12999059/57975902-9cf2f180-79cb-11e9-9163-a20297b25158.png)
 
-<center>Peacekeeper</center>
+<p align="center">Peacekeeper</p>
 
 Peacekeeper, Minotaur and Athena each have a unique control unit that mounts below the payload fairing and provides vehicle roll control and a small engine for insertion manoeuvres or a littl extra dV. Probe cores and antennae are not included.
 
