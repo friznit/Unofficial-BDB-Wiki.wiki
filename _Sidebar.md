@@ -34,9 +34,7 @@
 
 ### Crew Modules & Payloads
 - - - -
-* [Hermes (Mercury)](Hermes)
-* [Leo (Gemini)](Leo)
-* [Kane (Apollo)](Kane)
+* [Crew Modules](Crew Modules)
 * [AORVs](AORV)
 * [Satellites](Satellites)
 
