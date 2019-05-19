@@ -41,6 +41,7 @@ Delta III modifies the Delta II by shortening and widening the upper half of the
 * 9x Daleth-CGR-40 Ruby SRB (or CGR-46 Emerald for the Heavy)
 
 <p align="center">Delta II & Delta III</p>
+
 ![image](https://user-images.githubusercontent.com/12999059/57979897-69d84e80-7a1b-11e9-87c5-1f742730dd9d.png)
 
 ### Boosters
