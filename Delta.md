@@ -10,7 +10,7 @@ After the Delta N, a four-digit [Delta Numbering System](https://en.wikipedia.or
 
 The Delta II included the Delta 6000 and 7000 series, with an additional Heavy variant of the latter using 9x GEM boosters.  Delta III (8000 series) replaced the two upper stages with a single Delta Cryogenic Second Stage (DCSS).  Delta IV (9000 series) introduced a widened first stage liquid hydrogen (LH2) Common Booster Core with RS-68 engine.
 
-Some of the more significant upgrades are listed here for reference but in the true spirit of Kerbal, Delta should be tailored to the mission.  Note that Delta IV is not included in BDB but a reasonable analog can be built with stock parts.  Refer to the numbering guide if you want to emulate the Delta naming convention.
+Some of the more significant upgrades are listed here for reference but in the true spirit of Kerbal, Delta should be tailored to the mission.  Note that [Delta IV](Delta-IV) is not included in BDB but a reasonable analog can be built with stock parts.  Refer to the numbering guide if you want to emulate the Delta naming convention.
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
@@ -18,8 +18,8 @@ Some of the more significant upgrades are listed here for reference but in the t
 | Delta 1K 'Straight Eight'| Ext Long tank; MB-3    | 9x Dioscuri 2         | Delta P      | Staara-37    |
 | Delta II-7925H      | Extra ELT; RS-27A           | 9x Emerald            | Delta K      | Staara-48BV  |
 | Delta III-8K        | Extra ELT; RS-27A           | 9x Emerald            | DCSS 4m      |              |
-| Delta IV-M / M+     | Common Booster Core         | 2/4x Emerald          | DCSS 4m      |              |
-| Delta IV-9250H      | Common Booster Core         | 2x CBC                | DCSS 5m      |              |
+| [Delta IV-M / M+](Delta-IV)| Common Booster Core         | 2/4x Emerald          | DCSS 4m      |              |
+| [Delta IV-9250H](Delta-IV) | Common Booster Core         | 2x CBC                | DCSS 5m      |              |
 
 ## Basic Build Guide
 While Thor (Fenris) parts continued to be used up to Delta 5000 series, the Extra Extended Long Tank used on the Delta (Daleth) II and III is a distinctive blue colour. Delta II is topped with a Delta-K second stage resting inside a long engine fairing and has an optional Star kick motor.
