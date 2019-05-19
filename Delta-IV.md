@@ -7,16 +7,16 @@ The Delta IV Small proposition would have used a single CBC, a Delta II second s
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
-| Delta IV Small   | Common Booster Core         |                       | DCSS 4m      |              |
-| Delta IV Medium  | Common Booster Core         | 2/4x Emerald          | DCSS 4m      |              |
-| Delta IV Medium+ | Common Booster Core         | 2/4x Emerald          | DCSS 4m      |              |
+| Delta IV Small   | Common Booster Core         |                       | DCSS 4m      | _Star 48B_   |
+| Delta IV Medium  | Common Booster Core         | 2/4x GEM 60           | DCSS 4m      |              |
+| Delta IV Medium+ | Common Booster Core         | 2/4x GEM 60           | DCSS 5m      |              |
 | Delta IV Heavy   | Common Booster Core         | 2x CBC                | DCSS 5m      |              |
 
 ## Basic Build Guide
 From top to bottom
 
 ### Upper Stage
-* DCSS
+* DCSS RL10-B2
 
-### Interstage
 ### First Stage
+* RS-68
