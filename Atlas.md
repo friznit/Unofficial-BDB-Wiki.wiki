@@ -38,7 +38,17 @@ Atlas-Vega is an Atlas LV3-C with a Vega second stage powered by a Vanguard firs
 * Inon
 * Vejur
 
+![image](https://user-images.githubusercontent.com/12999059/57979964-3ea22f00-7a1c-11e9-9280-ae553b02c8ee.png)
+
+_Vejur (Vega) Uppeer Stage_
+
 ### First Stage
 All stage and a half designs are built from a common set of parts. The large fuel tank is the Base(B) with an adapter tank and single sustainer engine.  The booster fairing fits twin booster engines. Two "Crow" verniers go on the flat spot on side of the tank.  On top of the Base goes various combinations of Medium(M), Small(S) and Tapered(T) tanks.  Refer to the table above for details.
 
+![image](https://user-images.githubusercontent.com/12999059/57979955-292d0500-7a1c-11e9-8a4a-42ef85e603b4.png)
+
 The booster engines have two upgrades representing the LR79-5, LR79-7 and RS56-OBA.  Starting with Atlas III the stage and a half section is replaced by the single part RD-180 engine. The model of the RD-180 can be switched to fit either Atlas III or Atlas V.
+
+![image](https://user-images.githubusercontent.com/12999059/57979971-61344800-7a1c-11e9-972b-0196e366ffaa.png)
+
+_ LV3-A, LV3-B, and LV3-C_
