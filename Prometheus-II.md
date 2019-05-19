@@ -3,6 +3,7 @@ Titan II(23)G (or Titan 23G) was a re-purposed Titan II ICBM. It was a medium-li
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/57980063-fb48c000-7a1d-11e9-81e2-ab2a5746dec4.png" align="right" />
 </p>
+
 ### Upper Stages
 * Staara-37 _optional_ (Prometheus 23G)
 * Agena D (Prometheus 23B)
