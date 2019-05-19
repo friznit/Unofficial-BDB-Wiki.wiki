@@ -14,7 +14,7 @@ From top to bottom
 
 ### Upper Stages
 * Centaur D
-+ LDC-2
+* LDC-2
 
 ### First Stage & Boosters
 * LDC-1
