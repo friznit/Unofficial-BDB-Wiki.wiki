@@ -40,7 +40,7 @@ Delta III modifies the Delta II by shortening and widening the upper half of the
 * Daleth-SSR-27a "Darkah" Liquid engine
 * 9x Daleth-CGR-40 Ruby SRB (or CGR-46 Emerald for the Heavy)
 
-Delta II & Delta III
+<p=center>Delta II & Delta III</p>
 ![image](https://user-images.githubusercontent.com/12999059/57979897-69d84e80-7a1b-11e9-87c5-1f742730dd9d.png)
 
 ### Boosters
