@@ -40,9 +40,14 @@ Delta III modifies the Delta II by shortening and widening the upper half of the
 * Daleth-SSR-27a "Darkah" Liquid engine
 * 9x Daleth-CGR-40 Ruby SRB (or CGR-46 Emerald for the Heavy)
 
+Delta II & Delta III
+![image](https://user-images.githubusercontent.com/12999059/57979897-69d84e80-7a1b-11e9-87c5-1f742730dd9d.png)
+
 ### Boosters
 Early Delta II's in the 6000 series use nine Castor 4 (Dioscuri-4) boosters. The 7000 series uses three to nine GEM-40 (Ruby) boosters. The "Heavy" version uses the larger GEM-46 (Emerald) boosters.
 
 The boosters cannot be easily placed due to the 9x symmetry of the mounts. The easiest way to assemble the boosters is placing radial decoupler aligned with the only mount on a cardinal axis. Add the SRB to the radial decoupler. Then, via the translation gizmo, vertically align the SRB using the tiny struts on the bottom and the red holes on the engine housing (it might have to be shifted towards the core to make the struts visually contact the holes). Separation solids aren't necessary if the radial decoupler is near the top of the SRB but add them now if you want them. Once the first set of three solids is aligned, alt+click the decoupler to copy it and proceed to place the other two sets of three. Holding shift will change the angle snap from 15 degrees to 5 - because the SRB mounts are spaced 40 degrees apart, this lets you accurately attach the remaining SRBs.
 
 The usual arrangement is 3x, 4x, or 9x boosters. With 9x boosters, 6 light on the ground and the other three in the air. The 6 spent boosters can be jettisoned then or all 9 can be jettisoned at the same time after the second set burns out.
+
+![image](https://user-images.githubusercontent.com/12999059/57979887-490ff900-7a1b-11e9-8881-f6e5382d9eba.png)
