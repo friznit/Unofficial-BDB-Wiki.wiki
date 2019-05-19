@@ -8,6 +8,10 @@ Titan IIIB was the collective name for four derivatives of the Titan II launch v
 
 Titan 34D featured stretched first and second stages with a pair of UA1206 boosters.  It used a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage.
 
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/57980098-92157c80-7a1e-11e9-81d8-9af9149dc9d6.png" align="right" />
+</p>
+
 ### Upper Stages
 * Prometheus-T Transtage (Titan 3A & 3C)
 * Belle D (Titan 3B)
