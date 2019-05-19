@@ -12,6 +12,9 @@ The Delta IV Small proposition would have used a single CBC, a Delta II second s
 | Delta IV Medium+ | Common Booster Core         | 2/4x GEM 60           | DCSS 5m      |              |
 | Delta IV Heavy   | Common Booster Core         | 2x CBC                | DCSS 5m      |              |
 
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/57988889-51078180-7a8b-11e9-908e-9101f73f94df.png" align="right" />
+</p>
 ## Basic Build Guide
 From top to bottom
 
