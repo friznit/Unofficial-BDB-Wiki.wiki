@@ -40,9 +40,9 @@ Delta III modifies the Delta II by shortening and widening the upper half of the
 * Daleth-SSR-27a "Darkah" Liquid engine
 * 9x Daleth-CGR-40 Ruby SRB (or CGR-46 Emerald for the Heavy)
 
-<p align="center">Delta II & Delta III</p>
-
 ![image](https://user-images.githubusercontent.com/12999059/57979897-69d84e80-7a1b-11e9-87c5-1f742730dd9d.png)
+
+_Delta II & Delta III_
 
 ### Boosters
 Early Delta II's in the 6000 series use nine Castor 4 (Dioscuri-4) boosters. The 7000 series uses three to nine GEM-40 (Ruby) boosters. The "Heavy" version uses the larger GEM-46 (Emerald) boosters.
