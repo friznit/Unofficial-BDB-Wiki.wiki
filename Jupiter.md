@@ -31,6 +31,6 @@ From top to bottom
 * Chryslus-3DS Polaris engine
 * _Optional:_ 2/4x Dioscuri-1 Solid Rocket Boosters
 
-![Chryslus IVB](https://user-images.githubusercontent.com/12999059/57934263-3381be80-78b7-11e9-9ae2-09b29c1453cb.png)
-
-Chryslus IVB
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/57934263-3381be80-78b7-11e9-9ae2-09b29c1453cb.png" align="right" />
+</p>
