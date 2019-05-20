@@ -7,7 +7,7 @@ Tags: Viklun
 
 |Launch Vehicle|First Stage|Second Stage|
 |---|---|---|
-|Vanguard|Able|Star-20-II-A SRM|
+|Vanguard|Alpha|Staara-20-II-A SRM|
 
 ## Basic Build Guide
 From top to bottom
