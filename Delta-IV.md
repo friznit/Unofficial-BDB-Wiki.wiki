@@ -26,3 +26,7 @@ From top to bottom
 * RS-68
 
 ![Delta IV Heavy](https://user-images.githubusercontent.com/12999059/57988889-51078180-7a8b-11e9-908e-9101f73f94df.png)
+
+![Delta IV M](https://user-images.githubusercontent.com/12999059/58039396-8fa04900-7b2a-11e9-8829-5f3d46249310.png)
+![Delta IV M+ (5,4)](https://user-images.githubusercontent.com/12999059/58039423-a34baf80-7b2a-11e9-9735-99fa84fd9339.png)
+Delta IV M & Delta IV M+ (5,4)
