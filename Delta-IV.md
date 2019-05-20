@@ -12,10 +12,6 @@ The Delta IV Small proposition would have used a single CBC, a Delta II second s
 | Delta IV Medium+ | Common Booster Core         | 2/4x GEM 60           | DCSS 5m      |              |
 | Delta IV Heavy   | Common Booster Core         | 2x CBC                | DCSS 5m      |              |
 
-<p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/57988917-9deb5800-7a8b-11e9-811c-47feb71c3e1b.png" align="right" />
-</p>
-
 ## Basic Build Guide
 From top to bottom
 
@@ -27,6 +23,7 @@ From top to bottom
 
 ![Delta IV Heavy](https://user-images.githubusercontent.com/12999059/57988889-51078180-7a8b-11e9-908e-9101f73f94df.png)
 
-![Delta IV M](https://user-images.githubusercontent.com/12999059/58039396-8fa04900-7b2a-11e9-8829-5f3d46249310.png)
-![Delta IV M+ (5,4)](https://user-images.githubusercontent.com/12999059/58039423-a34baf80-7b2a-11e9-9735-99fa84fd9339.png)
-Delta IV M & Delta IV M+ (5,4)
+![Delta IV M](https://user-images.githubusercontent.com/12999059/58039396-8fa04900-7b2a-11e9-8829-5f3d46249310.png)     
+![Delta IV M+ (5,4)](https://user-images.githubusercontent.com/12999059/58039423-a34baf80-7b2a-11e9-9735-99fa84fd9339.png)     
+![Delta IV H](https://user-images.githubusercontent.com/12999059/57988917-9deb5800-7a8b-11e9-811c-47feb71c3e1b.png")
+_Delta IV M, Delta IV M+ (5,4) & Delta IV H_
