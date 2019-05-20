@@ -23,7 +23,7 @@ From top to bottom
 
 ![Delta IV Heavy](https://user-images.githubusercontent.com/12999059/57988889-51078180-7a8b-11e9-908e-9101f73f94df.png)
 
-![Delta IV M](https://user-images.githubusercontent.com/12999059/58039396-8fa04900-7b2a-11e9-8829-5f3d46249310.png)
+![Delta IV M](https://user-images.githubusercontent.com/12999059/58039900-f7a35f00-7b2b-11e9-817e-0d340c5914c4.png)
 ![Delta IV M+ (5,4)](https://user-images.githubusercontent.com/12999059/58039423-a34baf80-7b2a-11e9-9735-99fa84fd9339.png)
 ![Delta IV-9250H](https://user-images.githubusercontent.com/12999059/58039581-12c19f00-7b2b-11e9-928e-a4fe9b643b64.png)
 _Delta IV M, Delta IV M+ (5,4) & Delta IV H_
