@@ -10,7 +10,7 @@ Tags: Sarnus
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
 |Saturn I   |Sarnus S-I  |           |Sarnus S-IV |           |
-|Saturn IB-CE|Sarnus S-I |           |S-IVB       | S-V (Centaur D) |
+|Saturn IB-CE|Sarnus S-I |           |S-IVB       |S-V (Centaur D) |
 |Saturn IB-D|Sarnus S-I HG-3| 4x UA1205 |S-IVB    |           |
 
 ## Basic Build Guide
