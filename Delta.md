@@ -14,8 +14,8 @@ Some of the more significant upgrades are listed here for reference but in the t
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
-| Delta N 'Super Six' | Long Tank Thor; MB-3 Engine | 6x Dioscuri 2         | Delta E      | Staara-37    |
-| Delta 1K 'Straight Eight'| Ext Long tank; MB-3    | 9x Dioscuri 2         | Delta P      | Staara-37    |
+| Delta N 'Super Six' | Long Tank Thor; LR-79-7 (MB-3) | 6x Dioscuri 2         | Delta E      | Staara-37    |
+| Delta 1K 'Straight Eight'| Ext Long tank; LR-79-7 (MB-3) | 9x Dioscuri 2         | Delta P      | Staara-37    |
 | Delta II-7925H      | Extra ELT; RS-27A           | 9x Emerald            | Delta K      | Staara-48BV  |
 | Delta III-8K        | Extra ELT; RS-27A           | 9x Emerald            | DCSS 4m      |              |
 
