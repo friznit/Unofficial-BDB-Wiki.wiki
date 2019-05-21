@@ -11,7 +11,7 @@ Tags: Fenris, Daleth
 |Thor-Ablestar|Fenris|Alphastar||
 |Thor-Burner|Fenris|Staara-37BV||
 |Thor-Agena|Fenris|Belle A/B/D||
-|Thor-Delta|Fenris|Daleth|Altair SRM|
+|Thor-Delta|Fenris|Daleth|Staara-20-IIA|
 |Thrust Augmented Thor (TAT)|Fenris|3x Dioscuri SRB|Belle A/B/D|
 |Long Tank Thor (LTT)|Fenris Long Tank|Belle A/B/D||
 |Thorad-Agena SLV-2G/H (LTTAT)|Fenris Long Tank|3x Dioscuri 1/2 SRB|Belle D|
