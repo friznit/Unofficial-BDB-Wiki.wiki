@@ -175,11 +175,14 @@ BDB Castor-30 is analogous to Orbus 21 (with a bit of tweakscale)
 * Titan 34D
 * Titan IV (Third Stage)
 
+IUS build
 * 2.9m Stack Decoupler
 * Avionics Bay & RCS (2.9m diameter)
 * Orbus-6 SRM-2 (1.6m diameter)
+
 + Interstage adaptor (2.8 to 2.34m)
 + Orbus-21 SRM-1
+
 (Overall length 5.17m)
 
 ### EUS
