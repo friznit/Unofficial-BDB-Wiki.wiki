@@ -168,14 +168,19 @@ Three axis stabilised Orbus-21.  Basically 1st stage of IUS.
 _Not Yet Available_
 
 ### IUS
-The Two Stage IUS (as built) was an Orbus-6 atop an Orbus-21. The Twin Stage  IUS would have been two Orbus-21s, and the Three Stage IUS would have combined the two for a two Orbus-21 stack and an Orbus-6 on the top.  (Cormorant dev version has an IUS)
+The Two Stage IUS (as built) was an Orbus-6 atop an Orbus-21. The Twin Stage  IUS would have been two Orbus-21s and the Three Stage IUS would have been a two Orbus-21 stack with an Orbus-6 on the top.  (Cormorant dev version has an IUS)
 
-Orbus 21 = Castor-30 tweakscaled?
+BDB Castor-30 is analogous to Orbus 21 (with a bit of tweakscale)
 
 * Titan 34D
 * Titan IV (Third Stage)
 
-_Not Yet Available_
+* 2.9m Stack Decoupler
+* Avionics Bay & RCS (2.9m diameter)
+* Orbus-6 SRM-2 (1.6m diameter)
++ Interstage adaptor (2.8 to 2.34m)
++ Orbus-21 SRM-1
+(Overall length 5.17m)
 
 ### EUS
 
