@@ -1,9 +1,8 @@
-# Hints & Tips
 
-The process goes something like this:
+The process of getting a payload into orbit goes something like this:
 1. Launch rocket into space.
 1. Boost the payload into a "parking orbit" - typically by circularizing at the Apoapsis.
-1. Boost the payload into an ellptical "transfer orbit" by raising Ap to the final desired altitude (or escape velocity if going interplanetary)
+1. Boost the payload into an elliptical "transfer orbit" by raising Ap to the final desired altitude (or escape velocity if going interplanetary)
 1. Kick the payload into final orbit by raising Pe to the final desired altitude.
 
 Typically the first stage will launch the rocket into space and the second stage will circularize.  "Apogee kick motors" are small, cheap and reliable solid rocket motors such as the BDB Staara (Star), which are used for boosting payloads the final two steps.  Some upper stage designs can deliver a payload direct to it's final orbit.  This requires the upper stage to be able to restart multiple times, which requires more complex engines (and thus prone to going wrong, though this is not an issue in KSP unless you're running a parts failure mod).
