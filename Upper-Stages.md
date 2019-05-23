@@ -11,9 +11,8 @@
 * [Payload Assist Module (PAM)](#PAM)
 * [_Inertial Upper Stage (IUS)*_](#IUS)
 * [_Transfer Orbit Stage (TOS)*_](#TOS)
-* [_Exploration Upper Stage (EUS)*_](#EUS)
 
-*Not included in BDB mod
+*Not yet included in BDB mod
 
 ## Sergeant
 * Redstone
@@ -180,9 +179,3 @@ Transfer Orbit Stage is a three axis stabilised Orbus-21.  Basically it's the 1s
 * Titan 34D
 * Commercial Titan III
 * Space Shuttle
-
-_Not Yet Available_
-
-### EUS
-
-_Not Yet Available_
