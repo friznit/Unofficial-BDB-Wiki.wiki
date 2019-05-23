@@ -19,10 +19,6 @@ Tags: Fenris, Daleth
 ## Basic Build Guide
 From top to bottom
 
-<p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/58274719-587ca280-7d8b-11e9-9deb-d57dbbed116d.png" align="right" />
-</p>
-
 ### Upper Stages
 * Alpha
 * Alphastar
@@ -37,6 +33,8 @@ From top to bottom
 * Fenris-215 "Odin" Liquid engine
 * 4x Fenris-TF Aerodynamic fins placed at 45 degree angles around the base
 * 3x Dioscuri SRB for Thrust Augmented Thor (TAT)
+
+![Fenris Alpha](https://user-images.githubusercontent.com/12999059/58274719-587ca280-7d8b-11e9-9deb-d57dbbed116d.png)
 
 ### Other Builds
 * Long Tank Thor swaps out the tapered adapter tank for a cylindrical tank and both main tanks are extended
