@@ -18,6 +18,11 @@ Tags: Fenris, Daleth
 
 ## Basic Build Guide
 From top to bottom
+
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/58274719-587ca280-7d8b-11e9-9deb-d57dbbed116d.png" align="right" />
+</p>
+
 ### Upper Stages
 * Alpha
 * Alphastar
@@ -25,9 +30,6 @@ From top to bottom
 * Belle
 * Daleth
 
-<p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/58274719-587ca280-7d8b-11e9-9deb-d57dbbed116d.png" align="right" />
-</p>
 ### First Stage
 * Fenris-860 Adapter fuel tank
 * Fenris-880 Liquid fuel tank
