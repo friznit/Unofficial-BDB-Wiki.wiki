@@ -1,30 +1,25 @@
 Skylab is a large orbial lab supporting up to 6 scientists. Two wet lab variants and parts to build Spacelab (from Eyes Turned Skyward, not to be confused with the the Space Shuttle one), and the Venus Flyby craft are available.
 
-Construction
-------------
+## Base Build Guide
 
-
-MDA Multiple Docking Adapter with 3x Apollo Passive Docking Ports
-ALM Airlock Module
-S-IVB Instrument Unit
-OWS Orbital Workshop
-RMPS Radiator Unit
-
-2x PPA Solar Panels on the sides of the lab. These are installed off center and the panel on the
+* ATM Apollo Telescope Mount
+* Apollo Active Docking Mechanism (placed upside down on forward docking port of MDA)
+ - 4x Apollo DTS RCS Thruster Quads on the small platforms on sides of ATM
+ - 4x PP Solar Panels at 45 degrees on side of ATM
+* MDA Multiple Docking Adapter with 3x Apollo Passive Docking Ports
+* ALM Airlock Module
+* S-IVB Instrument Unit
+* OWS Orbital Workshop
+* RMPS Radiator Unit
+* External Fittings:
+ - 2x PPA Solar Panels on the sides of the lab. These are installed off center and the panel on the
 right side goes between the pipe and the white stripe
-2x ACT RCS Unit top and bottom at the rear of the lab
-2x DCA Discone Antennas inside the ALM on the bottom about 45 degrees apart (mirrored placement) and rotated so they
+ - 2x ACT RCS Unit top and bottom at the rear of the lab
+ - 2x DCA Discone Antennas inside the ALM on the bottom about 45 degrees apart (mirrored placement) and rotated so they
 stick straight up when stowed.
 
 
-First grab an Apollo Active Docking Mechanism and flip it upside down. Place it on the forward
-docking port. Place the OCO Telescope Mount on top of that.
-
-In 4x symmetry, place 4 Apollo DTS RCS Thruster Quads on the small platforms on the top, bottom, left and right sides.
-
-Still in 4x symmetry, place 4 PP Solar Panels on the 45 degree sides of the telescope mount. Extend the panels and check correctness.
-
-Once in orbit undock the Telescope Mount and fly it to the upper docking port (it has a probe core).
+Once in orbit, undock the Telescope Mount from its launch position and use the RCS to fly it to the upper docking port of the MDA.
 
 **Wetlab Configuration**
 
