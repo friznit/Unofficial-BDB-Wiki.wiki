@@ -1,5 +1,3 @@
-# Automated Orbital Resupply Vehicles
-
 ## Gemini AORV
 Designed to maximize use of existing technology, the Augustus ORV (Orbital Resup-ply Vehicle) was the Leo team's entry into the AORV1 contract bidding. It reused the service module and most of the exterior command module hardware of the Leo CSM, albiet adjusted to form a different angle. The interior was stripped down, and the back wall - near the heat shield - was filled with an autonomous avionics pack-age. The rest of the interior was fitted out to be pressurized with supply palletes. The disadvantage - that the palletes have to be unpressurized during EVA retrieval - is shared with the Belle ORV, however, it offers significantly more volume and can be flown on the same launch systems as the Leo CSM
 
