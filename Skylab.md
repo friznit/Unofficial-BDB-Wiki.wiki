@@ -21,60 +21,17 @@ stick straight up when stowed.
 
 Once in orbit, undock the Telescope Mount from its launch position and use the RCS to fly it to the upper docking port of the MDA.
 
-**Wetlab Configuration**
+### Wetlab Configuration
 
-Before Saturn V's became available the plan was to launch Skylab on a Saturn 1B rocket as a wetlab.
-The ATM would be attached to a LEM Ascent Module and launched with the crew separately.
+Before Saturn V became available the plan was to launch Skylab on a Saturn 1B rocket as a wetlab.  The ATM would be attached to a LEM Ascent Module and launched with the crew separately.
 
-![Wetlab parts](img/Skylab-Wetlab.png)
+To build a wetlab, replace the OWS Orbital Workshop with a WWS Wet Workshop. The RMPS Radiator Unit is replaced with an S-IVB Engine Mount and J2 Engine. The upper docking port should be an Apollo Active Docking Port instead of Passive, and a small extension under the port will be needed to allow the LEM to clear the MDA (such as the AARDV Node Adapter). This assembly replaces the S-IVB stage of a Saturn 1B rocket. Once in orbit the WWS may be switched from a fuel tank to lab using the right click menu.
 
-To build a wetlab, replace the OWS Orbital Workshop with a WWS Wet Workshop. The RMPS Radiator Unit
-is replaced with an S-IVB Engine Mount and J2 Engine. The upper docking port should be an Apollo
-Active Docking Port instead of Passive, and a small extension under the port will be needed to allow the LEM to
-clear the MDA (such as the AARDV Node Adapter). This assembly replaces the S-IVB stage of a
-Saturn 1B rocket. Once in orbit the WWS may be switched from a fuel tank to lab using the right click menu.
+The second launch will be a crewed Apollo Saturn 1B. The ATM should be built upside down attached to the bottom of a LEM Ascent Module (use the move tool to align it and expect it to block the door). The RCS thrusters on the ATM are not needed in this setup.
 
-The second launch will be a crewed Apollo Saturn 1B. The ATM should be built upside down attached to the bottom
-of a LEM Ascent Module (use the move tool to align it and expect it to block the door). The RCS thrusters on the ATM are not needed in this setup.
-Unneeded LiquidFuel and Oxidizer in the Ascent Module, and MonoPropellant in the ATM should be removed to save weight.
-The LEM/ATM is stored in the SLA and extracted by the CSM once in orbit in the same way a Lunar LEM would be.
+Unneeded LiquidFuel and Oxidizer in the Ascent Module, and MonoPropellant in the ATM should be removed to save weight. The LEM/ATM is stored in the SLA and extracted by the CSM once in orbit in the same way a Lunar LEM would be. Then the CSM/LEM/ATM flys to Skylab, crew is transferred to the LEM/ATM, and the CSM and LEM/ATM separately dock with Skylab.
 
 
-![LEM-ATM launch](img/Skylab-CSM-LEM-ATM.png)
-
-Then the CSM/LEM/ATM flys to Skylab, crew is transferred to the LEM/ATM, and the CSM and LEM/ATM separately
-dock with Skylab.
-
-![LEM-ATM docking](img/Skylab-LEM-ATM.png)
-
-Parts
------
-
-**Labs**
-* Hokulani-OWS Orbital Workshop - 22.5 tons, 6 scientists, best lab.
-* Hokulani-WWS Wet Workshop - 8.4 tons (dry), 4 scientists, a little better than a stock lab.
-* Hokulani-LWWS Light Wet Workshop - 7.3 tons (dry), 2 scientists, equal to a stock lab.
-
-**Adapter Modules**
-* Hokulani-ALM Airlock Module (Skylab) - 3.5 tons, crew airlock, and is a faring base.
-* Hokulani-RAM Adapter Module (Spacelab) - 1 ton and is a fairing base.
-* Sarnus-BFBM Flyby Mission Module (Venus Flyby) - 1 ton and accepts S-IVB SLA Single Panels so an Apollo capsule may be placed on top. This is the only option that easily facilitates launching the crew with the station.
-
-**Docking**
-* Hokulani-MDA Multiple Docking Adapter - Connected to the ALM or RAM and accepts 3 docking ports up to 1.25m.
-* Hokulani-RAP Radial Attachment Point - Can be used to add additional docking ports.
-
-**Utilities**
-* Hokulani-RMPS Radiator Unit - Active Radiator and MonoPropellant storage.
-* Hokulani-ACT RCS Unit - Three way RCS thrusters.
-* Hokulani-PPA Solar Panel (Skylab, Venus Flyby) - 20 ec/sec.
-* Hokulani-PPAx Double Solar Panel (Spacelab) - 40 ec/sec, twice the size and heavier.
-* Hokulani-DCA Discone Antenna (Skylab, Spacelab) - Long hard to place antennas. They can also be mounted externally on the side of the lab if under the adapter is too annoying. 2G range (seriously?).
-* Sarnus-BFBMa(76) Communications Dish (Venus Flyby) - Dish that mounts on the Flyby Mission Module. 3G range.
-
-**Extras**
+## Extras
 * Hokulani-EALM Expansion Airlock Module (Spacelab) - Used to add an airlock to Spacelab. Generally flown up later.
 * Hokulani-FRM Foreign Research Module (Spacelab) - 4 tons, 4 scientists, equal to the WWS lab. For when one lab isn't enough. Flown up later as well.
-
-_Spacelab and Venus Flyby_
-![Spacelab and VFB](img/Skylab-Spacelab-and-VFB.png)
