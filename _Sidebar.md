@@ -42,5 +42,5 @@
 
 ### Stations
 - - - -
-* [Manned Orbital Lab](Vessels-MOL)
-* [Skylab](Vessels-Skylab)
+* [Manned Orbital Lab](MOL)
+* [Skylab](Skylab)
