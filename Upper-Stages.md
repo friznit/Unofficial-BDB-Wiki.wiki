@@ -9,8 +9,8 @@
 * [Konan (Titan LDC-2)](#LDC-2)
 * [Sarnus (Saturn)](#Saturn)
 * [Payload Assist Module (PAM)](#PAM)
-* [_Transfer Orbit Stage (TOS)*_](#TOS)
 * [_Inertial Upper Stage (IUS)*_](#IUS)
+* [_Transfer Orbit Stage (TOS)*_](#TOS)
 * [_Exploration Upper Stage (EUS)*_](#EUS)
 
 *Not included in BDB mod
@@ -158,19 +158,8 @@ Used on:
 * Delta
 * Titan II
 
-### TOS
-Three axis stabilised Orbus-21.  Basically 1st stage of IUS.
-
-* Titan 34D
-* Commercial Titan III
-* Space Shuttle
-
-_Not Yet Available_
-
 ### IUS
-The Two Stage IUS (as built) was an Orbus-6 atop an Orbus-21. The Twin Stage  IUS would have been two Orbus-21s and the Three Stage IUS would have been a two Orbus-21 stack with an Orbus-6 on the top.  (Cormorant dev version has an IUS)
-
-BDB Castor-30 is analogous to Orbus 21 (with a bit of tweakscale)
+The two Stage IUS is an Orbus-6 atop an Orbus-21.  Alternatives include two Orbus-21s and a three stage version with two Orbus-21 and an Orbus-6 on the top.  (Cormorant dev version has an IUS)
 
 * Titan 34D
 * Titan IV (Third Stage)
@@ -184,6 +173,15 @@ IUS build
 + Orbus-21 SRM-1
 
 (Overall length 5.17m)
+
+### TOS
+Transfer Orbit Stage is a three axis stabilised Orbus-21.  Basically it's the 1st stage of IUS.
+
+* Titan 34D
+* Commercial Titan III
+* Space Shuttle
+
+_Not Yet Available_
 
 ### EUS
 
