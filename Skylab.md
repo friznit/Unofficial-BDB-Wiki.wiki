@@ -1,36 +1,21 @@
-Skylab, Spacelab (ETS) and Venus Flyby parts (Hokulani)
-----------------------------------------
-
-Skylab is a large lab supporting up to 6 scientists. Two wet lab variants and
-parts to build Spacelab (Eyes Turned Skyward, not the Space Shuttle one), and the
-Venus Flyby craft are available.
+Skylab is a large orbial lab supporting up to 6 scientists. Two wet lab variants and parts to build Spacelab (from Eyes Turned Skyward, not to be confused with the the Space Shuttle one), and the Venus Flyby craft are available.
 
 Construction
 ------------
 
-![Skylab parts in launch configuration](img/Skylab-Launch.png)
 
-Begin with the S-IVB Instrument Unit as the root part or you'll forget it and won't have
-control when crew are not present.
+MDA Multiple Docking Adapter with 3x Apollo Passive Docking Ports
+ALM Airlock Module
+S-IVB Instrument Unit
+OWS Orbital Workshop
+RMPS Radiator Unit
 
-On top of the IU place the ALM Airlock Module. 
-
-On top of the ALM place the MDA Multiple Docking Adapter. Add three Apollo Passive docking ports.
-
-Below the IU place the OWS Orbital Workshop, and below that the RMPS Radiator Unit.
-
-In 2x symmetry place a pair of PPA Solar Panels on the sides of the lab.
-These are installed off center, and the panel on the
-right side goes between the pipe and the white stripe. Extend the panels to insure they look correct.
-
-Still in 2x symmetry, place the ACT RCS Unit top and bottom at the rear of the lab.
-
-Switch to mirror symmetry (middle click on the symmetry button - it should say "MM") and place
-a pair of DCA Discone Antennas inside the ALM on the bottom about 45 degrees apart. Rotate them so they
+2x PPA Solar Panels on the sides of the lab. These are installed off center and the panel on the
+right side goes between the pipe and the white stripe
+2x ACT RCS Unit top and bottom at the rear of the lab
+2x DCA Discone Antennas inside the ALM on the bottom about 45 degrees apart (mirrored placement) and rotated so they
 stick straight up when stowed.
 
-There is no mechanism to move the Apollo Telescope Mount from it's stowed position, so we fly it from
-one port to another instead.
 
 First grab an Apollo Active Docking Mechanism and flip it upside down. Place it on the forward
 docking port. Place the OCO Telescope Mount on top of that.
