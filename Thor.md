@@ -40,3 +40,8 @@ From top to bottom
 * Long Tank Thor swaps out the tapered adapter tank for a cylindrical tank and both main tanks are extended
 * Thorad-Agena or Long Tank Thrust Augmented Thor (LTTAT), adds 3x Dioscuri 1 (for the SLV-2G) or Dioscuri 2 (for the SLV-2H)
 
+![image](https://user-images.githubusercontent.com/12999059/58274907-c6c16500-7d8b-11e9-8644-c262c2c23e99.png)
+
+![image](https://user-images.githubusercontent.com/12999059/58274987-f1132280-7d8b-11e9-9936-70b0e3ef48a2.png)
+
+_Delta 1000 "Straight Eight" & Thorad-Agena_
