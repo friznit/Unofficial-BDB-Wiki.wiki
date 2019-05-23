@@ -4,20 +4,19 @@ Skylab is a large orbial lab supporting up to 6 scientists. Two wet lab variants
 
 * ATM Apollo Telescope Mount
 * Apollo Active Docking Mechanism (placed upside down on forward docking port of MDA)
- - 4x Apollo DTS RCS Thruster Quads on the small platforms on sides of ATM
- - 4x PP Solar Panels at 45 degrees on side of ATM
+   - 4x Apollo DTS RCS Thruster Quads on the small platforms on sides of ATM
+   - 4x PP Solar Panels at 45 degrees on side of ATM
 * MDA Multiple Docking Adapter with 3x Apollo Passive Docking Ports
 * ALM Airlock Module
 * S-IVB Instrument Unit
 * OWS Orbital Workshop
 * RMPS Radiator Unit
 * External Fittings:
- - 2x PPA Solar Panels on the sides of the lab. These are installed off center and the panel on the
+   - 2x PPA Solar Panels on the sides of the lab. These are installed off center and the panel on the
 right side goes between the pipe and the white stripe
- - 2x ACT RCS Unit top and bottom at the rear of the lab
- - 2x DCA Discone Antennas inside the ALM on the bottom about 45 degrees apart (mirrored placement) and rotated so they
+   - 2x ACT RCS Unit top and bottom at the rear of the lab
+   - 2x DCA Discone Antennas inside the ALM on the bottom about 45 degrees apart (mirrored placement) and rotated so they
 stick straight up when stowed.
-
 
 Once in orbit, undock the Telescope Mount from its launch position and use the RCS to fly it to the upper docking port of the MDA.
 
