@@ -15,6 +15,10 @@ Tags: Etoh
 ## Basic Build Guide
 From top to bottom
 
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/58322648-7db7f200-7e19-11e9-8f1c-5aa75d6d6287.png" align="right" />
+</p>
+
 ### Upper Stage
 * Vicenza (Jupiter-A/C)
 * Staara (SPARTA)
@@ -28,7 +32,3 @@ From top to bottom
 ![image](https://user-images.githubusercontent.com/12999059/57970459-62f8ff80-7979-11e9-9c78-cfae4373467c.png)
 
 _Jupiter-A & Jupiter-C MRLV (Mercury-Redstone)_
-
-![image](https://user-images.githubusercontent.com/12999059/58322648-7db7f200-7e19-11e9-8f1c-5aa75d6d6287.png)
-
-_SPARTA_
