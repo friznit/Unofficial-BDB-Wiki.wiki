@@ -10,3 +10,5 @@ Designed to maximize use of existing technology, the Augustus RRV (Rendezvous Re
 
 ## Transtage MOS ORV
 The Rhea ORV is based on the Titan Transtage and is large enough to mount a MOS-DM Docking Mechanism, allowing crew to travel in and out of the pressurized compartment without conducting an EVA. Having both presurrized and unpressurized containers, it can send up experiment palettes and hardware to be mounted to the outside of the station as well as supplies. The downside is its size and weight, as it requires a relatively large and exepensive launce vehicle.
+
+![image](https://user-images.githubusercontent.com/12999059/58323450-e86a2d00-7e1b-11e9-8701-a2bdc10bd39a.png)
