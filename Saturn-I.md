@@ -22,5 +22,11 @@ From top to bottom
 * S-IVB
 
 ### First Stage & Boosters
-* UA1205
 * S-I
+* UA1205
+
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/58325975-654cd500-7e23-11e9-80b0-1a59a7a4f210.png" align="right" />
+</p>
+
+![image](https://user-images.githubusercontent.com/12999059/58325975-654cd500-7e23-11e9-80b0-1a59a7a4f210.png)
