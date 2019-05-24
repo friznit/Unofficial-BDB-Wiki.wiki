@@ -15,6 +15,7 @@ Tags: MOS
    + 2x MOS-PVP-2 Solar Array (in radial symmetry on sides of cargo segment)
    + 2x MOS-PS-80 Monoprop Storage Packs (in mirror symmetry on back of cargo segment)
 * MOS-LS Mossy Orbital Lab Segment
+   + MOS-MCL Communications Dish
    + MSC Dome Antenna
    + A66 Communication Dish
 * Prometheus-T Transtage (_Optional_)
