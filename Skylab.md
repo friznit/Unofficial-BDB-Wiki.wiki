@@ -34,8 +34,14 @@ The original plan was to launch Skylab on a Saturn 1B rocket as a wetlab.  Once 
 
 The second launch is a crewed Apollo Saturn 1B. The ATM should be built upside down attached to the bottom of a LEM Ascent Module (use the move tool to align it and expect it to block the door). RCS thrusters on the ATM are not required.
 
+![image](https://user-images.githubusercontent.com/12999059/58294071-1a4da600-7dc0-11e9-8b9f-913df5e888da.png)
+
 Unneeded LiquidFuel and Oxidizer in the Ascent Module and MonoPropellant in the ATM should be removed to save weight. The LEM/ATM is stored in the SLA and extracted by the CSM once in orbit in the same way a Lunar LEM would be. Then the CSM/LEM/ATM flys to Skylab, crew is transferred to the LEM/ATM and the CSM and LEM/ATM separately dock with Skylab.
+
+![image](https://user-images.githubusercontent.com/12999059/58294101-318c9380-7dc0-11e9-9851-704485edbb24.png)
 
 ## Extras
 * Hokulani-EALM Expansion Airlock Module (Spacelab) - Used to add an airlock to Spacelab. Generally flown up later.
 * Hokulani-FRM Foreign Research Module (Spacelab) - 4 tons, 4 scientists, equal to the WWS lab. For when one lab isn't enough. Flown up later as well.
+
+![image](https://user-images.githubusercontent.com/12999059/58294118-3ea98280-7dc0-11e9-97ab-195a9417bdfc.png)
