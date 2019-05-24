@@ -16,10 +16,6 @@ Tags: Sarnus
 ## Basic Build Guide
 From top to bottom
 
-<p>
-<IMG SRC="xxx" align="right" />
-</p>
-
 ### Upper Stage
 * Centaur D
 * S-IV
