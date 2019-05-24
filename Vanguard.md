@@ -12,6 +12,10 @@ Tags: Viklun
 ## Basic Build Guide
 From top to bottom
 
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/58322308-75ab8280-7e18-11e9-9c79-70bd0116d66d.png" align="right" />
+</p>
+
 ### Upper Stage
 * Staara-20-II-A SRM
 * HLR-VD03 0.3125m stack seperator
@@ -25,7 +29,3 @@ From top to bottom
 * Viklun-800 liquid fuel tank
 * 4x Fenris-TF aerodynamic fins
 * Viklun-50 Viking engine
-
-<p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/58322308-75ab8280-7e18-11e9-9c79-70bd0116d66d.pn" align="right" />
-</p>
