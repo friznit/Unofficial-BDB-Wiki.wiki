@@ -3,7 +3,7 @@ The smallest of the AORV's (Automated Orbital Resupply Vehicles), the Belle ORVâ
 
 ![image](https://user-images.githubusercontent.com/12999059/58323306-7eea1e80-7e1b-11e9-870c-24a76d96622e.png)
 
-## Leo (Gemini) RRV
+## Augustus (Gemini) RRV
 Designed to maximize use of existing technology, the Augustus RRV (Rendezvous Resupply Vehicle) reuses the service module and most of the exterior command module hardware of the Leo CSM.  In place of crew, it is filled with an autonomous avionics package and pressurized supply palletes.  It has a reasonable volume and can be flown on the same launch systems as the Leo CSM.
 
 ## Transtage MOS ORV
