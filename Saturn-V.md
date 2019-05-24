@@ -25,7 +25,7 @@ From top to bottom
 * SIC
 
 ## Saturn V Launch Sequence
-Note that, like stock parts, BDB is optimised for a 2.5x to 3.2x scale solar system.  In stock the rocket will seem massively over powered.
+Note that BDB is balanced against Stock and so is optimised for a 2.5x to 3.2x scale solar system.  In stock scale the rocket will appear over powered.
 
 1. Launch & first stage burn
 1. Main engine cut off; S-IC stage separation; S-II ullage motors fire & J2 engine startup
