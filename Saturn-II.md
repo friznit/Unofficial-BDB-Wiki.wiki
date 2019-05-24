@@ -3,6 +3,8 @@ Saturn II is a post-Apollo Saturn V derived concept, intended to create a lower-
 
 An alternative approach uses the S-IC and S-IVB third stage (INT-20), reducing the number of first stage engines to compensate for the lower overall mass.  Finally, INT-21 uses S-IC and S-II second stage with no S-IVB upper stage.  A similar design launched Skylab, given that the orbital workshop was a converted S-IVB stage.
 
+Various post-Apollo optimised and stretched tankage is available, as well as alternative engine mounting plates for extra second or third stage engines.  Experimentation is encouraged!
+
 Tags: Sarnus
 
 ## Variants
@@ -18,10 +20,16 @@ Tags: Sarnus
 ## Basic Build Guide
 From top to bottom
 
-### Upper Stage
-* S-IVB
-* S-II
+### Stages
+* S-IVB with Sarnus-HE2JS-550 "Dnoces" Cryogenic engines
 
-### First Stage & Boosters
-* UA1207
-* SIC
++ S-II
+   + Sarnus MS-IIA Stretched cryogenic fuel tank
+   + Sarnus KSII-2300-7X Engine mount
+   + Sarnus HE2J-515 "Dnoces" Cryogenic engines or "Dnoces Sea Level" Cryogenic engine (when acting as first stage)
+
++ SIC
+   + Sarnus MS-IC Stretched or S-IC-FB Flat Bulkhead Liquid fuel tank
+   + Sarnus S-IC Engine mount
+   + 3-5x Sarnus-LE1F-2214 "Regor" Liquid engine
+   + 0-4x Prometheus-1207 "Helios" SRB
