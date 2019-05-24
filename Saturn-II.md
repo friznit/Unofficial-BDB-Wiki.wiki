@@ -38,4 +38,4 @@ From top to bottom
 ![image](https://user-images.githubusercontent.com/12999059/58336461-abae2e00-7e3b-11e9-93d1-6f7852b9c940.png)
 ![image](https://user-images.githubusercontent.com/12999059/58336477-b36dd280-7e3b-11e9-8c57-40d3285ec222.png)
 
-_Saturn II INT-18, INT-20, INT-21
+_Saturn II INT-18, INT-20, INT-21_
