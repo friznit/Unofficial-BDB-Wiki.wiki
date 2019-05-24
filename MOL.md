@@ -8,7 +8,7 @@ Tags: MOS
 
 * Gemini B Service Module
 * MOS Docking Port
-* MOS Control
+* MOS Control Block Segment
 * MOS-HS Dorian Orbital Habitation Segment
    + 4x MOS-CB RCS Control Block
 * MOS-UCS Cargo Segment (Pressurised or Pressurised as preferred)
