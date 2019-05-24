@@ -16,7 +16,7 @@ Tags: Etoh
 From top to bottom
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/58322648-7db7f200-7e19-11e9-8f1c-5aa75d6d6287.png" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/58322733-bf489d00-7e19-11e9-9964-bc012bda95dd.png" align="right" />
 </p>
 
 ### Upper Stage
