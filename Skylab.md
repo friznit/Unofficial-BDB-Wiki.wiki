@@ -47,3 +47,5 @@ Unneeded LiquidFuel and Oxidizer in the Ascent Module and MonoPropellant in the 
 * Hokulani-FRM Foreign Research Module (Spacelab) - 4 tons, 4 scientists, equal to the WWS lab. For when one lab isn't enough. Flown up later as well.
 
 ![image](https://user-images.githubusercontent.com/12999059/58294118-3ea98280-7dc0-11e9-97ab-195a9417bdfc.png)
+
+![image](https://user-images.githubusercontent.com/12999059/58321176-5e1eca80-7e15-11e9-9aac-ff0a804deaa0.png)
