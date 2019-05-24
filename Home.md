@@ -8,3 +8,11 @@ The process of getting a payload into orbit goes something like this:
 Typically the first stage will launch the rocket into space and the second stage will circularize.  "Apogee kick motors" are small, cheap and reliable solid rocket motors such as the BDB Staara (Star), which are used for boosting payloads the final two steps.  Some upper stage designs can deliver a payload direct to it's final orbit.  This requires the upper stage to be able to restart multiple times, which requires more complex engines (and thus prone to going wrong, though this is not an issue in KSP unless you're running a parts failure mod).
 
 Calculating the exact burn time needed for solid rocket motors is challenging.  Thankfully BDB SRMs can be manually shut down once the desired altitude has been reached (using Part Action Window, an Action Hotkey or a mod like Smartparts).  It is recommended to include an Orbital Adjustment Module (such as the HAPS/PIBS or Athena OAMS) to tweak your orbit & trajectory before releasing the payload.
+
+## Images
+
+KVV Color Adjust Off
+File Quality 3
+Resize 20%
+Pencil Sketch (Tip 1; Range -1)
+Font Consolas 14
