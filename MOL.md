@@ -2,3 +2,18 @@ The Manned Orbital Laboratory (MOL) is a successor to the X-20 Dyna-Soar space p
 
 The Gemini B is externally similar to the Gemini spacecraft but with a truncated service module and no reaction control thrusters or solar panels fitted.  Both MOL and Gemini B crew recovery capsule are launched together on a Titan IIIC.
 
+## Base Build Guide
+
+* Gemini B Service Module
+* MOS Docking Port
+* MOS Control
+* MOS-HS Dorian Orbital Habitation Segment
+   + 4x MOS-CB RCS Control Block
+* MOS-UCS Cargo Segment (Pressurised or Pressurised as preferred)
+   + 2x MOS-PVP-2 Solar Array (in radial symmetry on sides of cargo segment)
+   + 2x MOS-PS-80 Monoprop Storage Packs (in mirror symmetry on back of cargo segment)
+* MOS-LS Mossy Orbital Lab Segment
+   + MSC Dome Antenna
+   + A66 Communication Dish
+* Prometheus-T Transtage (_Optional_)
+* Prometheus IIIC Launch Vehicle
