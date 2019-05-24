@@ -22,15 +22,15 @@ stick straight up when stowed.
 Once in orbit, undock the Telescope Mount from its launch position and use the RCS to fly it to the upper docking port of the MDA.
 
 ### Wetlab Configuration
+The original plan was to launch Skylab on a Saturn 1B rocket as a wetlab.  Once in orbit, the modified S-IVB stage would be drained of fuel and converted into a lab.  The ATM would be attached to a LEM Ascent Module and launched with the crew separately. This assembly replaces the S-IVB stage:
 
-Before Saturn V became available the plan was to launch Skylab on a Saturn 1B rocket as a wetlab.  The ATM would be attached to a LEM Ascent Module and launched with the crew separately.
+* Replace OWS Orbital Workshop with a WWS Wet Workshop.
+* Replace RMPS Radiator Unit with an S-IVB Engine Mount and J2 Engine
+* Replace the upper docking port with an Apollo Active Docking Port.  A small extension under the port is needed to allow the LEM to clear the MDA (such as the AARDV Node Adapter).
 
-To build a wetlab, replace the OWS Orbital Workshop with a WWS Wet Workshop. The RMPS Radiator Unit is replaced with an S-IVB Engine Mount and J2 Engine. The upper docking port should be an Apollo Active Docking Port instead of Passive, and a small extension under the port will be needed to allow the LEM to clear the MDA (such as the AARDV Node Adapter). This assembly replaces the S-IVB stage of a Saturn 1B rocket. Once in orbit the WWS may be switched from a fuel tank to lab using the right click menu.
+The second launch is a crewed Apollo Saturn 1B. The ATM should be built upside down attached to the bottom of a LEM Ascent Module (use the move tool to align it and expect it to block the door). RCS thrusters on the ATM are not required.
 
-The second launch will be a crewed Apollo Saturn 1B. The ATM should be built upside down attached to the bottom of a LEM Ascent Module (use the move tool to align it and expect it to block the door). The RCS thrusters on the ATM are not needed in this setup.
-
-Unneeded LiquidFuel and Oxidizer in the Ascent Module, and MonoPropellant in the ATM should be removed to save weight. The LEM/ATM is stored in the SLA and extracted by the CSM once in orbit in the same way a Lunar LEM would be. Then the CSM/LEM/ATM flys to Skylab, crew is transferred to the LEM/ATM, and the CSM and LEM/ATM separately dock with Skylab.
-
+Unneeded LiquidFuel and Oxidizer in the Ascent Module and MonoPropellant in the ATM should be removed to save weight. The LEM/ATM is stored in the SLA and extracted by the CSM once in orbit in the same way a Lunar LEM would be. Then the CSM/LEM/ATM flys to Skylab, crew is transferred to the LEM/ATM and the CSM and LEM/ATM separately dock with Skylab.
 
 ## Extras
 * Hokulani-EALM Expansion Airlock Module (Spacelab) - Used to add an airlock to Spacelab. Generally flown up later.
