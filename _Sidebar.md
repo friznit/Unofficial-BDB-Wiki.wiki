@@ -22,7 +22,6 @@
    * [Atlas V](Atlas-V)
 * 3.125m
    * [LDC Titan](LDC)
-   * [_Delta IV_](Delta-IV)
 * 3.75m
    * [Saturn I](Saturn-I)
    * [ETS Saturn IC & Multibody](Saturn-IC)
@@ -44,3 +43,7 @@
 - - - -
 * [Manned Orbital Lab](MOL)
 * [Skylab](Skylab)
+
+### Other Rockets / Non BDB
+- - - -
+* [Delta IV](Delta-IV)
