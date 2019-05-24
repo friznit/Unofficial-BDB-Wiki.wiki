@@ -29,6 +29,6 @@ From top to bottom
 
 _Jupiter-A & Jupiter-C MRLV (Mercury-Redstone)_
 
-![Redstone](https://user-images.githubusercontent.com/12999059/57920236-7a10f200-7892-11e9-8a65-9dab97b78e4b.png)
+![image](https://user-images.githubusercontent.com/12999059/58322648-7db7f200-7e19-11e9-8f1c-5aa75d6d6287.png)
 
 _SPARTA_
