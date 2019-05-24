@@ -49,3 +49,5 @@ Unneeded LiquidFuel and Oxidizer in the Ascent Module and MonoPropellant in the 
 ![image](https://user-images.githubusercontent.com/12999059/58294118-3ea98280-7dc0-11e9-97ab-195a9417bdfc.png)
 
 ![image](https://user-images.githubusercontent.com/12999059/58321347-cff71400-7e15-11e9-8c70-1e53474cd7b1.png)
+
+![Titan IIIC MOL](https://user-images.githubusercontent.com/12999059/58321583-717e6580-7e16-11e9-8c95-e157c2a62b0d.png)
