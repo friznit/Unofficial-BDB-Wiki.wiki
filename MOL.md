@@ -20,3 +20,7 @@ Tags: MOS
    + A66 Communication Dish
 * Prometheus-T Transtage (_Optional_)
 * Prometheus IIIC Launch Vehicle
+
+![Titan IIIC MOL](https://user-images.githubusercontent.com/12999059/58321583-717e6580-7e16-11e9-8c95-e157c2a62b0d.png)
+
+_Titan IIIC MOL_
