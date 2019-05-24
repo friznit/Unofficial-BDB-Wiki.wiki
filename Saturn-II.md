@@ -10,9 +10,9 @@ Tags: Sarnus
 |Launch Vehicle|First Stage|Boosters|Second Stage|
 |---|---|---|---|
 |Saturn II INT-17 |Sarnus S-II  |           |S-IVB       |
-|Saturn II INT-18 |Sarnus S-II  | 4x UA1207 |S-IVB       |
-|Saturn II INT-19 |Sarnus S-II  | 4x Minuteman |S-IVB    |
-|Saturn II INT-20 |Sarnus S-IC  |           |S-II        |
+|Saturn II INT-18 |Sarnus S-II  | 4x SRB1207|S-IVB       |
+|Saturn II INT-19 |Sarnus S-II  | 4x Minuteman|S-IVB     |
+|Saturn II INT-20 |Sarnus S-IC  |           |S-IVB       |
 |Saturn II INT-21 |Sarnus S-IC  |           |S-II        |
 
 ## Basic Build Guide
