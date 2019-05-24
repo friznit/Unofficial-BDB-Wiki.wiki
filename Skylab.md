@@ -24,7 +24,9 @@ stick straight up when stowed.
 Once in orbit, undock the Telescope Mount from its launch position and use the RCS to fly it to the upper docking port of the MDA.
 
 ### Wetlab Configuration
-The original plan was to launch Skylab on a Saturn 1B rocket as a wetlab.  Once in orbit, the modified S-IVB stage would be drained of fuel and converted into a lab.  The ATM would be attached to a LEM Ascent Module and launched with the crew separately. This assembly replaces the S-IVB stage:
+The original plan was to launch Skylab on a Saturn 1B rocket as a wetlab.  Once in orbit, the modified S-IVB stage would be drained of fuel and converted into a lab.  The ATM would be attached to a LEM Ascent Module and launched with the crew separately. This assembly replaces the S-IVB stage.
+
+![image](https://user-images.githubusercontent.com/12999059/58294037-f2f6d900-7dbf-11e9-9474-c31b04e6092b.png)
 
 * Replace OWS Orbital Workshop with a WWS Wet Workshop.
 * Replace RMPS Radiator Unit with an S-IVB Engine Mount and J2 Engine
