@@ -23,7 +23,7 @@ right side goes between the pipe and the white stripe
    - 2x DCA Discone Antennas inside the ALM on the bottom about 45 degrees apart (mirrored placement) and rotated so they
 stick straight up when stowed.
 
-Once in orbit, undock the Telescope Mount from its launch position and use the RCS to fly it to the upper docking port of the MDA.
+Skylab is launched on a two stage Saturn V rocket: the lower S-IC first stage and S-II second stage.  Skylab itself replaces the S-IVB upper stage and Apollo crew module.  Once in orbit, undock the Telescope Mount from its launch position and use the RCS to fly it to the upper docking port of the MDA.
 
 ## Wetlab Configuration
 The original plan was to launch Skylab on a Saturn 1B rocket as a wetlab.  Once in orbit, the modified S-IVB stage would be drained of fuel and converted into a lab.  The ATM would be attached to a LEM Ascent Module and launched with the crew separately. This assembly replaces the S-IVB stage.
