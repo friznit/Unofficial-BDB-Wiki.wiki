@@ -1,6 +1,8 @@
 ## Belle (Agena) AORV
 The smallest of the AORV's (Automated Orbital Resupply Vehicles), the Belle ORV’s main advantage - and disadvantage - is its size.  Built on a Belle A upper stage, the pressurized cargo container can be launched on relatively small and cheap launchers.  Best suited for frequent supply missions or where timeliness is a priority.
 
+![image](https://user-images.githubusercontent.com/12999059/58323306-7eea1e80-7e1b-11e9-870c-24a76d96622e.png)
+
 ## Leo (Gemini) RRV
 Designed to maximize use of existing technology, the Augustus RRV (Rendezvous Resupply Vehicle) reuses the service module and most of the exterior command module hardware of the Leo CSM.  In place of crew, it is filled with an autonomous avionics package and pressurized supply palletes.  It has a reasonable volume and can be flown on the same launch systems as the Leo CSM.
 
