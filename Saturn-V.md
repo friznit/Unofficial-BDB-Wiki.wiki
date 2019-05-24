@@ -9,7 +9,8 @@ Tags: Sarnus V
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|
 |---|---|---|---|
-|Saturn V |Sarnus SIC  | S-II           |S-IVB      |
+|Saturn V |Sarnus SIC    | S-II |S-IVB   |
+|Saturn V SL-1|Sarnus SIC| S-II |Skylab  |
 
 ## Basic Build Guide
 From top to bottom
@@ -22,3 +23,15 @@ From top to bottom
 
 ### First Stage
 * SIC
+
+## Saturn V Launch Sequence
+Note that, like stock parts, BDB is optimised for a 2.5x to 3.2x scale solar system.  In stock the rocket will seem massively over powered.
+
+1. Launch & first stage burn
+1. Main engine cut off; S-IC stage separation; S-II ullage motors fire & J2 engine startup
+1. Interstage ring decoupled; LES jettisoned
+1. S-II engine cut off; S-IVB separates & engines startup
+1. Parking orbit reached; S-IVB engines shut down; await departure point
+1. S-IVB burn for Trans Munar Injection / Kerbin Departure as required
+1. After S-IVB cut off, Apollo CSM separates then turns, docks with & extracts the Munar Module / Flyby Module / Other Cargo as appropriate
+1. S-IVB jettisoned and APS used to fire it into the Mun/Sun/Deep Space
