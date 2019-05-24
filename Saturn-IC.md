@@ -1,7 +1,7 @@
 ## Background
 Saturn IC and Saturn Multibody are conceptual derivatives of Saturn IB, based on the brilliant [Eyes Turned Skyward](https://www.alternatehistory.com/wiki/doku.php?id=timelines:eyes_turned_skyward_spacecraft_and_launch_vehicle_technical_data) alternate history timline.
 
-Saturn IC uses the same S-IVB stage built for Saturn IB and Saturn V but with a new J2-S engine.  The first stage is replaced by a monolithic S-IE liquid fuel tank powered by a single F1 engine.
+Saturn IC uses the same S-IVB stage built for Saturn IB and Saturn V but with a new J2-S engine.  The first stage is replaced by a monolithic S-IE liquid fuel tank powered by a single F-1 engine.
 
 Saturn Multibody is derived from Saturn IC and features a Saturn Common Core (SCC) first stage using the extended S-IF liquid fuel tank, a stretched second stage (S-IVC) and up to 4x Titan derived UA1207 SRB's.  The Heavy variant consists of three SCC first stages strapped together in a configuration reminscient of Delta IV Heavy or Atlas V Heavy.
 
@@ -13,10 +13,10 @@ Tags: Sarnus
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
-|Saturn IC  |Sarnus S-IE    |           |S-IVB       |           |
-|Saturn M02 |Sarnus S-IF    |           |S-IVB       |           |
-|Saturn M43 |Sarnus S-IF    | 4x UA1207 |S-IVC       | _Centaur E_ |
-|Saturn H03 |3x Sarnus S-IF |           |S-IVC       | _Centaur E_ |
+|Saturn IC  |Sarnus S-IE    |            |S-IVB       |           |
+|Saturn M02 |Sarnus S-IF    |            |S-IVB       |           |
+|Saturn M43 |Sarnus S-IF    | 4x SRB1207 |S-IVC       | _Centaur E_ |
+|Saturn H03 |3x Sarnus S-IF |            |S-IVC       | _Centaur E_ |
 
 ## Basic Build Guide
 From top to bottom
@@ -27,8 +27,12 @@ From top to bottom
 * S-IVC
 
 ### First Stage & Boosters
-* Saturn Common Core
-* 2/4x UA1207
+* Sarnus S-IE-17K Liquid fuel tank (Saturn IC)
+* Sarnus S-IF-22K Liquid fuel tank (Saturn Multibody)
+* Sarnus S-IE Engine mount
+* Sarnus-LE1F-2214 "Regor" Liquid engine
+* Muo-1E-101 "Crow" Radial engine (roll control)
+* 2/4x Prometheus-1207 "Helios" SRB
 
 ![image](https://user-images.githubusercontent.com/12999059/58331183-73552280-7e30-11e9-851d-77448c32a618.png)
 _Saturn IC_
