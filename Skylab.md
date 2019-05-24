@@ -49,3 +49,7 @@ Unneeded LiquidFuel and Oxidizer in the Ascent Module and MonoPropellant in the 
 _ETS Spacelab & Venus Flyby_
 
 ![image](https://user-images.githubusercontent.com/12999059/58321347-cff71400-7e15-11e9-8c70-1e53474cd7b1.png)
+
+![Skylab Launch Ready](https://user-images.githubusercontent.com/12999059/58321875-48120980-7e17-11e9-8ff5-e375d0d77d51.png)
+
+_Skylab in launch ready configuration_
