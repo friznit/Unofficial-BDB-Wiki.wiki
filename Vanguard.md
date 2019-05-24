@@ -13,7 +13,7 @@ Tags: Viklun
 From top to bottom
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/58322308-75ab8280-7e18-11e9-9c79-70bd0116d66d.png" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/58322442-e6529f00-7e18-11e9-919f-7d832c44bda4.png" align="right" />
 </p>
 
 ### Upper Stage
