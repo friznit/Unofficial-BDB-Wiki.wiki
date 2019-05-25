@@ -4,5 +4,5 @@ Figures are based on Stock dV / TWR calculations and may vary with Kerbal Engine
 
 In some cases, higher payload performance may be achieved by adjusting thrust or fuel loads in the VAB (for example, for very high ISP rockets but with low TWR, reduce the amount of fuel on board or add _Moar Boosters™_ to increase payload capacity).
 
-| Launch Vehicle | Stock | 2.6x Rescale |
+| Launch Vehicle |    Stock    | 2.6x Rescale |
 |---|---|---|
