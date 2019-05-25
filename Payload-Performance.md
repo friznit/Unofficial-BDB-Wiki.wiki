@@ -6,3 +6,5 @@ In some cases, higher payload performance may be achieved by adjusting thrust or
 
 | Launch Vehicle |    Stock    | 2.6x Rescale |
 |---|---|---|
+
+_Work In Progress_
