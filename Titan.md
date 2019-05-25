@@ -41,4 +41,4 @@ Titan III is a combination of Titan II and Titan IV parts. Other than Titan I's 
 * Transfer Orbit stage
 * Titan-T Transtage
 
-![image](https://user-images.githubusercontent.com/12999059/58369605-9a752800-7ef4-11e9-9820-9d1b7f97e08b.png)
+_Titan IIIE_
