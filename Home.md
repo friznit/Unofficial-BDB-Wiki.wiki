@@ -12,7 +12,7 @@ Typically the first stage will launch the rocket into space and the second stage
 
 Calculating the exact burn time needed for solid rocket motors is challenging.  Thankfully BDB SRMs can be manually shut down once the desired altitude has been reached (using Part Action Window, an Action Hotkey or a mod like Smartparts).  It is recommended to include an Orbital Adjustment Module (such as the HAPS/PIBS or Athena OAMS) to tweak your orbit & trajectory before releasing the payload.
 
-![image](https://user-images.githubusercontent.com/12999059/58372847-eab3b080-7f1b-11e9-8740-f6a4200e8096.png)
+![Skylab Full](https://user-images.githubusercontent.com/12999059/58372951-90b3ea80-7f1d-11e9-95c4-aa81702ca72d.png)
 
 ### Image Settings
 * KVV Color Adjust Off
