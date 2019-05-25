@@ -21,8 +21,6 @@ From top to bottom
 ![image](https://user-images.githubusercontent.com/12999059/58368666-ff765100-7ee7-11e9-9b7c-038b854e321c.png)
 
 ### Upper Stage
-* Kane CSM
-* Sina MEM
 * S-IVB
 
 ![image](https://user-images.githubusercontent.com/12999059/58368642-7ced9180-7ee7-11e9-9398-183d41f07f61.png)
