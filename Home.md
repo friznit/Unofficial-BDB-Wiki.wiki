@@ -1,4 +1,5 @@
 ## Reference for BDB and some other bits
+Something I'm maintaining privately for myself, mostly filling in the gaps in existing BDB wiki whilst attempting to maintain the same look and feel.   More than happy to share anything useful.
 
 ### Launch Sequence
 The process of getting a payload into orbit goes something like this:
