@@ -15,8 +15,18 @@ Tags: Sarnus V
 ## Basic Build Guide
 From top to bottom
 
+### Crew Module & Lander
+
+![image](https://user-images.githubusercontent.com/12999059/57966272-73908200-7947-11e9-99fb-19126931c482.png)
+
+![image](https://user-images.githubusercontent.com/12999059/58368663-e4a3dc80-7ee7-11e9-9801-c0c4f4a97fdf.png)
+
 ### Upper Stage
+* Kane CSM
+* Sina MEM
 * S-IVB
+
+![image](https://user-images.githubusercontent.com/12999059/58368642-7ced9180-7ee7-11e9-9398-183d41f07f61.png)
 
 ### Second Stage
 * S-II
