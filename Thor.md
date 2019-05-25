@@ -41,6 +41,6 @@ From top to bottom
 * Thorad-Agena or Long Tank Thrust Augmented Thor (LTTAT), adds 3x Dioscuri 1 (for the SLV-2G) or Dioscuri 2 (for the SLV-2H)
 
 ![image](https://user-images.githubusercontent.com/12999059/58369269-fc7f5e80-7eef-11e9-93a9-447a1523e930.png)
-![image](https://user-images.githubusercontent.com/12999059/58369278-13be4c00-7ef0-11e9-8ab5-47f64ee21b09.png)
+![image](https://user-images.githubusercontent.com/12999059/58369304-63047c80-7ef0-11e9-9e3f-9c9e702146e6.png)
 
 _Delta 1000 "Straight Eight" & Thorad-Agena_
