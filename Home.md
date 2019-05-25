@@ -1,4 +1,6 @@
+## Reference for BDB and some other bits
 
+### Launch Sequence
 The process of getting a payload into orbit goes something like this:
 1. Launch rocket into space.
 1. Boost the payload into a "parking orbit" - typically by circularizing at the Apoapsis.
@@ -9,10 +11,9 @@ Typically the first stage will launch the rocket into space and the second stage
 
 Calculating the exact burn time needed for solid rocket motors is challenging.  Thankfully BDB SRMs can be manually shut down once the desired altitude has been reached (using Part Action Window, an Action Hotkey or a mod like Smartparts).  It is recommended to include an Orbital Adjustment Module (such as the HAPS/PIBS or Athena OAMS) to tweak your orbit & trajectory before releasing the payload.
 
-## Images
-
-KVV Color Adjust Off
-File Quality 3
-Resize 20%
-Pencil Sketch (Tip 1; Range -1)
-Font Consolas 14
+### Image Settings
+* KVV Color Adjust Off
+* File Quality 3
+* Resize 20%
+* Pencil Sketch (Tip 1; Range -1)
+* Font Consolas 14
