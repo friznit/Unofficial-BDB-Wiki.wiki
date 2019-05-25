@@ -1,6 +1,8 @@
 ## Background
 Saturn V is the largest rocket ever constructed. Significantly more massive than even heavy class launchers, the Saturn V and its derivatives possess the ability to launch heavy cargoes and even interplanetary vehicles in just a few launches. This is the rocket the won the space race.
 
+![image](https://user-images.githubusercontent.com/12999059/58368701-7a3f6c00-7ee8-11e9-9b8a-1a5cf6f6d63a.png)
+
 The power of Saturn V comes from its enormous first stage, the S-IC, powered by 5 mighty F-1 engines.  On top of the sheer lift off power, the rocket has a vast amount of the deltaV delivered by the equally massive S-II stage with its 5 J-2 cryogenic engines that push the upper stage and payload into orbit.  Where the Saturn I's original S-IV stage suffered from relatively low TWR, Saturn V's third stage, the S-IVB, replaces the clustered engines with a single but more powerful J2. Coupled with larger fuel tanks and attitude control thrusters, the S-IVB is a significant upgrade.
 
 Tags: Sarnus V
@@ -20,18 +22,19 @@ From top to bottom
 ![image](https://user-images.githubusercontent.com/12999059/57966272-73908200-7947-11e9-99fb-19126931c482.png)
 ![image](https://user-images.githubusercontent.com/12999059/58368666-ff765100-7ee7-11e9-9b7c-038b854e321c.png)
 
-### Upper Stage
-* S-IVB
+### S-IVB Upper Stage
 
 ![image](https://user-images.githubusercontent.com/12999059/58368642-7ced9180-7ee7-11e9-9398-183d41f07f61.png)
 
-### Second Stage
-* S-II
+### S-II Second Stage
 
-### First Stage
-* SIC
+![image](https://user-images.githubusercontent.com/12999059/58368681-32b8e000-7ee8-11e9-8176-39f2664457c9.png)
 
-## Saturn V Launch Sequence
+### S-IC First Stage
+
+![image](https://user-images.githubusercontent.com/12999059/58368688-49f7cd80-7ee8-11e9-97b7-d0881f70065c.png)
+
+## Staging & Launch Sequence
 Note that BDB is balanced against Stock and so is optimised for a 2.5x to 3.2x scale solar system.  In stock scale the rocket will appear over powered.
 
 1. Launch & first stage burn
@@ -42,3 +45,9 @@ Note that BDB is balanced against Stock and so is optimised for a 2.5x to 3.2x s
 1. S-IVB burn for Trans Munar Injection / Kerbin Departure as required
 1. After S-IVB cut off, Apollo CSM separates then turns, docks with & extracts the Munar Module / Flyby Module / Other Cargo as appropriate
 1. S-IVB jettisoned and APS used to fire it into the Mun/Sun/Deep Space
+
+![image](https://user-images.githubusercontent.com/12999059/58368693-5aa84380-7ee8-11e9-96b8-89b9818aa911.png)
+
+![image](https://user-images.githubusercontent.com/12999059/58368704-8aefe200-7ee8-11e9-833e-f0ccb5974d5b.png)
+
+_Kane Transposition, Docking & Extraction_
