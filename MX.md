@@ -3,7 +3,7 @@ Peacekeeper is a very high thrust rocket that will flip if not flown properly. P
 
 Athena first stage thrust slider should be set to 75% or so to reduce dynamic pressure loads and permit more steering during ascent.  All rockets require RCS turned on for roll control. It is advisable to start with the RCS of your payload disabled so it is not used during ascent.
 
-Tags: mx, minotaur, athena
+Tags: MX, Minotaur, Athena
 
 ## Variants
 
