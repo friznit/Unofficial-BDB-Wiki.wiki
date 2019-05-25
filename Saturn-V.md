@@ -32,7 +32,7 @@ From top to bottom
 
 ### S-IC First Stage
 
-![image](https://user-images.githubusercontent.com/12999059/58368688-49f7cd80-7ee8-11e9-97b7-d0881f70065c.png)
+![image](https://user-images.githubusercontent.com/12999059/58368762-63e5e000-7ee9-11e9-98bb-068dbed82146.png)
 
 ## Staging & Launch Sequence
 Note that BDB is balanced against Stock and so is optimised for a 2.5x to 3.2x scale solar system.  In stock scale the rocket will appear over powered.
