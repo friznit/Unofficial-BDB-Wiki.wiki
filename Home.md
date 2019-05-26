@@ -1,5 +1,5 @@
 ## Reference for BDB and some other bits
-Something I'm maintaining privately for myself, mostly filling in the gaps in existing BDB wiki whilst attempting to maintain the same look and feel.   More than happy to share anything useful.
+Something I'm maintaining privately for myself, mostly filling in the gaps in existing BDB wiki whilst attempting to maintain the same look and feel.   More than happy to share / copy anything useful to the official BDB wiki if it helps.
 
 ![image](https://user-images.githubusercontent.com/12999059/58372985-fc965300-7f1d-11e9-9231-5774c7f89149.png)
 
