@@ -11,8 +11,9 @@
 * [Payload Assist Module (PAM)](#PAM)
 * [_Inertial Upper Stage (IUS)*_](#IUS)
 * [_Transfer Orbit Stage (TOS)*_](#TOS)
+* [_Advanced Cryogenic Evolved Stage (ACES)*_](#ACES)
 
-*Not yet included in BDB mod
+*Not included in BDB mod
 
 ## Sergeant
 * Redstone
@@ -179,3 +180,8 @@ Transfer Orbit Stage is a three axis stabilised Orbus-21.  Basically it's the 1s
 * Titan 34D
 * Commercial Titan III
 * Space Shuttle
+
+### ACES
+The Advanced Cryogenic Evolved Stage is still in development but is essentially an upgrade on the Centaur, with tankage widened to 5m (3.125m KSP scale) and powered by four enhanced RL10 engines.
+
+* Vulcan
