@@ -12,7 +12,6 @@
    * [Delta](Delta)
 * 1.875m
    * [Atlas](Atlas)
-      * [Atlas Payload Performance](Atlas-Payload-Performance)
    * [Titan](Titan)
       * [Titan I](Prometheus-I)
       * [Titan II](Prometheus-II)
