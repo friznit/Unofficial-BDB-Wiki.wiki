@@ -1,1 +1,1 @@
-Refer to existing BDB Wiki
+Refer to BDB Wiki
