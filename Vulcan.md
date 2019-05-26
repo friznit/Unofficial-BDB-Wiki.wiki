@@ -1,5 +1,5 @@
 ## Background
-Vulcan is derived from a mix of Delta IV and Atlas technology.  The first stage tanks are derived from Delta IV and powered by methalox-fuelled BE-4 engines (3.375m diameter KSP scale), whilst the Centaur upper stage and GEM 63XL SRBs are from Atlas V.  An alternate design uses the AR1 engine (a replacement for the RD-180) and Atlas V tanks. The numbering convention is the same as Atlas V
+Vulcan is derived from a mix of Delta IV and Atlas technology.  The first stage tanks are derived from Delta IV and powered by methalox-fuelled BE-4 engines (3.375m diameter KSP scale), whilst the Centaur upper stage and GEM 63XL SRBs are from Atlas V.  An alternate design uses the AR1 engine (a replacement for the RD-180) and Atlas V tanks. The numbering convention is the same as Atlas V.  The Advanced Cryogenic Evolved Stage is still in development but is essentially an upgrade on the Centaur, with tankage widened to 5m (3.125m KSP scale) and powered by four enhanced RL10 engines.
 
 ## Variants
 
@@ -16,7 +16,7 @@ From top to bottom
 
 ### Upper Stage
 * ACES (4x RL10C or 1x BE3)	
-* Heavy Centaur (1 or 2x RL10C)	
+* Common Centaur (1 or 2x RL10C)	
 
 ### First Stage
 * BE4
