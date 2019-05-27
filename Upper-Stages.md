@@ -6,7 +6,6 @@
 * [Vejur (Vega)](#Vega)
 * [Inon (Centaur)](#Centaur)
 * [Prometheus-T (Titan Transtage)](#Transtage)
-* [Konan (Titan LDC-2)](#LDC-2)
 * [Sarnus (Saturn)](#Saturn)
 * [Payload Assist Module (PAM)](#PAM)
 * [_Inertial Upper Stage (IUS)*_](#IUS)
@@ -123,9 +122,6 @@ Like Centaur II, Centaur V can use either one (Single Engine Centaur) or two (Du
 * Titan IIIA, IIIC, 34D
 
 ![Transtage](https://user-images.githubusercontent.com/12999059/57930237-5a3af780-78ad-11e9-8650-ae4417e65f17.png)
-
-## LDC-2
-* Titan 3L2
 
 ## Saturn
 ### S-IV
