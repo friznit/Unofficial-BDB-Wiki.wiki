@@ -46,7 +46,7 @@ All stage and a half designs are built from a common set of parts. The large fue
 
 ![image](https://user-images.githubusercontent.com/12999059/57979955-292d0500-7a1c-11e9-8a4a-42ef85e603b4.png)
 
-The booster engines have two upgrades representing the LR79-5, LR79-7 and RS56-OBA.  Starting with Atlas III the stage and a half section is replaced by the single part RD-180 engine. The model of the RD-180 can be switched to fit either Atlas III or Atlas V.
+The MUO-105 "Vulture" main engine (LR-105) is optimised for vacuum and is supported by two MUO-89 "Buzzard" booster engines (LR-89).  The booster engines have two upgrades representing the LR79-5, LR79-7 and RS56-OBA.  Starting with Atlas III the stage and a half section is replaced by the single part RD-180 engine. The model of the RD-180 can be switched to fit either Atlas III or Atlas V.
 
 ![image](https://user-images.githubusercontent.com/12999059/57979971-61344800-7a1c-11e9-972b-0196e366ffaa.png)
 _LV3-A, LV3-B, and LV3-C_
