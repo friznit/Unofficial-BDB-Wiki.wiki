@@ -22,11 +22,12 @@ From top to bottom
 * Vicenza
 + Chryslus-320 fuel tank
 + Chryslus-6K Seeker liquid engine
-- Fenris-625 stacker decoupler
+- Fenris-125 stacker decoupler
 - Chryslus-700 long fuel tank
 - Chryslus-45K Hunter liquid engine
 
 ### First Stage
+* Fenris-125 stacker decoupler
 * Chryslus-5SA structual adapter
 * Chryslus-700 short fuel tank
 * Chryslus-1200 fuel tank
