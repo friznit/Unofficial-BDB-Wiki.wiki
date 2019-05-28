@@ -16,7 +16,7 @@
 *Not included in BDB mod
 
 ![image](https://user-images.githubusercontent.com/12999059/58511440-b8f84f00-8192-11e9-8050-1477f1ceed2f.png)
-[Unatrrib - somewhere on reddit]
+_[Unatrrib - somewhere on reddit]_
 
 ## Sergeant
 * Redstone
