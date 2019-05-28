@@ -2,7 +2,7 @@
 * [Alpha (Able)](#Able)
 * [Alphastar (Ablestar)](#Ablestar)
 * [Belle (Agena)](#Agena)
-* [Daleth (Delta)](#Delta)
+* [Daleth (Delta)](#Delta-K)
 * [Vejur (Vega)](#Vega)
 * [Inon (Centaur)](#Centaur)
 * [Prometheus-T (Titan Transtage)](#Transtage)
@@ -61,23 +61,11 @@ _[Unatrrib - somewhere on reddit]_
 
 ![image](https://user-images.githubusercontent.com/12999059/57921923-6c5d6b80-7896-11e9-800f-1c93e5d6da90.png)
 
-## Delta
-### Delta K
+## Delta-K
 * Delta 2000
 * Delta II-6K, 7K, 7K Heavy
 
 ![image](https://user-images.githubusercontent.com/12999059/57921986-931ba200-7896-11e9-8611-6b3a69286f55.png)
-
-### Delta Cryogenic Upper Stage (DCSS) 4m
-* Delta 3000, 4000, 5000
-* Delta III, IV Medium
-
-_In development_
-
-### Delta Cryogenic Upper Stage (DCSS) 5m
-* Delta IV Medium+, Heavy
-
-_In development_
 
 ## Vega
 * Atlas-Vega
