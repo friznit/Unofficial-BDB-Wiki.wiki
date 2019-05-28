@@ -1,3 +1,5 @@
+Historical launch pads available for use with Kerbal Konstructs
+
 * TLC-19:	Titan II
 * TLC-34:	Saturn I
 * TLC-40:	SpaceX Falcon 9
