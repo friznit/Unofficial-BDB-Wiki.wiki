@@ -193,3 +193,6 @@ DCSS comes in two sizes (4m & 5m diameter / 2.5m & 3.125m KSP Scale), both power
 The Advanced Cryogenic Evolved Stage is still in development but is essentially an upgrade on the Centaur, with tankage widened to 5m (3.125m KSP scale) and powered by four enhanced RL10 engines.
 
 * Vulcan
+
+![image](https://user-images.githubusercontent.com/12999059/58511554-f8bf3680-8192-11e9-8def-4b14f2acd2e9.png)
+_Image: globalsecurity.org_
