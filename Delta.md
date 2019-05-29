@@ -10,7 +10,7 @@ After the Delta N, a four-digit [Delta Numbering System](https://en.wikipedia.or
 
 The Delta II included the Delta 6000 and 7000 series, with an additional Heavy variant of the latter using 9x GEM boosters.  Delta III (8000 series) replaced the two upper stages with a single Delta Cryogenic Second Stage (DCSS).  Delta IV (9000 series) introduced a widened first stage liquid hydrogen (LH2) Common Booster Core with RS-68 engine.
 
-Some of the more significant upgrades are listed here for reference but in the true spirit of Kerbal, Delta should be tailored to the mission.  Note that [Delta IV](Delta-IV) is not included in BDB but a reasonable analog can be built with stock parts.  Refer to the numbering guide if you want to emulate the Delta naming convention.
+Some of the more interesting variants are listed here for reference but in the true spirit of Kerbal, Delta should be tailored to the mission.  Note that [Delta IV](Delta-IV) is not included in BDB but a reasonable analog can be built with stock parts.  Refer to the numbering guide if you want to emulate the Delta naming convention.
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
