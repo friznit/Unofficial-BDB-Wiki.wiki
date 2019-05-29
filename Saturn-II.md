@@ -1,7 +1,9 @@
 ## Background
-Saturn II is a post-Apollo Saturn V derived concept, intended to create a lower-cost heavy launch vehicle based on Saturn V hardware and phase out production of the Saturn IB.  Variants include using just the S-II and S-IVB (INT-17), then strapping on various types of boosters from Titan (INT-18) or Minuteman (INT-20).
+Saturn II and the Modified Launch Vehicle programme are post-Apollo Saturn V derived concepts, intended to create a lower-cost heavy launch vehicles based on Saturn V hardware and phase out production of the Saturn IB.  Saturn II variants use just the S-II and S-IVB (INT-17), then strap on various types of boosters from Titan (INT-18) or Minuteman (INT-19).
 
-Alternative approaches use the S-IC and S-IVB (INT-20), reducing the number of first stage engines to compensate for the lower overall mass, or the INT-21 which uses S-IC and S-II second stage with no S-IVB upper stage.  A similar design launched Skylab, given that the orbital workshop was a converted S-IVB stage.
+Saturn V INT-20 uses the S-IC and S-IVB, skipping the S-II altogether and reducing the number of first stage engines to compensate for the lower overall mass.  INT-21 uses S-IC and S-II second stage with no S-IVB upper stage.  A similar design launched Skylab, given that the orbital workshop was a converted S-IVB stage.
+
+Saturn MLV features upgraded F-1A engines, stretched tanks for the S-IC and S-II, and upgraded HG-3 engines for both upper stages.
 
 Various post-Apollo optimised and stretched tankage is available, as well as alternative engine mounting plates for extra second or third stage engines.  Experimentation is encouraged!
 
@@ -9,13 +11,15 @@ Tags: Sarnus
 
 ## Variants
 
-|Launch Vehicle|First Stage|Boosters|Second Stage|
-|---|---|---|---|
-|Saturn II INT-17 |Sarnus S-II  |           |S-IVB       |
-|Saturn II INT-18 |Sarnus S-II  | 4x SRB1205|S-IVB       |
-|Saturn II INT-19 |Sarnus S-II  | 4x Minuteman|S-IVB     |
-|Saturn II INT-20 |Sarnus S-IC  | _2x SRB1207_|S-IVB     |
-|Saturn II INT-21 |Sarnus S-IC  | _4x SRB1207_|S-II      |
+|Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
+|---|---|---|---|---|
+|Saturn II INT-17 |Sarnus S-II  |             |S-IVB     ||
+|Saturn II INT-18 |Sarnus S-II  | 4x SRB1205  |S-IVB     ||
+|Saturn II INT-19 |Sarnus S-II  | 4x Minuteman|S-IVB     ||
+|Saturn V INT-20  |Sarnus S-IC  | 2x SRB1207  |S-IVB     ||
+|Saturn V INT-21  |Sarnus S-IC  | 4x SRB1207  |S-II      ||
+|Saturn V ELV     |Sarnus MS-IC | 4x SRB1207  |MS-II     |MS-IVB |
+|Saturn MLV-V-4   |Sarnus MS-IC-4| 4x SRB1205 |MS-II     |MS-IVB |
 
 ## Basic Build Guide
 From top to bottom
