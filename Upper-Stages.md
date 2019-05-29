@@ -153,7 +153,7 @@ The two Stage IUS is an Orbus-6 atop an Orbus-21.  Alternatives include two Orbu
 * Titan 34D
 * Titan IV (Third Stage)
 
-IUS build
+IUS Kitbash Build
 * 2.9m Stack Decoupler
 * Avionics Bay & RCS (2.9m diameter)
 * Orbus-6 SRM-2 (1.6m diameter)
