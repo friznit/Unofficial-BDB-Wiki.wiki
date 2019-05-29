@@ -40,8 +40,5 @@ The following describes the origins of some of the names used in Bluedog Design 
 * Prometheus = Titan
 * Sarnus = Saturn
 
-### Engines
+### Solids
 * Dioscuri = Castor
-* 
-* 
-
