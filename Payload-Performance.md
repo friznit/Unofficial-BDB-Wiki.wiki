@@ -4,6 +4,8 @@ Figures are based on Stock dV / TWR calculations and may vary with Kerbal Engine
 
 In some cases, higher payload performance may be achieved by adjusting thrust or fuel loads in the VAB (for example, for very high ISP rockets but with low TWR, reduce the amount of fuel on board or add _Moar Boosters™_ to increase payload capacity).
 
+![image](https://user-images.githubusercontent.com/12999059/58595875-faa7f900-8269-11e9-83f8-b98d5933a003.png)
+
 |Payload|LKO|LKO 2.6x|LKO 3x|
 |---|---|---|---|
 |Scout |214||110|
