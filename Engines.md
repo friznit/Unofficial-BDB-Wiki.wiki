@@ -12,7 +12,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |Apollo SPS|Apollo|Poodle|
 |BE-4|Vulcan||
 |F1|Saturn V S-IC|Mainsail; Mastadon|
-|H-1 (rebranded RS-27 for Delta 2K)|Saturn I, IB; Delta 2K||
+|H-1 (rebranded RS-27 for Delta 2K)|Saturn I, IB; Delta 2K|Sarnus-LE1F-2214 "Regor"|
 |HG-3|Saturn IB-B; MLV; INT-17||
 |J-2|Saturn V S-II, S-IVB|Skiff; BDB Sarnus HE2J-515 "Dnoces"|
 |J-2X|Ares, SLS Blk II|Rhino; Cryo Ct-2X Tunguska|
