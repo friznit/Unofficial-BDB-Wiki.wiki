@@ -15,7 +15,7 @@ Some of the more interesting variants are listed here for reference but in the t
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
 | Delta N 'Super Six' | Long Tank Thor; LR-79-7 (MB-3) | 6x Dioscuri 2         | Delta E      | Staara-37    |
-| Delta 1K 'Straight Eight'| Ext Long tank; LR-79-7 (MB-3) | 9x Dioscuri 2         | Delta P      | Staara-37    |
+| Delta 1K 'Straight Eight'| Ext Long Tank; LR-79-7 (MB-3) | 9x Dioscuri 2         | Delta P      | Staara-37    |
 | Delta II-7925H      | Extra ELT; RS-27A           | 9x Emerald            | Delta K      | Staara-48BV  |
 | Delta III-8K        | Extra ELT; RS-27A           | 9x Emerald            | DCSS 4m      |              |
 
