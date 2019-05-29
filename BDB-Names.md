@@ -1,5 +1,5 @@
 ## Name Origins
-The following describes the origins of some of the names used in Bluedog Design Bureau for those curious. This is by no means exhaustive as it does not even begin to cover the names of many of the individual engines and other parts. However it should provide insight into the kind of inane logic that comes into generating names for BDB parts. As a general rule of thumb, most parts that need a “name” in their description get a name based on the first interesting word on their Wikipedia page.
+The following describes the origins of some of the names used in Bluedog Design Bureau for those curious. This is by no means exhaustive. However it should provide insight into the kind of inane logic that comes into generating names for BDB parts. As a general rule of thumb, most parts that need a “name” in their description get a name based on the first interesting word on their Wikipedia page.
 
 1. Hermes - Hermes is the Greek name for the Roman god Mercury. The name was chosen by PassingLurker, who originally made the Bloeting Corp parts.
 1. Viklun - Named after former Overkill composer Simon Viklund. Appropriate for a Viking rocket.
