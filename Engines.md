@@ -9,8 +9,9 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |AJ10-138|Titan III Transtage|BDB Prometheus-T Transtage|
 |AJ10-190|SS OMS; Orion SM|reDirect xx|
 |BE-4|Vulcan||
-|F1|Saturn V S-IC|Mainsail; Mastadon|
-|H-1 (rebranded RS-27 for Delta 2K)|Saturn I, IB; Delta 2K|BDB Sarnus-LE1F-2214 "Regor"|
+|F-1|Saturn V S-IC|Mainsail; Mastadon; BDB Sarnus-LE1F-2214 "Regor"|
+|H-1 (rebranded RS-27 for Delta 2K)|Saturn I, IB; Delta 2K|BDB Sarnus-HD1-260 "Navi" & HC1-280 "Grivan"|
+|M-1|Saturn V Proposal (Unused)|Rhino|
 |HG-3|Saturn IB-B; MLV; INT-17|Available via MM patch in BDB Optionals|
 |J-2|Saturn V S-II, S-IVB|Skiff; BDB Sarnus HE2J-515 "Dnoces"|
 |J-2X|Ares, SLS Blk II|Rhino; Cryo Ct-2X Tunguska|
@@ -19,23 +20,20 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |LR-87|Titan|Bobcat; BDB Prometheus-I LR87-3 “Perses”; Prometheus-II LR87-548 “Pallas”; Prometheus-IV LR87-605 “Astreous”|
 |LR-89|Atlas|MUO-89 "Buzzard"|
 |LR-91|Titan|Cheetah; Prometheus-I LR91-3 “Letto”; Prometheus-II LR91-167 “Lelantos”; Prometheus-IV LR91-177 "Asteria"|
-|LR-101||Cub Vernier|
+|LR-101|Atlas|Cub Vernier|
 |LR-105|Atlas|MUO-105 "Vulture"|
-|M1|Saturn|Rhino|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
-|RL-10|Centaur; S-IV|Skipper|
+|RL-10A|Centaur; S-IV|Skipper; BDB Inon-R-10A "Isor" (& Upgrades)|
 |RL-10B2|DCSS|Cryo Ct-10 Chelyabinsk; Restock+ Corgi Cluster|
 |RL-10C|Centaur V, EUS, OmegA||
 |RS-25 (SSME)|STS; SLS|Restock Vector|
 |RS-25 Cluster||Mammoth|
-|RS-27|Delta 2K, 3K, 5K, 6K|Daleth-SSR-27a "Darkah"|
-|RS-27A|Delta 7K|BDB|
+|RS-27|Delta 2K, 3K, 5K, 7K|BDB Daleth-SSR-27a "Darkah"|
 |RS-56|Atlas II|MUO-89 "Buzzard" (Upgraded)|
-|RL-60|||
-|RS-68|Delta IV|Cyro Ks-68 Mars|
+|RS-68|Delta IV|Cryo Ks-68 Mars|
 |RD-107/8|R-7 (USSR)|Kodiak|
 |RD-120|Zenit-2 (USSR/Ukraine)|Ct-65 Yucutan|
-|RD-180|Atlas V|BDB|
+|RD-180|Atlas V|BDB "Czar"|
 |S-3D|Jupiter/Juno II, Juno IV, Thor|BDB Chryslus-3DS "Polaris"|
 |Vulcain|Ariane 5|Cryo VL-1 Volcano|
 |X-405H|Vega|BDB Vejur-E78 "Decker"|
