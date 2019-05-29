@@ -2,15 +2,12 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 
 |Engine|Used On|KSP Analogue|
 |---|---|---|
-|AJ10-104|Thor Ablestar|BDB Fenris-18 "Alphastar"|
-|AJ10-118|Vanguard, Atlas & Thor Able|BDB Viklun-12 "Alpha"|
-|AJ10-118F|D1000, Delta F|BDB |
-|AJ10-118K|Delta-K (Delta II Upper Stage)|BDB Daleth-K-5-75 "Bahdal"|
-|AJ10-137|Apollo SM|Wolfhound; BDB |
+|AJ10-104|Ablestar|BDB Fenris-18 "Alphastar"|
+|AJ10-118|Able; Delta Upper Stage|BDB Viklun-12 "Alpha" (& upgrades)|
+|AJ10-118K|Delta-K|BDB Daleth-K-5-75 "Bahdal"|
+|AJ10-137|Apollo SM|Wolfhound; BDB Kane-11-SE60|
 |AJ10-138|Titan III Transtage|BDB Prometheus-T Transtage|
-|AJ10-190|SS OMS; Orion SM||
-|AJ11|Barbarian||
-|Apollo SPS|Apollo|Poodle; BDB Kane-11-SE60|
+|AJ10-190|SS OMS; Orion SM|reDirect xx|
 |BE-4|Vulcan||
 |F1|Saturn V S-IC|Mainsail; Mastadon|
 |H-1 (rebranded RS-27 for Delta 2K)|Saturn I, IB; Delta 2K|BDB Sarnus-LE1F-2214 "Regor"|
@@ -41,4 +38,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |RD-180|Atlas V|BDB|
 |S-3D|Jupiter/Juno II, Juno IV, Thor|BDB Chryslus-3DS "Polaris"|
 |Vulcain|Ariane 5|Cryo VL-1 Volcano|
+|X-405H|Vega|BDB Vejur-E78 "Decker"|
 |XLR50|Vanguard|BDB Viklun-50 "Viking"|
+|XLR81|Agena A, B|BDB Belle-A-25 "Hadar"|
+|XLR81-BA-11|Agenda D|BDB Belle-D-35 "Mafuni"|
