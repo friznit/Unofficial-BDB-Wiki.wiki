@@ -28,10 +28,6 @@ From top to bottom
 
 ![image](https://user-images.githubusercontent.com/12999059/58325975-654cd500-7e23-11e9-80b0-1a59a7a4f210.png)
 
-![image](https://user-images.githubusercontent.com/12999059/58330250-66373400-7e2e-11e9-9804-d33348f38d80.png)
-![image](https://user-images.githubusercontent.com/12999059/58330361-a0083a80-7e2e-11e9-96b8-1545a03ec20c.png)
-![image](https://user-images.githubusercontent.com/12999059/58330146-2bcd9700-7e2e-11e9-92ef-fd1c6c53b7cf.png)
-
 ![image](https://user-images.githubusercontent.com/12999059/58594165-d39af880-8264-11e9-8693-1b5f231e69bd.png)
 
 _Saturn IB "Big G", Saturn 1B-CE & Saturn IB Apollo_
