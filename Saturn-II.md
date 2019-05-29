@@ -1,5 +1,5 @@
 ## Background
-Saturn MLV II is a post-Apollo Saturn V derived concept, intended to create a lower-cost heavy launch vehicle based on Saturn V hardware and phase out production of the Saturn IB.  Variants include using just the S-II and S-IVB (INT-17), then strapping on various types of boosters from Titan (INT-18) or Minuteman (INT-20).
+Saturn II is a post-Apollo Saturn V derived concept, intended to create a lower-cost heavy launch vehicle based on Saturn V hardware and phase out production of the Saturn IB.  Variants include using just the S-II and S-IVB (INT-17), then strapping on various types of boosters from Titan (INT-18) or Minuteman (INT-20).
 
 Alternative approaches use the S-IC and S-IVB (INT-20), reducing the number of first stage engines to compensate for the lower overall mass, or the INT-21 which uses S-IC and S-II second stage with no S-IVB upper stage.  A similar design launched Skylab, given that the orbital workshop was a converted S-IVB stage.
 
