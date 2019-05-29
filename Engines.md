@@ -2,11 +2,12 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 
 |Engine|Used On|KSP Analogue|
 |---|---|---|
-|AJ10-101|Atlas & Thor Able||
-|AJ10-118F|D1000, Delta F||
-|AJ10-118K|Delta-K (Delta II Upper Stage)||
-|AJ10-137|Apollo SM|Wolfhound|
-|AJ10-138|Vanguard Able||
+|AJ10-104|Thor Ablestar|BDB Fenris-18 "Alphastar"|
+|AJ10-118|Vanguard, Atlas & Thor Able|BDB Viklun-12 "Alpha"|
+|AJ10-118F|D1000, Delta F|BDB |
+|AJ10-118K|Delta-K (Delta II Upper Stage)|BDB Daleth-K-5-75 "Bahdal"|
+|AJ10-137|Apollo SM|Wolfhound; BDB |
+|AJ10-138|Titan III Transtage|BDB Prometheus-T Transtage|
 |AJ10-190|SS OMS; Orion SM||
 |AJ11|Barbarian||
 |Apollo SPS|Apollo|Poodle; BDB Kane-11-SE60|
