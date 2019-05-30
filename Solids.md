@@ -17,7 +17,7 @@ Tags: MX, Minotaur, Athena
 |Athena I|Castor 120|Castor 30||Minerva Orbit Adjust Module||
 |Athena IIc|Castor 120|Castor 120|Castor 30|Minerva Orbit Adjust Module||
 
-Athena's Castor 120 first stage is derived from the Peacekeeper SR-118 first stage so the same part is used for both engines.
+Athena's Castor 120 first stage is derived from the Peacekeeper SR-118 first stage so the same part is used for both engines.  The first Athena I and II designs features an Orbus 21D upper stage but this was later changed to the Castor 30 (technically Athena Ic & IIc)
 
 ## Basic Build Guide
 There are 4 primary engines that are combined to make the two core stacks plus alternates. They are the dual role SR-118/Castor 120, SR-119, SR-120 and Castor 30. There is also a Castor 30XL, a related motor that is not used in the canon build for any of these rockets.
