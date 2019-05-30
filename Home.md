@@ -4,7 +4,7 @@ Something I'm maintaining privately for myself, mostly filling in the gaps in ex
 ## Caveats & Disclaimers
 This is a game inspired by real events, not a simulation striving for realism.
 
-Quite apart from the massive engineering challenges, space programmes have been riven by political, economic, budgetary and legal issues throughout a long and exciting history.  For every rocket that launched into space, there are hundreds of theoretical design concepts that never made it.  Many are simple variations on a theme.  Some of are really interesting.  A few are truly bonkers.
+Quite apart from the massive engineering challenges, space programmes have been riven by political, economic, budgetary and legal issues throughout a long and exciting history.  For every rocket that launched into space, there are hundreds of theoretical design concepts that never made it.  Many are simple variations on a theme.  Some are really interesting.  A few are truly bonkers.
 
 When is a Thor a Delta?  Is Delta the upper stage or the whole rocket?  What is the difference between Atlas Centaur and Common Centaur? Is it Common Booster Core or Common Core Booster?  Why is Saturn II a later version than Saturn V but not the same as Saturn MLV?  Why can I find no reference to Saturn IC? Is Juno I the same as Juno II the same as Jupiter the same as Redstone?  It's certainly mighty confusing for the uninitiated.
 
