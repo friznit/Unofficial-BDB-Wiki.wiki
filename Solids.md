@@ -1,5 +1,5 @@
 ## Background
-Peacekeeper (also known as MX for Missile eXperimental) was originally a land based ICBM. The private launch firm Orbital Sciences Corporation subsequently developed Minotaur, a civilian satellite launch system using old Peacekeeper components.  Athena is purpose built solid-fuelled SLV developed by Lockheed.  The Athena III proposal features a Space Shuttle Solid Rocket Booster topped by a Castor 120 with Castor 30 upper stage and OAM.
+Peacekeeper (also known as MX for Missile eXperimental) was originally a land based ICBM. The private launch firm Orbital Sciences Corporation subsequently developed Minotaur, a civilian satellite launch system using old Peacekeeper components.   Athena is purpose built solid-fuelled SLV developed by Lockheed.  The Athena III proposal features a Space Shuttle Solid Rocket Booster topped by a Castor 120 with Castor 30 upper stage and OAM.
 
 These solid-fuelled rockets have a very high TWR and will flip if not flown properly.  The first stage thrust slider can be set to 75% or so to reduce dynamic pressure loads and permit more steering during ascent.  All rockets require RCS turned on for roll control. It is advisable to start with the RCS of your payload disabled so it is not used during ascent.
 
@@ -14,8 +14,7 @@ Tags: MX, Minotaur, Athena
 |Peacekeeper/MX|SR-118|SR-119|SR-120|Paxus Post Boost Vehicle|Black paint|
 |Minotaur IV|SR-118|SR-119|SR-120|Pulgasari Guidance & Control Assembly|White paint|
 |Minotaur V|SR-118|SR-119|SR-120|Star-48BV|Star-37FM Fifth Stage|
-|Athena I|Castor 120|Orbus 21D||Minerva Orbit Adjust Module||
-|Athena Ic|Castor 120|Castor 30||Minerva Orbit Adjust Module||
+|Athena I|Castor 120|Castor 30||Minerva Orbit Adjust Module||
 |Athena IIc|Castor 120|Castor 120|Castor 30|Minerva Orbit Adjust Module||
 
 Athena's Castor 120 first stage is derived from the Peacekeeper SR-118 first stage so the same part is used for both engines.
