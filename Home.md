@@ -8,7 +8,7 @@ Quite apart from the massive engineering challenges, space programmes have been 
 
 It's mighty confusing for the uninitiated.  When is a Thor a Delta?  Is Delta the upper stage or the whole rocket?  What is the difference between Atlas Centaur and Common Centaur? Is it Common Booster Core or Common Core Booster?  Why is Saturn II a later version than Saturn V but not the same as Saturn MLV?  Why can I find no reference to Saturn IC? Is Juno I the same as Juno II the same as Jupiter the same as Redstone?  Who ate all the snacks anyway?
 
-This wiki does not claim to cover every US rocket ever conceived.  There are plenty of lovingly maintained resources for that.  The aim here is to cover some of the more popular, unique or interesting rockets that can be built using the BDB mod parts (and maybe a few others besides), with instructions for how to put them together convincingly and call them roughly they right thing so that you can at least pretend you're playing a credibly realistic space programme.
+This wiki does not claim to cover every US rocket ever conceived.  There are plenty of lovingly maintained resources for that.  The aim here is to highlight some of the more popular, unique or interesting rockets that can be built using the BDB mod parts (and maybe a few others besides), with instructions for how to put them together convincingly and call them roughly they right thing so that you can at least pretend you're playing a credibly realistic space programme.
 
 It's probably all wrong anyway.
 
