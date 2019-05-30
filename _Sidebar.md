@@ -8,7 +8,6 @@
 * 1.5m
    * [Jupiter/Juno II-IV](Jupiter)
    * [MX/Minotaur/Athena](Solids)
-   * [MX](Mx)
    * [Thor](Thor)
    * [Delta](Delta)
 * 1.875m
