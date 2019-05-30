@@ -1,5 +1,9 @@
 ## Background
-The smallest canon launch vehicle in the inventory, Scout can be a bit tricky to fly. It may be necessary to adjust the maximum thrust for each stage (dependent on payload) to keep it controllable. Additionally, while the second and third stage both have RCS, it is probably advisable to link them to action groups to make sure only the stage currently firing is active.
+The Solid Controlled Orbital Utility Test system (Scout) is designed to place small satellites into orbit.  It is the first multistage orbital launch vehicle to be entirely composed of solid fuel stages and uses a combination of parts from Jupiter, Polaris, Sergeant and Vanguard.  The last real launch of Scout G-1 in 1994 delivered a Miniature Sensor Technology Integration Series 2 (MSTI-2) military spacecraft with a mass of 163 kg.
+
+The smallest canon launch vehicle in the BDB inventory, Scout can be a bit tricky to fly. It may be necessary to adjust the maximum thrust for each stage (dependent on payload) to keep it controllable. Additionally, while the second and third stage both have RCS, it is advisable to link them to action groups to make sure only the stage currently firing is active.
+
+![image](https://user-images.githubusercontent.com/12999059/57931904-7ccf0f80-78b1-11e9-90e9-6b4e6efd4626.png)
 
 Tags: Scout
 
@@ -18,8 +22,6 @@ Tags: Scout
 * G 1974 until retirement in 1994
 ## Basic Build Guide
 From top to bottom
-
-![image](https://user-images.githubusercontent.com/12999059/57931904-7ccf0f80-78b1-11e9-90e9-6b4e6efd4626.png)
 
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/57931934-8ce6ef00-78b1-11e9-8576-5718fc7b987f.png" align="right" />
