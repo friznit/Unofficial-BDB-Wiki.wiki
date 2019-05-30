@@ -1,6 +1,15 @@
 ## Reference for BDB and some other bits
 Something I'm maintaining privately for myself, mostly filling in the gaps in existing BDB wiki whilst attempting to maintain the same look and feel.   More than happy to share / copy anything useful to the official BDB wiki if it helps.
 
+## Caveats & Disclaimers
+This is a game inspired by reality not a simulation striving for realism.  Quite apart from the massive engineering challengies, space programmes have been riven by political, economic, budgetary and legal issues throughout a long and exciting history.  For every rocket that launched into space, there are hundreds of theoretical design concepts that never made it.  Some of these are really interesting.  Many are variations on a single theme.  A few are truly bonkers.
+
+When is a Thor a Delta?  Is Delta the upper stage or the whole rocket?  What is the difference between Atlas Centaur and Common Centaur? Is it Common Booster Core or Common Core Booster?  Why is Saturn II a later version than Saturn V but not the same as Saturn MLV?  Why can I find no reference to Saturn IC? Is Juno I the same as Juno II the same as Jupiter the same as Redstone?  It's certainly mighty confusing for the uninitiated.
+
+This wiki does not claim to cover every US rocket ever conceived.  There are plenty of lovingly maintained resources for that.  The aim here is to cover some of the more popular, unique or interesting rockets that can be built using the BDB mod parts (and maybe a few others besides), with instructions for how to put them together convincingly and call them roughly they right thing so that you can at least pretend you're playing a credibly realistic space programme.
+
+It's probably all wrong anyway.
+
 ![image](https://user-images.githubusercontent.com/12999059/58372985-fc965300-7f1d-11e9-9231-5774c7f89149.png)
 
 ### Launch Sequence
