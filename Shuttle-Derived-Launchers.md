@@ -1,7 +1,7 @@
 ## Background
 * Constellation (Ares)
-* Direct / Jupiter
-* Space Launch System
+* Direct (Jupiter)
+* Space Launch System (Artemis)
 * OmegA
 
 Shuttle Derived Vehicles (SDVs) aim to reuse technology and components from the shuttle programme.
