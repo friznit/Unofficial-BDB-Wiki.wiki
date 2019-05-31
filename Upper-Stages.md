@@ -89,7 +89,7 @@ Centaur D-1A uses an extended Inon-D3-1800 fuel tank but is otherwise similar to
 * Saturn H03 (Third Stage)
 
 ### Centaur II
-Centaur II / Centaur II upgrade extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas IIIB) RL10A-4 engines.
+Centaur II extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas IIIB) RL10A-4 engines.
 * Atlas II, III
 
 ![Inon II](https://user-images.githubusercontent.com/12999059/57926486-50ac9200-78a3-11e9-9c17-f032b748d556.png)
