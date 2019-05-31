@@ -17,10 +17,6 @@ OmegA is the Orbital ATK plan for a next gen launcher using a Space Shuttle SRB 
 ![image](https://user-images.githubusercontent.com/12999059/58720240-27baef80-83c1-11e9-95e8-e021f25573d9.png)
 OmegAAAAA
 
-Mod: [reDirect](https://forum.kerbalspaceprogram.com/index.php?/topic/172187-16x-redirect-stockalike-orion-sls-shuttle-derived-launchers-craft-files-v096/) by benjee
-
-SLS 
-
 ## Variants
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
