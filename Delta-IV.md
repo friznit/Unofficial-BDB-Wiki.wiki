@@ -1,7 +1,9 @@
 ## Background
-Delta IV parts are not included in the BDB mod but a reasonable analogue can be built with stock parts and augmented with Restock and Cryoengines mods if desired, and Tweakscale is also required to get a consistent scale (actual 5m diameter = 3.125m KSP scale)
+A reasonable Delta IV analogue can be built with stock parts and augmented with Restock and Cryoengines mods.  Tweakscale is also required to get a consistent scale (actual 5m diameter = 3.125m KSP scale).
 
 Delta IV is designed to launch payloads into orbit for the Evolved Expendable Launch Vehicle (EELV) program and for the commercial satellite business.  The Delta IV Small proposition would have used a single Common Booster Core (CBC), a Delta II second stage and an optional Star 48B third stage inside a Delta II payload fairing.  Delta IV Medium (Delta 9040) features a single CBC and a modified Delta III second stage topped by a 4m or 5m fairing.  Delta IV  Medium+ adds 2 or 4x GEM-60 SRBs while Delta IV Heavy (Delta 9250H) uses 2 strap on CBC's in place of the SRB's.
+
+Mods: Restock, Cryoengines, Tweakscale.  Credit to Zorg for the inspiration.
 
 ## Variants
 
