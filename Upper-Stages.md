@@ -101,7 +101,7 @@ Like Centaur II, Centaur III can use either one RL10-C (Single Engine Centaur) o
 ![Inon V](https://user-images.githubusercontent.com/12999059/57928814-9c623a00-78a9-11e9-8f0b-982372d5d206.png)
 
 ### Centaur V
-Not to be confused with Atlas V Centaur, Centaur V is in development for the Vulcan rocket and integrates technology from the ACES project.  Centaur V features a widened 5.4m tank to match the diameter of the Vulcan core and a cluster of four BE-3 or RL-10 engines.
+Not to be confused with Atlas V Centaur, Centaur V is in development for the Vulcan rocket and integrates technology from the ACES project.  Centaur V features a widened 5.4m (3.375m KSP scale) tank to match the diameter of the Vulcan core and a cluster of four BE-3 or RL-10 engines.
 * Vulcan
 
 ### Centaur G Prime / STS
