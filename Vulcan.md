@@ -17,7 +17,7 @@ From top to bottom
 
 ### Upper Stage
 * ACES (4x RL10C or 1x BE3)	
-* Common Centaur (1 or 2x RL10C)	
+* Centaur V (1 or 2x RL10C)	
 
 ### First Stage
 * 2x BE4 Engines
