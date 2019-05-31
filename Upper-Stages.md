@@ -95,7 +95,7 @@ Centaur II extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas
 ![Inon II](https://user-images.githubusercontent.com/12999059/57926486-50ac9200-78a3-11e9-9c17-f032b748d556.png)
 
 ### Centaur V (Common Centaur)
-Like Centaur II, Centaur V can use either one (Single Engine Centaur) or two (Dual Engine Centaur) RL10A-4 engines although one is more common.
+Like Centaur II, Centaur V can use either one RL10-C (Single Engine Centaur) or two RL-10-A (Dual Engine Centaur) engines.
 * Atlas IIIB, V, V Heavy
 * Vulcan
 
