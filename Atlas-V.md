@@ -9,17 +9,17 @@ Tags: Muo, Inon
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Remarks|
 |---|---|---|---|---|
-| Atlas V 4x1 | |0-3x AJ-60A | Inon V SEC | 2.5m Interstage & Fairing on Centaur  |
-| Atlas V 5x1 | |0-5x AJ-60A | Inon V SEC | Single Engine Centaur inside 3.5m Fairing |
-| Atlas V 552 | |5x AJ-60A   | Inon V DEC | Dual Engine Centaur                   |
-| Atlas V Heavy| |2x CCB     | Inon V DEC | |
+| Atlas V 4x1 | |0-3x AJ-60A | Inon III SEC | 2.5m Interstage & Fairing on Centaur  |
+| Atlas V 5x1 | |0-5x AJ-60A | Inon III SEC | Single Engine Centaur inside 3.5m Fairing |
+| Atlas V 552 | |5x AJ-60A   | Inon III DEC | Dual Engine Centaur                   |
+| Atlas V Heavy| |2x CCB     | Inon III DEC | |
 
 ## Basic Build Guide
 From top to bottom
 
 ### Upper Stage
-The 400 and 500 series typically use a Single Engine Centaur V (Common Centaur) as the second stage, though Dual Engine Centaur is available.
-* Centaur V (Common Centaur)
+The 400 and 500 series typically use a Single Engine Centaur III (Common Centaur) as the second stage, though Dual Engine Centaur is available.
+* Centaur III (Common Centaur)
 
 ![image](https://user-images.githubusercontent.com/12999059/57980027-6645c700-7a1d-11e9-8ac2-1d4bda260ae1.png)
 
