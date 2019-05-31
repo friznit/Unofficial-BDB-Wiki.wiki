@@ -46,9 +46,9 @@
 ### Other Rockets (Non BDB)
 - - - -
 * [Delta IV](Delta-IV)
+* [Shuttle Derived LVs](Ares)
 * [Vulcan](Vulcan)
 * [OmegA](OmegA)
-* [Ares](Ares)
 
 ### Reference
 * [Payload Performance](Payload-Performance)
