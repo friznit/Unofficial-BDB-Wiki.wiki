@@ -101,12 +101,12 @@ Like Centaur II, Centaur V can use either one RL10-C (Single Engine Centaur) or 
 
 ![Inon V](https://user-images.githubusercontent.com/12999059/57928814-9c623a00-78a9-11e9-8f0b-982372d5d206.png)
 
-### Centaur T
+### Centaur G
 * Titan IV
 
 ![image](https://user-images.githubusercontent.com/12999059/57922040-be05f600-7896-11e9-936a-141b6f7363b8.png)
 
-### Centaur G
+### Centaur G Prime / STS
 * Space Shuttle
 
 ![image](https://user-images.githubusercontent.com/12999059/57922630-14bfff80-7898-11e9-975c-1b50a15fa986.png)
