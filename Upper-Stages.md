@@ -74,13 +74,13 @@ _[Unatrrib - somewhere on reddit]_
 
 ## Centaur
 ### Centaur D
-Centaur C with upgraded RL10A-3 engines.
+Atlas Centaur D was the first operational Centaur upper stage using upgraded RL10A-3 engines.
 * Atlas Centaur LV-3C, SLV-3C, G
 
 ![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
 
 ### Centaur D-1A
-Centaur D-1A uses an extended Inon-D3-1800 fuel tank but is otherwise similar to the D.
+Centaur D-1A uses an extended Inon-D3-1800 fuel tank and designed for use on both Atlas and Titan.
 * Atlas SLV-3D, G (Centaur D-1A / D-1AR)
 * Atlas I (Centaur I)
 * Titan IIIE Third Stage (Centaur D-1T)
@@ -94,22 +94,26 @@ Centaur II extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas
 
 ![Inon II](https://user-images.githubusercontent.com/12999059/57926486-50ac9200-78a3-11e9-9c17-f032b748d556.png)
 
-### Centaur V (Common Centaur)
-Like Centaur II, Centaur V can use either one RL10-C (Single Engine Centaur) or two RL-10-A (Dual Engine Centaur) engines.
+### Centaur III (Common Centaur)
+Like Centaur II, Centaur III can use either one RL10-C (Single Engine Centaur) or two RL-10-A (Dual Engine Centaur) engines.  Often referred to as Atlas V Centaur.
 * Atlas IIIB, V, V Heavy
-* Vulcan
 
 ![Inon V](https://user-images.githubusercontent.com/12999059/57928814-9c623a00-78a9-11e9-8f0b-982372d5d206.png)
 
-### Centaur G
-* Titan IV
-
-![image](https://user-images.githubusercontent.com/12999059/57922040-be05f600-7896-11e9-936a-141b6f7363b8.png)
+### Centaur V
+Not to be confused with Atlas V Centaur, Centaur V is in development for the Vulcan rocket and integrates technology from the ACES project.  Centaur V features a widened 5.4m tank to match the diameter of the Vulcan core and a cluster of four BE-3 or RL-10 engines.
+* Vulcan
 
 ### Centaur G Prime / STS
 * Space Shuttle
 
 ![image](https://user-images.githubusercontent.com/12999059/57922630-14bfff80-7898-11e9-975c-1b50a15fa986.png)
+
+### Centaur T
+A modified version of the Centaur G Prime for use on Titan IV
+* Titan IV
+
+![image](https://user-images.githubusercontent.com/12999059/57922040-be05f600-7896-11e9-936a-141b6f7363b8.png)
 
 ## Transtage
 * Titan IIIA, IIIC, 34D
