@@ -21,7 +21,7 @@ Tags: Bossart
 | Atlas IIA            | BMMM RS56-OBA         | Inon II      | 2.5m Fairing     |
 | Atlas IIAS           | BMMM RS56-OBA         | Inon II      | 4x Dioscuri Perseir SRB |
 | Atlas IIIA           | BMMMM RD-180          | Inon II      | Single Engine Centaur |
-| Atlas IIIB           | BMMMM RD-180          | Inon V       | Dual Engine Centaur   |
+| Atlas IIIB           | BMMMM RD-180          | Inon III     | Dual Engine Centaur   |
 
 ## Basic Build Guide
 
