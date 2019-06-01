@@ -1,10 +1,9 @@
 ## Background
+Shuttle Derived Vehicles (SDVs) aim to reuse technology and components from the shuttle programme.
 * Constellation (Ares)
 * Direct (Jupiter)
 * Space Launch System (Artemis)
 * OmegA
-
-Shuttle Derived Vehicles (SDVs) aim to reuse technology and components from the shuttle programme.
 
 ### Constellation
 The Constellation Programme included the Orion Crew Exploration Vehicle, Altair lander and Ares launch vehicles.
