@@ -23,4 +23,5 @@ From top to bottom
 * 2/4/5x UA1207 SRB
 
 ![3L2](https://user-images.githubusercontent.com/12999059/57971547-64c9bf80-7987-11e9-9e51-9ceb699cc34b.png)
-Titan 3L2
+
+_Titan 3L2_
