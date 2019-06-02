@@ -10,7 +10,7 @@ Tags: Konan, Barbarian
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
 | Titan 3L2 | LDC-1 4x LR87-AJ11 | 2/4x UA1207 SRB | LDC-2 LR-91 | Inon D |
-| Barbarian MM | MM-1 4x LR87-AJ11 | 5x UA1207 SRB | MM-2 LR-87 | |
+| Barbarian | 4x LR87-AJ11 | 5x UA1207 SRB | 1x LR-87 | |
 
 ## Basic Build Guide
 From top to bottom
