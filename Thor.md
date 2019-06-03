@@ -22,7 +22,7 @@ From top to bottom
 ### Upper Stages
 * Alpha
 * Alphastar
-* Star-37BV PAM
+* Staara-37BV PAM
 * Belle
 * Daleth
 
