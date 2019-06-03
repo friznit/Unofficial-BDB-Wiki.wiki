@@ -25,4 +25,4 @@ From top to bottom
 * 2x BE4 Engines
 
 ![image](https://user-images.githubusercontent.com/12999059/58381776-7d565d00-7fb9-11e9-916c-3b7691de86ef.png)
-_Vulcan 542_
+_Vulcan 542_ from the ULA website
