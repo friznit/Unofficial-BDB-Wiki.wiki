@@ -1,5 +1,5 @@
 ## Reference for BDB and some other bits
-This is an UNOFFICIAL wiki for the Bluedog Design Bureau mod for KSP, plus some other bits.  All errors and omissions are strictly mine and nothing to do with the original mod authors.  If you spot errors, feel free to stick it in an issue ticket and I'll amend.  Just don't go bothering JSO or Cobaltwolf about it or the mod gods will have to start killing puppies.
+This is an UNOFFICIAL wiki for the Bluedog Design Bureau mod for KSP, plus some other bits.  All errors and omissions are strictly mine and nothing to do with the original mod authors.  If you spot errors feel free to stick it in an issue ticket and I'll amend.  Just don't go bothering JSO or Cobaltwolf about it or the mod gods will have to start killing puppies.
 
 ### Caveats & Disclaimers
 This is a game inspired by real events, not a simulation striving for realism.
@@ -8,7 +8,7 @@ Quite apart from the massive engineering challenges, space programmes have been 
 
 It's mighty confusing for the uninitiated.  When is a Thor a Delta?  Is Delta the upper stage or the whole rocket?  What is the difference between Atlas Centaur and Common Centaur? Is it Common Booster Core or Common Core Booster?  Why is Saturn II a later version than Saturn V but not the same as Saturn MLV?  Why can I find no reference to Saturn IC? Is Juno I the same as Juno II the same as Jupiter the same as Redstone?  Who ate all the snacks anyway?
 
-This wiki does not claim to cover every US rocket ever conceived.  There are plenty of lovingly maintained resources for that.  The aim here is to highlight some of the more popular, unique or interesting rockets that can be built using the BDB mod parts (and maybe a few others besides), with instructions for how to put them together convincingly and call them roughly they right thing so that you can at least pretend you're playing a credibly realistic space programme.
+This wiki does not claim to cover every US rocket ever conceived.  There are plenty of lovingly maintained resources for that.  The aim here is to highlight some of the more popular, unique or interesting rockets that can be built using the BDB mod parts (and a few other bits), with instructions for how to put them together and call them roughly the right thing so that you can at least pretend you're playing a credibly realistic space programme.
 
 It's probably all wrong anyway.
 
