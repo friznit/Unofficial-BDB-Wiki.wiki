@@ -16,7 +16,7 @@ Tags: Bossart
 | Atlas SLV-3B         | BMMT LR79-7           | Belle D      |                  |
 | Atlas SLV-3C         | BMM LR79-7            | Inon D       |                  |
 | Atlas SLV-3D         | BMM LR79-7            | Inon D-1A    |                  |
-| Atlas E/F/G/H/I      | BMMS LR79-7           | _Inon D-1A_  | HA2-340 (BDB Extras)|
+| Atlas E/F/G/H/I      | BMMS LR79-7           | Inon D-1A    | HA2-340 (BDB Extras)|
 | Atlas II             | BMMM RS56-OBA         | Inon II      | Straight Fairing |
 | Atlas IIA            | BMMM RS56-OBA         | Inon II      | 2.5m Fairing     |
 | Atlas IIAS           | BMMM RS56-OBA         | Inon II      | 4x Dioscuri Perseir SRB |
