@@ -1,5 +1,5 @@
 ## Reference for BDB and some other bits
-This is an UNOFFICIAL wiki for the Bluedog Design Bureau mod for KSP, plus some other bits.  All errors and omissions are strictly mine and nothing to do with the original mod authors.  If you spot errors feel free to stick it in an issue ticket and I'll amend.  Just don't go bothering JSO or Cobaltwolf about it or the mod gods will have to start killing puppies.
+This is an UNOFFICIAL wiki for the Bluedog Design Bureau mod for KSP, plus some other bits.  Credit for 99% of this goes to Cobaltwolf and JSO.  I just filled in the gaps.  All errors and omissions are strictly mine and nothing to do with the original mod authors.  If you spot errors feel free to stick it in an issue ticket and I'll amend.  Just don't go bothering JSO or Cobaltwolf about it or the mod gods will have to start killing puppies.
 
 ### Caveats & Disclaimers
 This is a game inspired by real events, not a simulation striving for realism.
