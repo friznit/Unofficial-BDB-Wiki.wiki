@@ -1,7 +1,7 @@
 ## Background
 Large Diameter Core (LDC) Titan was a never-flown proposal to handle heavier MOL payloads than the Titan 3M.  Employing four LR87-AJ11 engines, UA1207 SRBs, a single LR-91 second stage and a Centaur D upper stage, it would have been able to lift 36 tonnes to near-polar orbit.
 
-The Zenith Star laser missile defence programme dusted off the concept 20 years later.  Barbarian MM features the same booster but uses a single LR-87-AJ11 engine on the second stage.  
+The Zenith Star laser missile defence programme dusted off the concept 20 years later.  Barbarian features the same booster but uses a single LR-87-AJ11 engine on the second stage.  
 
 Tags: Konan, Barbarian
 
