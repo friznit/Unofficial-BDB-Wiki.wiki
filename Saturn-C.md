@@ -1,9 +1,7 @@
-Saturn C-2 is a four-stage launch vehicle using an S-I first stage with eight H-1 engines and an S-II second stage using four J-2 engines (a smaller variants of the five engine S-II that was later used on Saturn V).  The S-IV, flown also on Saturn I, makes up the third stage and the rocket is topped by a Centaur S-V.
+The Saturn C series study oversaw an evolution of a heavy launch vehicle that would eventually become the Saturn V.
 
-Saturn C-3 adds an S-III stage for a five stage rocket. 
+Saturn C-1 were flown as Saturn I and IB.  Saturn C-2 is a four-stage launch vehicle using an S-I first stage with eight H-1 engines and an S-II second stage using four J-2 engines (a smaller variant of the five engine S-II used on Saturn V).  The RL10 powered S-IV makes up the third stage and the rocket is topped by Centaur C (S-V stage).
 
-Saturn C-5 adapted the S-II stage for a fifth J-2 engine, eventually evolved into the Saturn V launch vehicle.
+Saturn C-3B features a widened S-IB-2 first stage tank with two or three F-1 engines, and the same S-II and S-IV stages as the C-2.  The C-3N features a nuclear NERVA engine in the third stage.
 
-The S-IV, later flown on the Saturn I, was to serve as the third C-2 stage and fourth C-3 stage; and an S-V Centaur (rocket stage) would be the fourth C-2 stage. While this S-V/Centaur stage would never fly on any Saturn rockets, it would be used on Atlas and Titan launch vehicles. The Centaur is still in use on the Atlas V and the derived Delta Cryogenic Second Stage (DCSS) on the Delta IV. The Advanced Common Evolved Stage is the latest proposed derivative as an upper stage replacement for the Atlas V, Delta IV, and Space Launch System.
-
-By May 1961, a more powerful vehicle was desired for circumlunar missions, hence the C-2 was dropped in favor of the Saturn C-3. 
+Saturn C-4 consists of three stages: an S-IB-4 first stage with four F-1 engines, the S-II second stage, and J-2 powered S-IVB third stage.  The C-5 adds a fifth J-2 to the S-II stage, finalising the configuration that would become the Saturn V launch vehicle.
