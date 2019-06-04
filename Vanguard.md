@@ -13,14 +13,14 @@ Tags: Viklun
 From top to bottom
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/58322442-e6529f00-7e18-11e9-919f-7d832c44bda4.png" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/58900682-87820500-86f7-11e9-8627-0854599b0db4.png" align="right" />
 </p>
 
 ### Upper Stage
 * Staara-20-II-A SRM
 * HLR-VD03 0.3125m stack seperator
 * Viklun-3125 fairing
-* Viklun-60 liquid fuel tank
+* Viklun-100 liquid fuel tank
 * Viklun-12 Alpha engine
 
 ### First Stage
