@@ -21,6 +21,10 @@ Tags: Sarnus
 ## Basic Build Guide
 From top to bottom
 
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/58907323-ccad3380-8705-11e9-9f4a-c847f1029493.png" align="right" />
+</p>
+
 ### Upper Stage
 * S-V (Centaur D)
 * S-IV
@@ -33,5 +37,7 @@ From top to bottom
 ### First Stage & Boosters
 * S-I
 * S-IB
+
+
 
 ![Saturn C2](https://user-images.githubusercontent.com/12999059/58907323-ccad3380-8705-11e9-9f4a-c847f1029493.png)
