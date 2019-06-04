@@ -33,3 +33,5 @@ From top to bottom
 ### First Stage & Boosters
 * S-I
 * S-IB
+
+![Saturn C2](https://user-images.githubusercontent.com/12999059/58907323-ccad3380-8705-11e9-9f4a-c847f1029493.png)
