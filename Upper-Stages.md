@@ -13,10 +13,7 @@
 * [_Delta Cryogenic Second Stage (DCSS)*_](#DCSS)
 * [_Advanced Cryogenic Evolved Stage (ACES)*_](#ACES)
 
-*Not included in BDB mod
-
-![image](https://user-images.githubusercontent.com/12999059/58511440-b8f84f00-8192-11e9-8050-1477f1ceed2f.png)
-_[Unatrrib - somewhere on reddit - can't for the life of me find it again to credit the right author]_
+*Not yet included in BDB mod
 
 ## Sergeant
 * Redstone
@@ -152,7 +149,7 @@ Used on:
 * Titan II
 
 ### IUS
-The two Stage IUS is an Orbus-6 atop an Orbus-21.  Alternatives include two Orbus-21s and a three stage version with two Orbus-21 and an Orbus-6 on the top.  (Model available in Cormorant mod dev version).
+The two Stage IUS is an Orbus-6 atop an Orbus-21.  Alternatives include two Orbus-21s and a three stage version with two Orbus-21 and an Orbus-6 on the top.  (Model in development).
 
 * Titan 34D
 * Titan IV (Third Stage)
@@ -165,8 +162,6 @@ IUS Kitbash Build
 + Interstage adaptor (2.8 to 2.34m)
 + Orbus-21 SRM-1
 
-(Overall length 5.17m)
-
 ### TOS
 Transfer Orbit Stage is a three axis stabilised Orbus-21.  Basically it's the 1st stage of IUS.
 
@@ -175,7 +170,7 @@ Transfer Orbit Stage is a three axis stabilised Orbus-21.  Basically it's the 1s
 * Space Shuttle
 
 ### DCSS
-DCSS comes in two sizes (4m & 5m diameter / 2.5m & 3.125m KSP Scale), both powered by a single RL10B-2 engine.  Interim Cryogenic Propulsion Stage (ICPS) is a modified 5m DCSS for use on the SLS.  (Model available in reDirect mod).
+DCSS comes in two sizes (4m & 5m diameter / 2.5m & 3.125m KSP Scale), both powered by a single RL10B-2 engine.  Interim Cryogenic Propulsion Stage (ICPS) is a modified 5m DCSS for use on the SLS.  (5m ICPS model available in reDirect mod).
 
 * Delta III, IV-M (4m)
 * Delta IV-M+, IV-H (5m)
