@@ -5,15 +5,11 @@ Tags: Sarnus
 
 ## Variants
 
-|Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
-|---|---|---|---|---|
-|Saturn II INT-17 |Sarnus S-II  |             |S-IVB     ||
-|Saturn II INT-18 |Sarnus S-II  | 4x SRB1205  |S-IVB     ||
-|Saturn II INT-19 |Sarnus S-II  | 4x Minuteman|S-IVB     ||
-|Saturn V INT-20  |Sarnus S-IC  | 2x SRB1207  |S-IVB     ||
-|Saturn V INT-21  |Sarnus S-IC  | 4x SRB1207  |S-II      ||
-|Saturn V ELV     |Sarnus MS-IC | 4x SRB1207  |MS-II     |MS-IVB |
-|Saturn MLV-V-4   |Sarnus MS-IC-4| 4x SRB1205 |MS-II     |MS-IVB |
+|Launch Vehicle|First Stage|Boosters|Second Stage|
+|---|---|---|---|
+|Saturn II INT-17 |Sarnus S-II  |             |S-IVB     |
+|Saturn II INT-18 |Sarnus S-II  | 4x SRB1205  |S-IVB     |
+|Saturn II INT-19 |Sarnus S-II  | 4x Minuteman|S-IVB     |
 
 ## Basic Build Guide
 From top to bottom
@@ -24,16 +20,11 @@ From top to bottom
 + S-II
    + Sarnus MS-IIA Stretched cryogenic fuel tank
    + Sarnus KSII-2300-7X Engine mount
-   + Sarnus HE2J-515 "Dnoces" Cryogenic engines or "Dnoces Sea Level" Cryogenic engine (when acting as first stage)
+   + Sarnus HE2J-515 "Dnoces Sea Level" Cryogenic engine
 
-+ SIC
-   + Sarnus MS-IC Stretched or S-IC-FB Flat Bulkhead Liquid fuel tank
-   + Sarnus S-IC Engine mount
-   + 3-5x Sarnus-LE1F-2214 "Regor" Liquid engine
-   + 0-4x Prometheus-1207 "Helios" SRB
++ Boosters
+   + 0-4x Prometheus-1205 SRB
 
 ![image](https://user-images.githubusercontent.com/12999059/58336440-a355f300-7e3b-11e9-93a0-556e1fbede3b.png)
-![image](https://user-images.githubusercontent.com/12999059/58336461-abae2e00-7e3b-11e9-93d1-6f7852b9c940.png)
-![image](https://user-images.githubusercontent.com/12999059/58336477-b36dd280-7e3b-11e9-8c57-40d3285ec222.png)
 
-_Saturn II INT-18, INT-20, INT-21_
+_Saturn II INT-18_
