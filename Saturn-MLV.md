@@ -17,7 +17,7 @@ Tags: Sarnus
 |Saturn V INT-21  |Sarnus S-IC  | 4x SRB1207  |S-II      ||
 |Saturn V ELV     |Sarnus MS-IC | 4x SRB1207  |MS-II     |MS-IVB |
 |Saturn MLV-V-4   |Sarnus MS-IC-4| 4x SRB1205 |MS-II     |MS-IVB |
-|Saturn V-C       |Sarnus S-ID  | S-IVB       |_ S-V (Centaur)_||
+|Saturn V-C       |Sarnus S-ID  | S-IVB       |S-V (Centaur)||
 |Saturn V-D       |Sarnus S-ID  | 4x 1207 SRB | S-II        |S-IVB|_ S-V (Centaur)_|
 
 ## Basic Build Guide
