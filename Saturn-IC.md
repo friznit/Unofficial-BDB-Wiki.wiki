@@ -7,6 +7,8 @@ Saturn Multibody is derived from Saturn IC and features a Saturn Common Core (SC
 
 Centaur E, essentially a Centaur D with two uprated RL-10 derived engines, can be added as an optional third stage.
 
+Saturn MB designation is prefixed with M (Medium) or H (Heavy) for multibody variants.  The first integer indicates the number of boosters and the second corresponds to the upper stage: 2 for S-IVB or 3 for S-IVC.
+
 Tags: Sarnus
 
 ## Variants
