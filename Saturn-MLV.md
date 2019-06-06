@@ -1,6 +1,8 @@
 ## Background
 Saturn V Modified Launch Vehicle programme are post-Apollo Saturn V derived concepts, intended to create uprated intermediate and heavy launch vehicles based on Saturn V hardware.  Saturn MLV features upgraded F-1A engines, stretched tanks for the S-IC and S-II, and upgraded HG-3 engines for both upper stages.
 
+Saturn V INT-20 uses the S-IC and S-IVB, skipping the S-II altogether and reducing the number of first stage engines to compensate for the lower overall mass.  INT-21 uses S-IC and S-II second stage with no S-IVB upper stage.  A similar design launched Skylab, given that the orbital workshop was a converted S-IVB stage.
+
 Various post-Apollo optimised and stretched tankage is available in the BDB Optionals folder, as well as alternative engine mounting plates for extra second or third stage engines.  Experimentation is encouraged!
 
 Tags: Sarnus
