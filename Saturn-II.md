@@ -1,5 +1,5 @@
 ## Background
-Saturn II was intended to create a lower-cost heavy launch vehicles based on Saturn V hardware and phase out production of the Saturn IB.  Saturn II variants use just the S-II and S-IVB (INT-17), then strap on various types of boosters from Titan (INT-18) or Minuteman (INT-19).
+Saturn II was intended to create a lower-cost heavy launch vehicle based on Saturn V hardware and phase out production of the Saturn IB.  Saturn II variants use the S-II as a first stage and S-IVB as the upper stage.  INT-17 uses seven HG-3 engines on the first stage and is a bit underwhelming, even after reducing the fuel load to compensate.  The J-2 engine modified to work at sea level and coupled with strap on boosters from Titan (INT-18) or Minuteman (INT-19) provide a better lift capability.
 
 Tags: Sarnus
 
@@ -7,9 +7,9 @@ Tags: Sarnus
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
 |---|---|---|---|
-|Saturn II INT-17 |Sarnus S-II  |             |S-IVB     |
-|Saturn II INT-18 |Sarnus S-II  | 4x SRB1205  |S-IVB     |
-|Saturn II INT-19 |Sarnus S-II  | 4x Minuteman|S-IVB     |
+|Saturn II INT-17 |Sarnus S-II (7x HG-3-SL)   |                      | S-IVB     |
+|Saturn II INT-18 |Sarnus S-II (5x HE-2JS-550)| 2/4x SRB1205 or 1207 | S-IVB     |
+|Saturn II INT-19 |Sarnus S-II (5x HE-2JS-550)| 4-12x Minuteman SRB  | S-IVB     |
 
 ## Basic Build Guide
 From top to bottom
@@ -19,12 +19,12 @@ From top to bottom
 
 + S-II
    + Sarnus SII-47k Cryogenic fuel tank
-   + Sarnus SII-2300-5X Engine mount
+   + Sarnus SII-2300 Engine mount
    + Sarnus HE2J-515 "Dnoces Sea Level" Cryogenic engine
    + Sarnus SII Interstage
 
 + Boosters
-   + 0-4x Prometheus-1205 SRB
+   + 0-4x Prometheus-1205 or 1207 SRB
 
 ![image](https://user-images.githubusercontent.com/12999059/58336440-a355f300-7e3b-11e9-93a0-556e1fbede3b.png)
 
