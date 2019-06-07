@@ -14,14 +14,17 @@ Tags: Sarnus
 ## Basic Build Guide
 From top to bottom
 
-### Stages
+### Upper Stage
 * S-IVB with Sarnus-HE2JS-550 "Dnoces" Cryogenic engine
 
+### First Stage & Boosters
+
++ Sarnus-SIVB Interstage adapter
 + S-II
    + Sarnus SII-47k Cryogenic fuel tank
    + Sarnus SII-2300 Engine mount
    + Sarnus HE2J-515 "Dnoces Sea Level" Cryogenic engine
-   + Sarnus SII Interstage
++ Sarnus SII Interstage
 
 + Boosters
    + 0-4x Prometheus-1205 or 1207 SRB
