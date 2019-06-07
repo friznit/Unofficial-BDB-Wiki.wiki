@@ -31,6 +31,5 @@ Tags: MOS
    + Prometheus-IV LR87-605 "Astreous" Liquid Engine
 * Prometheus SRB1207 "Helios" (x2)
 
-
-
+![image](https://user-images.githubusercontent.com/12999059/59122534-ea230d00-8952-11e9-97ac-f14d8f415c10.png)
 _Titan IIIM MOL_
