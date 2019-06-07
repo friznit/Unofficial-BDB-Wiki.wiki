@@ -15,12 +15,13 @@ Tags: Sarnus
 From top to bottom
 
 ### Stages
-* S-IVB with Sarnus-HE2JS-550 "Dnoces" Cryogenic engines
+* S-IVB with Sarnus-HE2JS-550 "Dnoces" Cryogenic engine
 
 + S-II
-   + Sarnus MS-IIA Stretched cryogenic fuel tank
-   + Sarnus KSII-2300-7X Engine mount
+   + Sarnus SII-47k Cryogenic fuel tank
+   + Sarnus SII-2300-5X Engine mount
    + Sarnus HE2J-515 "Dnoces Sea Level" Cryogenic engine
+   + Sarnus SII Interstage
 
 + Boosters
    + 0-4x Prometheus-1205 SRB
