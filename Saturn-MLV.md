@@ -23,14 +23,16 @@ Tags: Sarnus
 ## Basic Build Guide
 From top to bottom
 
-### Stages
-* S-IVB with Sarnus HG-3 Cryogenic engines
+### Upper Stages
+* S-V (Centaur D)
+* S-IVB with Sarnus HG-3 Cryogenic engine
 
 + S-II
    + Sarnus MS-IIA Stretched cryogenic fuel tank
    + Sarnus KSII-2300-7X Engine mount
    + Sarnus HG-3 Cryogenic engines
 
+### First Stage & Boosters
 + SIC
    + Sarnus MS-IC Stretched or S-IC-FB Flat Bulkhead Liquid fuel tank
    + Sarnus S-IC Engine mount
