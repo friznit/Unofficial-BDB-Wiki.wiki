@@ -5,7 +5,7 @@ Saturn V INT-20 uses the S-IC and S-IVB, skipping the S-II altogether and reduci
 
 Saturn V-B/C/D concepts are a stage and a half designs, similar to Atlas.  The first stage consists of five F-1 engines, of which four are jettisoned leaving the single sustainer engine to carry the payload into orbit.  S-IVB is added to the V-C for achieving higher orbits and an optional Centaur upper stage for deep space missions.  The V-D is essentially a fully upgraded Saturn V with the addition of 4 large SRBs.  Truly a bonkers rocket.
 
-Various post-Apollo optimised and stretched tankage is available in the BDB Optionals folder, as well as alternative engine mounting plates for extra second or third stage engines.  Experimentation is encouraged!
+Various post-Apollo optimised and stretched tankage is available in the BDB Optionals folder, as well as a patch for the S-IC engine mounting plate to allow fitting fewer than 4 engines.  Experimentation is encouraged!
 
 Tags: Sarnus
 
@@ -27,13 +27,13 @@ From top to bottom
 * S-V (Centaur D)
 * S-IVB with Sarnus HG-3 Cryogenic engine
 
-+ S-II
++ MS-II
    + Sarnus MS-IIA Stretched cryogenic fuel tank
    + Sarnus KSII-2300-7X Engine mount
    + Sarnus HG-3 Cryogenic engines
 
 ### First Stage & Boosters
-+ SIC
++ MS-IC
    + Sarnus MS-IC Stretched or S-IC-FB Flat Bulkhead Liquid fuel tank
    + Sarnus S-IC Engine mount
    + 3-5x Sarnus-LE1FA-2214 Liquid engine
