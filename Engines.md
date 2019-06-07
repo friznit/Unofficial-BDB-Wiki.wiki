@@ -23,7 +23,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |LR-101|Atlas|Cub Vernier|
 |LR-91-3|Titan I|Cheetah; Prometheus-I LR91-3 “Letto”|
 |LR-91-5|Titan II|Prometheus-II LR91-167 “Lelantos”|
-|LR-91-11|Titan|Prometheus-IV LR91-177 "Asteria"|
+|LR-91-11|Titan III, Titan IV|Prometheus-IV LR91-177 "Asteria"|
 |LR-105|Atlas|MUO-105 "Vulture"|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
 |RL-10A|Centaur; S-IV|Skipper; BDB Inon-R-10A "Isor" (& Upgrades)|
