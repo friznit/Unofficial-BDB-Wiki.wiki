@@ -40,6 +40,7 @@ If this is all too much for you, there is a Real Names MM patch in BDB Options f
 * Fenris = Thor
 * Daleth = Delta
 * Prometheus = Titan
+* Konan = Barbarian
 * Sarnus = Saturn
 
 ### Solids
