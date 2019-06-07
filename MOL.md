@@ -21,8 +21,16 @@ Tags: MOS
    + MSC Dome Antenna
    + A66 Communication Dish
 * Prometheus-T Transtage (_Optional_)
-* Prometheus IIIC Launch Vehicle
+* Prometheus IIIM Launch Vehicle
+   + Prometheus-II 1.875m Stack Decoupler
+   + Prometheus-II-1160 Liquid Fuel Tank (Tweakable set to Titan 3 Height)
+   + Prometheus-IV LR91-177 "Asteria" Liquid Engine
+   + Prometheus-II 1.875m Stack Decoupler
+   + Prometheus-III-3080 Liquid Fuel Tank
+   + Prometheus-II-1960 Liquid Fuel Tank
+   + Prometheus-IV LR87-605 "Astreous" Liquid Engine
+* Prometheus SRB1207 "Helios" (x2)
 
-![Titan IIIC MOL](https://user-images.githubusercontent.com/12999059/58321583-717e6580-7e16-11e9-8c95-e157c2a62b0d.png)
 
-_Titan IIIC MOL_
+
+_Titan IIIM MOL_
