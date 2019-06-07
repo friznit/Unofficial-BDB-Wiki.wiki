@@ -21,7 +21,7 @@ Titan 34D featured stretched first and second stages with a pair of UA1206 boost
 ### Second Stage
 * Prometheus-II fairing base
 * Prometheus-II-1160 Liquid fuel tank
-* Prometheus-II LR91-167 “Lelantos” liquid engine
+* Prometheus-IV LR91-177 "Asteria" Liquid Engine
 ### First Stage
 * Prometheus-II-875 stack decoupler
 * Prometheus-II-2480 Liquid fuel tank (or -3080 for 24B/34B)
