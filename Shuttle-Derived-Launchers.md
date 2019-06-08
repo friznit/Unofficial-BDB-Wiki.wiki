@@ -8,6 +8,8 @@ Shuttle Derived Vehicles (SDVs) aim to reuse technology and components from the 
 * Space Launch System (Artemis)
 * OmegA
 
+Mods: [reDIRECT](https://forum.kerbalspaceprogram.com/index.php?/topic/172187-16x-redirect-stockalike-orion-sls-shuttle-derived-launchers-craft-files-v096/) by Benjee
+
 ### Constellation
 The Constellation Programme included the Orion Crew Exploration Vehicle, Altair lander and Ares launch vehicles.
 
