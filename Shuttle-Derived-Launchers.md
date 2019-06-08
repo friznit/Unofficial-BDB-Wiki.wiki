@@ -22,8 +22,6 @@ Ares V, originally known simply as the Cargo Launch Vehicle, reuses a Space Shut
 
 _Ares IV & Ares V_
 
-![image](https://user-images.githubusercontent.com/12999059/58724655-1bd92880-83d5-11e9-9c54-8beddc2b9167.png)
-
 ### Space Launch System
 SLS is an evolution of the Ares I and V combined into a single heavy launch vehicle for both crew and cargo.
 
