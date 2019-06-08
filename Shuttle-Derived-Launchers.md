@@ -11,11 +11,13 @@ Shuttle Derived Vehicles (SDVs) aim to reuse technology and components from the 
 Mods: [reDIRECT](https://forum.kerbalspaceprogram.com/index.php?/topic/172187-16x-redirect-stockalike-orion-sls-shuttle-derived-launchers-craft-files-v096/) by Benjee
 
 ### Constellation
-The Constellation Programme included the Orion Crew Exploration Vehicle, Altair lander and Ares launch vehicles.
+The Constellation Programme included the Orion Crew Exploration Vehicle and Ares launch vehicles.  The Ares I concept features a Saturn-derived upper stage powered by a single J-2X engine and a five segment solid rocket booster acting as a first stage.
 
 ![image](https://user-images.githubusercontent.com/12999059/59144306-01531080-89ce-11e9-8710-e9b3af789b32.png)
 
-_Ares 1_
+_Ares I_
+
+Ares V, originally known simply as the Cargo Launch Vehicle, reuses a Space Shuttle external tank as the core, powered by five RS-25 SSME and augmented by two 5 segment SRB's.  The upper, or Earth Departure Stage, also uses a single J-2X engine.  Ares IV is a combination of an Ares I upper stage on the Ares V body.
 
 ![Ares IV](https://user-images.githubusercontent.com/12999059/59144729-b7205e00-89d2-11e9-81d3-b6fa7a93bb4f.png)
 ![Ares V](https://user-images.githubusercontent.com/12999059/59144730-b8ea2180-89d2-11e9-836d-e7d3dbc14641.png)
