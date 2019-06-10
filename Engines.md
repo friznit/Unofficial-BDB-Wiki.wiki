@@ -18,23 +18,22 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |LE-7 / 9|H-II (Japan)|Cryo KS-01 Odin|
 |LR-79 / MB-3|Thor; Delta|BDB Fenris-215 "Odin"|
 |LR-87-3|Titan I|Bobcat; BDB Prometheus-I LR87-3 “Perses"|
-|LR-87-5|Titan II|Prometheus-II LR87-548 “Pallas”|
-|LR-87-11|Titan III & IV|Prometheus-IV LR87-605 “Astreous”|
-|LR-89|Atlas|MUO-89 "Buzzard"|
-|LR-91|Titan|Cheetah; Prometheus-I LR91-3 “Letto”; Prometheus-II LR91-167 “Lelantos”; Prometheus-IV LR91-177 "Asteria"|
+|LR-87-5|Titan II|BDB Prometheus-II LR87-548 “Pallas”|
+|LR-87-11|Titan III & IV|BDB Prometheus-IV LR87-605 “Astreous”|
+|LR-89|Atlas|BDB MUO-89 "Buzzard"|
 |LR-101|Atlas|Cub Vernier|
-|LR-91-3|Titan I|Cheetah; Prometheus-I LR91-3 “Letto”|
-|LR-91-5|Titan II|Prometheus-II LR91-167 “Lelantos”|
-|LR-91-11|Titan III, Titan IV|Prometheus-IV LR91-177 "Asteria"|
-|LR-105|Atlas|MUO-105 "Vulture"|
+|LR-91-3|Titan I|Cheetah; BDB Prometheus-I LR91-3 “Letto”|
+|LR-91-5|Titan II|BDB Prometheus-II LR91-167 “Lelantos”|
+|LR-91-11|Titan III, Titan IV|BDB Prometheus-IV LR91-177 "Asteria"|
+|LR-105|Atlas|BDB MUO-105 "Vulture"|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
 |RL-10A|Centaur; S-IV|Skipper; BDB Inon-R-10A "Isor" (& Upgrades)|
 |RL-10B2|DCSS|Cryo Ct-10 Chelyabinsk; Restock+ Corgi Cluster|
-|RL-10C|Centaur V, EUS, OmegA||
+|RL-10C|Centaur III, EUS, OmegA||
 |RS-25 (SSME)|STS; SLS|Restock Vector|
 |RS-25 Cluster||Mammoth|
 |RS-27|Delta 2K, 3K, 5K, 7K|BDB Daleth-SSR-27a "Darkah"|
-|RS-56|Atlas II|MUO-89 "Buzzard" (Upgraded)|
+|RS-56|Atlas II|BDB MUO-89 "Buzzard" (Upgraded)|
 |RS-68|Delta IV|Cryo Ks-68 Mars|
 |RD-107/8|R-7 (USSR)|Kodiak|
 |RD-120|Zenit-2 (USSR/Ukraine)|Ct-65 Yucutan|
