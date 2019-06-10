@@ -17,7 +17,9 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |J-2X|Ares, SLS Blk II|Rhino; Cryo Ct-2X Tunguska|
 |LE-7 / 9|H-II (Japan)|Cryo KS-01 Odin|
 |LR-79 / MB-3|Thor; Delta|BDB Fenris-215 "Odin"|
-|LR-87|Titan|Bobcat; BDB Prometheus-I LR87-3 “Perses”; Prometheus-II LR87-548 “Pallas”; Prometheus-IV LR87-605 “Astreous”|
+|LR-87-3|Titan I|Bobcat; BDB Prometheus-I LR87-3 “Perses"|
+|LR-87-5|Titan II|Prometheus-II LR87-548 “Pallas”|
+|LR-87-11|Titan III & IV|Prometheus-IV LR87-605 “Astreous”|
 |LR-89|Atlas|MUO-89 "Buzzard"|
 |LR-91|Titan|Cheetah; Prometheus-I LR91-3 “Letto”; Prometheus-II LR91-167 “Lelantos”; Prometheus-IV LR91-177 "Asteria"|
 |LR-101|Atlas|Cub Vernier|
