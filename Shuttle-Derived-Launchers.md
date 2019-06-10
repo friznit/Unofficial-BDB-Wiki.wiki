@@ -13,6 +13,12 @@ Mods: [reDIRECT](https://forum.kerbalspaceprogram.com/index.php?/topic/172187-16
 ### Constellation
 The Constellation Programme included the Orion Crew Exploration Vehicle and Ares launch vehicles.  The Ares I concept features a Saturn-derived upper stage powered by a single J-2X engine and a five segment solid rocket booster acting as a first stage.
 
+|Launch Vehicle|First Stage|Boosters|Second Stage|
+|---|---|---|---|
+|Ares I | 1x SRB |  | J-2X |
+|Ares IV | 5x RS-25 | 2x SRB | J-2X |
+|Ares V| 5x RS-25 | 2x SRB | EDS (J-2X) |
+
 ![image](https://user-images.githubusercontent.com/12999059/59144306-01531080-89ce-11e9-8710-e9b3af789b32.png)
 
 Ares V, originally known simply as the Cargo Launch Vehicle, reuses a Space Shuttle external tank as the core, powered by five RS-25 SSME and augmented by two 5 segment SRB's.  The upper, or Earth Departure Stage, also uses a single J-2X engine.  Ares IV is a combination of an Ares I upper stage on the Ares V body.
@@ -36,9 +42,3 @@ The Direct Shuttle Derivative proposal (not to be confused with Mars Direct) use
 OmegA is the Orbital ATK plan for a next gen launcher using a Space Shuttle SRB and a cryogenic upper stage powered by dual RL10, similar to the DCSS.
 
 ![image](https://user-images.githubusercontent.com/12999059/58720240-27baef80-83c1-11e9-95e8-e021f25573d9.png)
-
-## Variants
-
-|Launch Vehicle|First Stage|Boosters|Second Stage|
-|---|---|---|---|
-|  |  |  |  |
