@@ -3,10 +3,23 @@ Titan III core is Titan II tanks fitted with Titan IV engines and topped with th
 Titan IIIB was the collective name for four derivatives of the Titan II launch vehicle.
 + Titan 23B was a Titan II with an Agena upper stage.
 + Titan 33B was the same as the 23B but enclosed the Agena in an enlarged fairing.
-+ Titan 24B used a slightly enlarged Titan IIIM rocket as the base.
++ Titan 24B used a stretched Titan IIIM rocket as the base.
 + Titan 34B was the same as the 24B but enclosed the Agena in an enlarged fairing.
 
-Titan 34D featured stretched first and second stages with a pair of UA1206 boosters.  It used a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage.
+Titan 34D features stretched first and second stages with a pair of UA1206 boosters.  It uses a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage.  It also forms the core of the Titan IIIM used for launching the MOL.
+
+## Variants
+
+|Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
+|---|---|---|---|---|
+|Titan IIIA           | LR-87-5        |                     | LR-91-11     | Transtage        |
+|Titan IIIB           | LR-87-5        |                     | LR-91-5      | Belle D          |
+|Titan IIIC           | LR-87-5        | 2x UA1205           | LR-91-11     | Transtage        |
+|Titan IIID           | LR-87-11       | 2x UA1205           | LR-91-11     | None             |
+|Titan IIIE           | LR-87-11       | 2x UA1205           | LR-91-11     | Inon D-1T+_Star37_|
+|Titan 34D            | LR-87-11       | 2x UA1206           | LR-91-11     | Transtage / IUS / TOS |
+|Titan IIIM MOL/Dorian| LR-87-11       | 2x UA1207           | LR-91-11     | _Transtage_      |
+|Titan III Commercial | LR-87-11       | 2x UA1206           | LR-91-11     | IUS / TOS        |
 
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/57980098-92157c80-7a1e-11e9-81d8-9af9149dc9d6.png" align="right" />
