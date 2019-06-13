@@ -8,16 +8,17 @@ Tags: Prometheus I, Prometheus II, Prometheus III, Prometheus IV
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
 |Titan I              | LR-87-3        |                     | LR-91-3      |                  | 
-|Titan II(23)G        | LR-87-5        |                     | LR-91-7      | _Staara 37 / 37S_|
-|Titan IIIB           | LR-87-5        |                     | LR-91-7      | Belle D          |
-|Titan IIIC           | LR-87-5        | 2x UA1205           | LR-91-7      | Transtage        |
-|Titan IIID           | LR-87-5        | 2x UA1205           | LR-91-7      | None             |
-|Titan IIIE           | LR-87-5        | 2x UA1205           | LR-91-7      | Inon D-1T+_Star37_|
-|Titan 34D            | LR-87-5        | 2x UA1206           | LR-91-7      | Transtage / IUS  |
-|Titan III Commercial | LR-87-5        | 2x UA1206           | LR-91-7      | IUS / TOS        |
-| Titan IV            | LR-87-6        |                     | LR-91-11     | _IUS_            |
-| Titan IVA           | LR-87-6        | 2x UA1207           | LR-91-11     |                  |
-| Titan IVB           | LR-87-6        | 2x SRBU             | LR-91-11     |                  |
+|Titan II(23)G        | LR-87-5        |                     | LR-91-5      | _Staara 37 / 37S_|
+|Titan IIIA           | LR-87-5        |                     | LR-91-11     | Transtage        |
+|Titan IIIB           | LR-87-5        |                     | LR-91-11     | Belle D          |
+|Titan IIIC           | LR-87-5        | 2x UA1205           | LR-91-11     | Transtage        |
+|Titan IIID           | LR-87-11       | 2x UA1205           | LR-91-11     | None             |
+|Titan IIIE           | LR-87-11       | 2x UA1205           | LR-91-11     | Inon D-1T+_Star37_|
+|Titan 34D            | LR-87-11       | 2x UA1206           | LR-91-11     | Transtage / IUS / TOS |
+|Titan III Commercial | LR-87-11       | 2x UA1206           | LR-91-11     | IUS / TOS        |
+| Titan IV            | LR-87-11       |                     | LR-91-11     | _Inon D-1T / IUS_|
+| Titan IVA           | LR-87-11       | 2x UA1207           | LR-91-11     |                  |
+| Titan IVB           | LR-87-11       | 2x SRBU             | LR-91-11     |                  |
 
 Optional stages in _Italics_
 
