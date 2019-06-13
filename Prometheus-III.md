@@ -1,11 +1,5 @@
 Titan III core is Titan II tanks fitted with Titan IV engines and topped with the Titan-T Transtage. Variants swap out the Titan-T third stage for an Agena D (Titan IIIB), Centaur D-1 (Titan IIIE), or use no third stage at all (Titan IIID). Titan IIIC, D & E featured a pair of UA1205 boosters (Prometheus-III-5) while the Titan 34D used the more powerful UA1206 SRBs.
 
-Titan IIIB was the collective name for four derivatives of the Titan II launch vehicle.
-+ Titan 23B was a Titan II with an Agena upper stage.
-+ Titan 33B was the same as the 23B but enclosed the Agena in an enlarged fairing.
-+ Titan 24B used a stretched Titan IIIM rocket as the base.
-+ Titan 34B was the same as the 24B but enclosed the Agena in an enlarged fairing.
-
 Titan 34D features stretched first and second stages with a pair of UA1206 boosters.  It uses a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage.  It also forms the core of the Titan IIIM used for launching the MOL, and Commercial Titan III (CT-III).
 
 ## Variants
@@ -13,7 +7,6 @@ Titan 34D features stretched first and second stages with a pair of UA1206 boost
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
 |Titan IIIA           | LR-87-5        |                     | LR-91-11     | Transtage        |
-|Titan IIIB           | LR-87-5        |                     | LR-91-5      | Belle D          |
 |Titan IIIC           | LR-87-5        | 2x UA1205           | LR-91-11     | Transtage        |
 |Titan IIID           | LR-87-11       | 2x UA1205           | LR-91-11     | None             |
 |Titan IIIE           | LR-87-11       | 2x UA1205           | LR-91-11     | Inon D-1T+_Star37_|
