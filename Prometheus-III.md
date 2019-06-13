@@ -6,7 +6,7 @@ Titan IIIB was the collective name for four derivatives of the Titan II launch v
 + Titan 24B used a stretched Titan IIIM rocket as the base.
 + Titan 34B was the same as the 24B but enclosed the Agena in an enlarged fairing.
 
-Titan 34D features stretched first and second stages with a pair of UA1206 boosters.  It uses a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage.  It also forms the core of the Titan IIIM used for launching the MOL.
+Titan 34D features stretched first and second stages with a pair of UA1206 boosters.  It uses a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage.  It also forms the core of the Titan IIIM used for launching the MOL, and Commercial Titan III (CT-III).
 
 ## Variants
 
