@@ -18,8 +18,6 @@ Titan 34D features stretched first and second stages with a pair of UA1206 boost
 |Titan IIID           | LR-87-11       | 2x UA1205           | LR-91-11     | None             |
 |Titan IIIE           | LR-87-11       | 2x UA1205           | LR-91-11     | Inon D-1T+_Star37_|
 |Titan 34D            | LR-87-11       | 2x UA1206           | LR-91-11     | Transtage / IUS / TOS |
-|Titan IIIM MOL/Dorian| LR-87-11       | 2x UA1207           | LR-91-11     | _Transtage_      |
-|Titan III Commercial | LR-87-11       | 2x UA1206           | LR-91-11     | IUS / TOS        |
 
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/57980098-92157c80-7a1e-11e9-81d8-9af9149dc9d6.png" align="right" />
