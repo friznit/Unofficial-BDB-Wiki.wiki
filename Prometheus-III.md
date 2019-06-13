@@ -18,7 +18,6 @@ Titan 34D features stretched first and second stages with a pair of UA1206 boost
 
 ### Upper Stages
 * Prometheus-T Transtage (Titan 3A, 3C, 34D)
-* Belle D (Titan 3B)
 * Inon D-1 plus optional Staara-37 fourth stage (Titan 3E)
 * Inertial Upper Stage (Titan 34D)
 * Transfer Orbit Stage (Titan 34D)
