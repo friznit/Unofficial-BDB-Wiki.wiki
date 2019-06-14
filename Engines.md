@@ -8,7 +8,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |AJ10-137|Apollo SM|Wolfhound; BDB Kane-11-SE60|
 |AJ10-138|Titan III Transtage|BDB Prometheus-T Transtage|
 |AJ10-190|SS OMS; Orion SM|reDirect xx|
-|BE-4|Vulcan|Near Future Launch Vehicles |
+|BE-4|Vulcan|NFLV RE-4 "Buzzard"|
 |F-1|Saturn V S-IC|Mainsail; Mastadon; BDB Sarnus-LE1F-2214 "Regor"|
 |H-1 (rebranded RS-27 for Delta 2K)|Saturn I, IB; Delta 2K|BDB Sarnus-HD1-260 "Navi" & HC1-280 "Grivan"|
 |M-1|Saturn V Proposal (Unused)|Rhino|
@@ -26,10 +26,12 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |LR-91-5|Titan II|BDB Prometheus-II LR91-167 “Lelantos”|
 |LR-91-11|Titan III, Titan IV|BDB Prometheus-IV LR91-177 "Asteria"|
 |LR-105|Atlas|BDB MUO-105 "Vulture"|
+|Raptor|SpaceX Super Heavy|NFLV R1-D "Kite"|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
 |RL-10A|Centaur; S-IV|Skipper; BDB Inon-R-10A "Isor" (& Upgrades)|
 |RL-10B2|DCSS|Cryo Ct-10 Chelyabinsk; Restock+ Corgi Cluster|
 |RL-10C|Centaur III, EUS, OmegA||
+|RS-18|Constellation Altair Lander|NFLV S1-V "Eaglet"|
 |RS-25 (SSME)|STS; SLS|Restock Vector|
 |RS-25 Cluster||Mammoth|
 |RS-27|Delta 2K, 3K, 5K, 7K|BDB Daleth-SSR-27a "Darkah"|
