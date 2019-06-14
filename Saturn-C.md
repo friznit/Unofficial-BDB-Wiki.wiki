@@ -5,7 +5,7 @@ Saturn C-2 is a four-stage launch vehicle using the S-I and S-IV stages from Sat
 
 Saturn C-3 features a widened S-IB-2 first stage tank with two or three F-1 engines, and the same S-II and S-IV stages as the C-2.  The C-3N features a nuclear NERVA engine in the third stage.
 
-Saturn C-4 consists of three stages: an S-IB-4 first stage with four F-1 engines, the S-II second stage, and J-2 powered S-IVB third stage.  The C-5 adds a fifth J-2 to the S-II stage, finalising the configuration that would become the Saturn V launch vehicle.
+Saturn C-4 consists of three stages: an S-IB-4 first stage with four F-1 engines, the S-II second stage, and a J-2 powered S-IVB third stage.  The C-5 adds a fifth J-2 to the S-II stage, finalising the configuration that would become the Saturn V launch vehicle.
 
 Tags: Sarnus
 
