@@ -15,7 +15,7 @@ Rather confusingly, Titan IIIB is a collective name for four derivatives of the 
 ### Upper Stages
 * Staara-37 _optional_ (Prometheus 23G)
 * Agena D (Prometheus IIIB)
-* Gemini capsule (Prometheus II GLV)
+* Leo (Gemini) Command Pod (Prometheus II GLV)
 ### Second Stage
 * Prometheus-II fairing base (or -875 low profile stack decoupler for the GLV)
 * Prometheus-II-1160 Liquid fuel tank
