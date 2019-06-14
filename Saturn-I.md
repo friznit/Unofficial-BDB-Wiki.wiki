@@ -4,7 +4,7 @@ Saturn I (literally "the one after Jupiter") is the first dedicated heavy-lift s
 ![image](https://user-images.githubusercontent.com/12999059/58596546-7d31b800-826c-11e9-9ba8-542d23169784.png)
 _Saturn I SRB can be used to replace the whole first stage_
 
-The Saturn IB upgrade replaces the S-IV upper stage with a more powerful S-IVB driven by a single J-2 engine.  There are a number of proposed upgrades to Saturn IB, including adding a Centaur D third stage (IB-CE), stretching the second stage tank (IB-A), using upgraded HG-3 engine on the extended second stage (IB-B) or strapping on up to 4x UA1205 SRB's (IB-D) as used on Titan IIIE.
+The Saturn IB upgrade replaces the S-IV upper stage with a more powerful S-IVB driven by a single J-2 engine.  There are a number of proposed upgrades to Saturn IB, including adding a Centaur D third stage (IB-CE), using the uprated HG-3 engine on a stretched second stage (IB-B), strapping on up to 4x UA1205 SRB's (IB-D) as used on Titan IIIE or even UA1207 SRB's on a stretched first stage (INT-11/13/14/15)
 
 Tags: Sarnus
 
@@ -15,7 +15,8 @@ Tags: Sarnus
 |Saturn I    |Sarnus S-I  |           |S-IV     |           |
 |Saturn IB   |Sarnus S-I  |           |S-IVB    |           |
 |Saturn IB-CE|Sarnus S-I  |           |S-IVB    |S-V (Centaur D)|
-|Saturn IB-D |Sarnus S-I HG-3| 4x UA1205 |S-IVB |           |
+|Saturn IB-B |Sarnus S-I  |           |MS-IVB (HG-3) |          |
+|Saturn IB-D |Sarnus S-I  | 4x UA1205 |S-IVB |              |
 
 ## Basic Build Guide
 From top to bottom
