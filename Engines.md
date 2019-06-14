@@ -26,8 +26,8 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |LR-91-5|Titan II|BDB Prometheus-II LR91-167 “Lelantos”|
 |LR-91-11|Titan III, Titan IV|BDB Prometheus-IV LR91-177 "Asteria"|
 |LR-105|Atlas|BDB MUO-105 "Vulture"|
-|Raptor|SpaceX Super Heavy|NFLV R1-D "Kite"|
-|Raptor|SpaceX Super Heavy|NFLV R1-D "Kite"|
+|Raptor|SpaceX Super Heavy|NFLV R1-D "Osprey"|
+|Raptor Vac|SpaceX Starship|NFLV S6-V "Kite"|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
 |RL-10A|Centaur; S-IV|Skipper; BDB Inon-R-10A "Isor" (& Upgrades)|
 |RL-10B2|DCSS|Cryo Ct-10 Chelyabinsk; Restock+ Corgi Cluster|
