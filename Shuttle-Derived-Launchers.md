@@ -37,9 +37,9 @@ SLS is an evolution of the Ares I and V combined into a single heavy launch vehi
 The Direct Shuttle Derivative proposal (not to be confused with Mars Direct) uses a shuttle external tank as the core powered by three or four Space Shuttle Main Engines (SSME) and augmented by a pair of four-segment SRBs.
 
 Numbering System for Jupiter-xxx
-x = Number of cryogenic stages to orbit
-xx = Number of SSMEs on core
-xxx = Number of RL-10 engines on Jupiter Upper Stage
+* x = Number of cryogenic stages to orbit
+* xx = Number of SSMEs on core
+* xxx = Number of RL-10 engines on Jupiter Upper Stage
 
 ![image](https://user-images.githubusercontent.com/12999059/58724526-c4d35380-83d4-11e9-9dd5-7b330a6c757a.png)
 
