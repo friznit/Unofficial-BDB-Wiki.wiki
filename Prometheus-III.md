@@ -28,3 +28,7 @@ Titan 34D features stretched first and second stages with a pair of UA1206 boost
 * Prometheus-IV LR87-605 “Astreous” liquid engine
 
 ![image](https://user-images.githubusercontent.com/12999059/59499739-eb42c580-8e8f-11e9-9fc5-e0aae3fd7ed2.png)
+
+![image](https://user-images.githubusercontent.com/12999059/59123068-476b8e00-8954-11e9-87a6-5a0dbcbed279.png)
+
+_Titan IIIE_
