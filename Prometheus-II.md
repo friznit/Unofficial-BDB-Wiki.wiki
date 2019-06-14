@@ -12,10 +12,6 @@ Rather confusingly, Titan IIIB is a collective name for four derivatives of the 
 + Titan 24B used a stretched Titan IIIM rocket as the base.
 + Titan 34B was the same as the 24B but enclosed the Agena in an enlarged fairing.
 
-<p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/59494795-d7926180-8e85-11e9-8901-92de373ad818.png" align="right" />
-</p>
-
 ### Upper Stages
 * Staara-37 _optional_ (Prometheus 23G)
 * Agena D (Prometheus IIIB)
@@ -29,3 +25,7 @@ Rather confusingly, Titan IIIB is a collective name for four derivatives of the 
 * Prometheus-II-2480 Liquid fuel tank
 * Prometheus-II-1960 Liquid fuel tank
 * Prometheus-II LR87-548 “Pallas” liquid engine
+
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/59494795-d7926180-8e85-11e9-8901-92de373ad818.png" align="right" />
+</p>
