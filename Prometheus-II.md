@@ -13,7 +13,7 @@ Rather confusingly, Titan IIIB is a collective name for four derivatives of the 
 + Titan 34B was the same as the 24B but enclosed the Agena in an enlarged fairing.
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/57980063-fb48c000-7a1d-11e9-81e2-ab2a5746dec4.png" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/59494795-d7926180-8e85-11e9-8901-92de373ad818.png" align="right" />
 </p>
 
 ### Upper Stages
