@@ -27,9 +27,7 @@ Rather confusingly, Titan IIIB is a collective name for four derivatives of the 
 * Prometheus-II LR87-548 “Pallas” liquid engine
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/59494795-d7926180-8e85-11e9-8901-92de373ad818.png" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/59497703-d95f2380-8e8b-11e9-9256-25d9cb83d1bf.png" _Titan 33B_ align="right" />
 </p>
 
-![image](https://user-images.githubusercontent.com/12999059/59497703-d95f2380-8e8b-11e9-9256-25d9cb83d1bf.png)
-
-_Titan 33B_
+![image](https://user-images.githubusercontent.com/12999059/59494795-d7926180-8e85-11e9-8901-92de373ad818.png)
