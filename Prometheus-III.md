@@ -12,10 +12,6 @@ Titan 34D features stretched first and second stages with a pair of UA1206 boost
 |Titan IIIE           | LR-87-11       | 2x UA1205           | LR-91-11     | Inon D-1T+_Star37_|
 |Titan 34D            | LR-87-11       | 2x UA1206           | LR-91-11     | Transtage / IUS / TOS |
 
-<p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/57980098-92157c80-7a1e-11e9-81d8-9af9149dc9d6.png" align="right" />
-</p>
-
 ### Upper Stages
 * Prometheus-T Transtage (Titan 3A, 3C, 34D)
 * Inon D-1 plus optional Staara-37 fourth stage (Titan 3E)
@@ -30,3 +26,5 @@ Titan 34D features stretched first and second stages with a pair of UA1206 boost
 * Prometheus-II-3080 Liquid fuel tank
 * Prometheus-II-1960 Liquid fuel tank
 * Prometheus-IV LR87-605 “Astreous” liquid engine
+
+![image](https://user-images.githubusercontent.com/12999059/59499739-eb42c580-8e8f-11e9-9fc5-e0aae3fd7ed2.png)
