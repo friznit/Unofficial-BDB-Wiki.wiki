@@ -10,7 +10,7 @@ Shuttle Derived Vehicles (SDVs) aim to reuse technology and components from the 
 
 Mods: [reDIRECT](https://forum.kerbalspaceprogram.com/index.php?/topic/172187-16x-redirect-stockalike-orion-sls-shuttle-derived-launchers-craft-files-v096/) by Benjee
 
-### Constellation
+## Constellation
 The Constellation Programme included the Orion Crew Exploration Vehicle and Ares launch vehicles.  The Ares I concept features a Saturn-derived upper stage powered by a single J-2X engine and a five segment solid rocket booster acting as a first stage.
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
@@ -28,14 +28,14 @@ Ares V, originally known simply as the Cargo Launch Vehicle, reuses a Space Shut
 
 _Ares IV & Ares V_
 
-### Space Launch System
+## Space Launch System
 SLS is an evolution of the Ares I and V combined into a single heavy launch vehicle for both crew and cargo.  The addition of a modified Delta Cryogenic Upper Stage (the Interim Cryogenic Propulsion Stage) provides a significant boost for high energy missions. 
 
 ![SLS Block I (Artemis 1)](https://user-images.githubusercontent.com/12999059/59549635-64a5eb00-8f58-11e9-9df8-18eede3d1714.png)
 
 ![SLS Block 1   2 Plan](https://user-images.githubusercontent.com/12999059/59549631-4b9d3a00-8f58-11e9-9139-00fdaa1fd58d.png)
 
-### Direct
+## Direct
 The Direct Shuttle Derivative proposal (not to be confused with Mars Direct) uses a shuttle external tank as the core powered by three or four Space Shuttle Main Engines (SSME) and augmented by a pair of four-segment SRBs.
 
 Numbering System for Jupiter-xxx
@@ -45,7 +45,7 @@ Numbering System for Jupiter-xxx
 
 ![image](https://user-images.githubusercontent.com/12999059/58724526-c4d35380-83d4-11e9-9dd5-7b330a6c757a.png)
 
-### OmegA
+## OmegA
 OmegA is the Orbital ATK plan for a next gen launcher using a Space Shuttle SRB and a cryogenic upper stage powered by dual RL10, similar to the DCSS.
 
 ![image](https://user-images.githubusercontent.com/12999059/58720240-27baef80-83c1-11e9-95e8-e021f25573d9.png)
