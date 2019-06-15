@@ -12,8 +12,9 @@
 * [_Transfer Orbit Stage (TOS)*_](#TOS)
 * [_Delta Cryogenic Second Stage (DCSS)*_](#DCSS)
 * [_Advanced Cryogenic Evolved Stage (ACES)*_](#ACES)
+* [_Exploration Upper Stage (EUS)*_](#EUS)
 
-*Not yet included in BDB mod
+*Not (yet) included in BDB mod
 
 ## Sergeant
 * Redstone
@@ -184,3 +185,11 @@ The Advanced Cryogenic Evolved Stage is still in development but is essentially 
 ![image](https://user-images.githubusercontent.com/12999059/58511554-f8bf3680-8192-11e9-8def-4b14f2acd2e9.png)
 
 _Reference Pic: globalsecurity.org_
+
+### EUS
+Exploration Upper Stage is a derivative of the Saturn S-IV in development for the Space Launch System Block 1B, succeeding the Block 1's ICPS.  EUS uses a cluster of four RL10C engines.  EUS is planned to evolve into the more powerful Earth Departure stage using a single J-2X engine.
+
+* SLS Block 1B (EUS)
+* SLS Block 2 (EDS)
+* Ares V (EDS)
+
