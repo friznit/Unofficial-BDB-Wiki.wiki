@@ -46,10 +46,10 @@ The Direct Shuttle Derivative proposal (not to be confused with Mars Direct) use
 
 ![image](https://user-images.githubusercontent.com/12999059/58724526-c4d35380-83d4-11e9-9dd5-7b330a6c757a.png)
 
-Jupiter uses a three number designation Jupiter-xxx, where:
+Jupiter uses a three number designation Jupiter-xyz, where:
 * x = Number of cryogenic stages to orbit
-* xx = Number of SSMEs on core
-* xxx = Number of RL-10 engines on Jupiter Upper Stage
+* y = Number of SSMEs on core
+* z = Number of RL-10 engines on Jupiter Upper Stage
 
 ![Jupiter 246 (Direct)](https://user-images.githubusercontent.com/12999059/59552716-6b495800-8f82-11e9-8bd4-0e9779c2c9fe.png)
 
