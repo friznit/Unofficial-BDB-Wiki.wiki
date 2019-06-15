@@ -1,14 +1,12 @@
 ## Background
-
-**Work in Progress**
-
 Shuttle Derived Vehicles (SDVs) aim to reuse technology and components from the shuttle programme.
-* Constellation (Ares)
-* Direct (Jupiter)
-* Space Launch System (Artemis)
-* OmegA
 
-Mods: [reDIRECT](https://forum.kerbalspaceprogram.com/index.php?/topic/172187-16x-redirect-stockalike-orion-sls-shuttle-derived-launchers-craft-files-v096/) by Benjee
+* [Constellation (Ares)](#Constellation)
+* [Space Launch System (Artemis)](#Space Launch System)
+* [Direct (Jupiter)](#Direct)
+* [OmegA](#OmegA)
+
+Mod: [reDIRECT](https://forum.kerbalspaceprogram.com/index.php?/topic/172187-16x-redirect-stockalike-orion-sls-shuttle-derived-launchers-craft-files-v096/) by Benjee
 
 ## Constellation
 The Constellation Programme included the Orion Crew Exploration Vehicle and Ares launch vehicles.  The Ares I concept features a Saturn-derived upper stage powered by a single J-2X engine and a five segment solid rocket booster acting as a first stage.
@@ -54,6 +52,6 @@ Jupiter have a three number designation Jupiter-xxx, where:
 _Jupiter 130 & Jupiter 246_
 
 ## OmegA
-OmegA is the Orbital ATK plan for a next gen launcher using a Space Shuttle SRB and a cryogenic upper stage powered by dual RL10, similar to the DCSS.
+OmegA, also known as OmegAAAAAAAAA, is the Orbital ATK plan for a next gen launcher using a Space Shuttle SRB and a cryogenic upper stage powered by dual RL10, similar to the DCSS.
 
 ![image](https://user-images.githubusercontent.com/12999059/58720240-27baef80-83c1-11e9-95e8-e021f25573d9.png)
