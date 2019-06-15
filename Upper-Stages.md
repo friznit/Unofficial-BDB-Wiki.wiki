@@ -193,3 +193,10 @@ Exploration Upper Stage is a derivative of the Saturn S-IV in development for th
 * SLS Block 2 (EDS)
 * Ares V (EDS)
 
+![image](https://user-images.githubusercontent.com/12999059/59553411-7d2ff880-8f8c-11e9-9d52-3bf6b3e2eec8.png)
+
+EUS Kitbash Build
+* reDirect Orion CEV
+* Procedural Fairings Interstage Adapter
+* NFLV Liquid Fuel Tanks
+* Restock Corgi Cluster
