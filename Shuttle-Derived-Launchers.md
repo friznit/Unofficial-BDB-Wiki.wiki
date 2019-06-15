@@ -29,7 +29,7 @@ Ares V, originally known simply as the Cargo Launch Vehicle, reuses a Space Shut
 _Ares IV & Ares V_
 
 ### Space Launch System
-SLS is an evolution of the Ares I and V combined into a single heavy launch vehicle for both crew and cargo.
+SLS is an evolution of the Ares I and V combined into a single heavy launch vehicle for both crew and cargo.  The addition of a modified Delta Cryogenic Upper Stage (the Interim Cryogenic Propulsion Stage) provides a significant boost for high energy missions. 
 
 ![image](https://user-images.githubusercontent.com/12999059/58724761-593db600-83d5-11e9-80d8-4f17bf108936.png)
 
