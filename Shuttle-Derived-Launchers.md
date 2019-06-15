@@ -35,7 +35,7 @@ SLS is an evolution of the Ares I and V combined into a single heavy launch vehi
 
 ![SLS Block 1   2 Plan](https://user-images.githubusercontent.com/12999059/59549631-4b9d3a00-8f58-11e9-9139-00fdaa1fd58d.png)
 
-_SLS Block I and Block 2
+_SLS Block I and Block 2_
 
 ## Direct
 The Direct Shuttle Derivative proposal (not to be confused with Mars Direct) uses a shuttle external tank as the core powered by three or four Space Shuttle Main Engines (SSME) and augmented by a pair of four-segment SRBs.
