@@ -43,3 +43,7 @@ From top to bottom
 ![image](https://user-images.githubusercontent.com/12999059/58336477-b36dd280-7e3b-11e9-8c57-40d3285ec222.png)
 
 _Saturn V INT-20, INT-21_
+
+![image](https://user-images.githubusercontent.com/12999059/59548849-b0529780-8f4c-11e9-9ca0-1bc750b4e934.png)
+
+_KSP Koncepts: Saturn V ELV with an ACES fourth stage_
