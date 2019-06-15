@@ -49,7 +49,7 @@ Jupiter uses a three number designation Jupiter-xxx, where:
 
 ![image](https://user-images.githubusercontent.com/12999059/59552699-481ea880-8f82-11e9-89eb-66071e134b61.png)
 
-_Jupiter 130 & Jupiter 246_
+_Jupiter 130 and Jupiter 246_
 
 ## OmegA
 OmegA, also known as OmegAAAAAAAAA, is the Orbital ATK plan for a next gen launcher using a Space Shuttle SRB and a cryogenic upper stage powered by dual RL10, similar to the DCSS.
