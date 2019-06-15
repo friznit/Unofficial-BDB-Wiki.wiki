@@ -31,7 +31,9 @@ _Ares IV & Ares V_
 ### Space Launch System
 SLS is an evolution of the Ares I and V combined into a single heavy launch vehicle for both crew and cargo.  The addition of a modified Delta Cryogenic Upper Stage (the Interim Cryogenic Propulsion Stage) provides a significant boost for high energy missions. 
 
-![image](https://user-images.githubusercontent.com/12999059/58724761-593db600-83d5-11e9-80d8-4f17bf108936.png)
+![SLS Block I (Artemis 1)](https://user-images.githubusercontent.com/12999059/59549635-64a5eb00-8f58-11e9-9df8-18eede3d1714.png)
+
+![SLS Block 1   2 Plan](https://user-images.githubusercontent.com/12999059/59549631-4b9d3a00-8f58-11e9-9139-00fdaa1fd58d.png)
 
 ### Direct
 The Direct Shuttle Derivative proposal (not to be confused with Mars Direct) uses a shuttle external tank as the core powered by three or four Space Shuttle Main Engines (SSME) and augmented by a pair of four-segment SRBs.
