@@ -38,14 +38,20 @@ SLS is an evolution of the Ares I and V combined into a single heavy launch vehi
 _SLS Block I and Block 2_
 
 ## Direct
-The Direct Shuttle Derivative proposal (not to be confused with Mars Direct) uses a shuttle external tank as the core powered by three or four Space Shuttle Main Engines (SSME) and augmented by a pair of four-segment SRBs.
+The Direct Shuttle Derivative proposal (not to be confused with Mars Direct) uses a shuttle external tank as the core powered by three or four Space Shuttle Main Engines (SSME) and augmented by a pair of four-segment SRBs.  Procedural Fairings mod is recommended for shaping the interstage fairings correctly.
 
-Numbering System for Jupiter-xxx
+![image](https://user-images.githubusercontent.com/12999059/58724526-c4d35380-83d4-11e9-9dd5-7b330a6c757a.png)
+
+Jupiter have a three number designation Jupiter-xxx, where:
 * x = Number of cryogenic stages to orbit
 * xx = Number of SSMEs on core
 * xxx = Number of RL-10 engines on Jupiter Upper Stage
 
-![image](https://user-images.githubusercontent.com/12999059/58724526-c4d35380-83d4-11e9-9dd5-7b330a6c757a.png)
+![Jupiter 246 (Direct)](https://user-images.githubusercontent.com/12999059/59552716-6b495800-8f82-11e9-8bd4-0e9779c2c9fe.png)
+
+![image](https://user-images.githubusercontent.com/12999059/59552699-481ea880-8f82-11e9-89eb-66071e134b61.png)
+
+_Jupiter 130 & Jupiter 246_
 
 ## OmegA
 OmegA is the Orbital ATK plan for a next gen launcher using a Space Shuttle SRB and a cryogenic upper stage powered by dual RL10, similar to the DCSS.
