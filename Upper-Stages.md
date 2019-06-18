@@ -72,13 +72,13 @@
 
 ## Centaur
 ### Centaur D
-Atlas Centaur D was the first operational Centaur upper stage using upgraded RL10A-3 engines.
+Atlas Centaur D is the first operational Centaur upper stage using two RL10A engine.
 * Atlas Centaur LV-3C, SLV-3C, G
 
 ![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
 
 ### Centaur D-1A
-Centaur D-1A uses an extended Inon-D3-1800 fuel tank and designed for use on both Atlas and Titan.
+The improved Centaur D-1A uses an extended Inon-D3-1800 fuel tank and designed for use on both Atlas and Titan.
 * Atlas SLV-3D, G (Centaur D-1A / D-1AR)
 * Atlas I (Centaur I)
 * Titan IIIE Third Stage (Centaur D-1T)
@@ -102,7 +102,8 @@ Like Centaur II, Centaur III can use either one RL10-C (Single Engine Centaur) o
 Not to be confused with Atlas V Centaur, Centaur V is in development for the Vulcan rocket and integrates technology from the ACES project.  Centaur V features a widened 5.4m (3.375m KSP scale) tank to match the diameter of the Vulcan core and a cluster of four BE-3 or RL-10 engines.
 * Vulcan
 
-### Centaur G Prime / STS
+### Centaur G
+Shuttle-Centaur (STS-Centaur) features a widened upper tank to fit the shuttle cargo bay.  The Centaur G Prime variant has a stretched fuel tank for high energy missions.
 * Space Shuttle
 
 ![image](https://user-images.githubusercontent.com/12999059/57922630-14bfff80-7898-11e9-975c-1b50a15fa986.png)
