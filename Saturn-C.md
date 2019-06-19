@@ -11,7 +11,7 @@ Tags: Sarnus
 
 ## Variants
 
-|Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
+|Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|
 |---|---|---|---|---|
 |Saturn C-2  | Sarnus S-I (8x H-1)      | S-II (4x J-2) | S-IV (6x RL10) | S-V (Centaur D) |
 |Saturn C-3B | Sarnus S-IB-2 (2/3x F-1) | S-II          | S-IV           |                 |
