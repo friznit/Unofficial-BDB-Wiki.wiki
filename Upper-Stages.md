@@ -9,7 +9,7 @@
 * [Sarnus (Saturn)](#Saturn)
 * [Payload Assist Module (PAM)](#PAM)
 * [Inertial Upper Stage (IUS)](#IUS)
-* [_Transfer Orbit Stage (TOS)*_](#TOS)
+* [Transfer Orbit Stage (TOS)](#TOS)
 * [_Delta Cryogenic Second Stage (DCSS)*_](#DCSS)
 * [_Advanced Cryogenic Evolved Stage (ACES)*_](#ACES)
 * [_Exploration Upper Stage (EUS)*_](#EUS)
