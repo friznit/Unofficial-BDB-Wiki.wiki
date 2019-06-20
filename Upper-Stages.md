@@ -8,7 +8,7 @@
 * [Prometheus-T (Titan Transtage)](#Transtage)
 * [Sarnus (Saturn)](#Saturn)
 * [Payload Assist Module (PAM)](#PAM)
-* [_Inertial Upper Stage (IUS)*_](#IUS)
+* [Inertial Upper Stage (IUS)](#IUS)
 * [_Transfer Orbit Stage (TOS)*_](#TOS)
 * [_Delta Cryogenic Second Stage (DCSS)*_](#DCSS)
 * [_Advanced Cryogenic Evolved Stage (ACES)*_](#ACES)
@@ -151,18 +151,11 @@ Used on:
 * Titan II
 
 ### IUS
-The two Stage IUS is an Orbus-6 atop an Orbus-21.  Alternatives include two Orbus-21s and a three stage version with two Orbus-21 and an Orbus-6 on the top.  (Model in development).
+The two Stage Inertial Upper Stage is an Orbus-6 Solid Rocket Motor atop an Orbus-21.  Alternatives include two Orbus-21s and a three stage version with two Orbus-21 and an Orbus-6 on the top.  (Model in development).
 
 * Titan 34D
 * Titan IV (Third Stage)
-
-IUS Kitbash Build
-* 2.9m Stack Decoupler
-* Avionics Bay & RCS (2.9m diameter)
-* Orbus-6 SRM-2 (1.6m diameter)
-
-+ Interstage adaptor (2.8 to 2.34m)
-+ Orbus-21 SRM-1
+* Space Shuttle
 
 ### TOS
 Transfer Orbit Stage is a three axis stabilised Orbus-21.  Basically it's the 1st stage of IUS.
