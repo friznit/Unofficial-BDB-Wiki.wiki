@@ -160,6 +160,8 @@ The two Stage Inertial Upper Stage is an Orbus-6 Solid Rocket Motor atop an Orbu
 * Titan IV (Third Stage)
 * Space Shuttle
 
+![Untitled](https://user-images.githubusercontent.com/12999059/59868416-c1563b00-9388-11e9-9c31-ff7ff9fadebc.png)
+
 ### TOS
 Transfer Orbit Stage is a three axis stabilised Orbus-21.  Basically it's the 1st stage of IUS.
 
