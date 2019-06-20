@@ -176,6 +176,8 @@ DCSS comes in two sizes (4m & 5m diameter / 2.5m & 3.125m KSP Scale), both power
 * Delta IV-M+, IV-H (5m)
 * SLS Blk I (5m)
 
+![image](https://user-images.githubusercontent.com/12999059/59868727-8bfe1d00-9389-11e9-91eb-37302d1a20ad.png)
+
 ### ACES
 The Advanced Cryogenic Evolved Stage is still in development but is essentially an upgrade on the Centaur, with tankage widened to 5m (3.125m KSP scale) and powered by four enhanced RL10 engines.
 
