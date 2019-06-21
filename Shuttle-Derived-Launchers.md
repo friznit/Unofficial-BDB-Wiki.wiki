@@ -21,7 +21,7 @@ The Constellation Programme included the Orion Crew Exploration Vehicle and Ares
 
 Ares V, originally known simply as the Cargo Launch Vehicle, reuses a Space Shuttle external tank as the core (various proposals include 5m and 6.25m diameter KSP Scale), powered by five RS-25 SSME and augmented by two 5 segment SRB's.  The upper, or Earth Departure Stage, also uses a single J-2X engine.  Ares IV is a combination of an Ares I upper stage on the Ares V body.
 
-![image](https://user-images.githubusercontent.com/12999059/59956305-7d962b00-9487-11e9-93cc-f7d45241284b.png)
+![image](https://user-images.githubusercontent.com/12999059/59956342-9ef71700-9487-11e9-960c-2b7749a4020c.png)
 
 _Ares IV & Ares V_
 
