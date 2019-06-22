@@ -14,7 +14,7 @@ The Constellation Programme included the Orion Crew Exploration Vehicle, Altair 
 The core of Ares V, originally known simply as the Cargo Launch Vehicle (CaLV), is derived from a Space Shuttle external tank widened to 10m (6.25m KSP Scale).  The final 2008 configuration features a first stage stretched from 64m (41m KSP Scale) of the previous versions to a massive 71m (44m KSP Scale) and is powered by five RS-68 cryogenic engines and augmented by two 5.5 segment SRB's.  The upper, or Earth Departure Stage, uses a single J-2X engine.
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
-|---|---|---|---|---|
+|---|---|---|---|
 |Ares I       | 1x SRB          |                | 1x J-2X |
 |Ares IV      | 5x RS-25        | 2x 5 Seg SRB   | 1x J-2X |
 |Ares V (2005)| 5m Diam; 5x RS-25 | 2x 5 Seg SRB | 5.24m EDS (2x J-2S) |
