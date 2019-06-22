@@ -41,7 +41,7 @@ SLS is an evolution of the Ares I and V combined into a single heavy launch vehi
 _SLS Block 1 (Artemis 1) and Block 1B Crew_
 
 ## Direct
-The Direct Shuttle Derivative proposal (not to be confused with Mars Direct) uses a shuttle external tank as the core powered by three or four Space Shuttle Main Engines (SSME) and augmented by a pair of four-segment SRBs.  Procedural Fairings mod is recommended for shaping the interstage fairings correctly.
+The Direct Shuttle Derivative proposal (not to be confused with Mars Direct) uses a shuttle external tank as the core powered by three or four Space Shuttle Main Engines (SSME) and augmented by a pair of four-segment SRBs, while the Jupiter Upper Stage features up to six RL-10 engines.  Procedural Fairings mod is recommended for shaping the interstage fairings correctly.
 
 ![image](https://user-images.githubusercontent.com/12999059/58724526-c4d35380-83d4-11e9-9dd5-7b330a6c757a.png)
 
