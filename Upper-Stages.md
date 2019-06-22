@@ -11,8 +11,8 @@
 * [Inertial Upper Stage (IUS)](#IUS)
 * [Transfer Orbit Stage (TOS)](#TOS)
 * [_Delta Cryogenic Second Stage (DCSS)*_](#DCSS)
-* [_Earth Departure Stage (EDS)*_](#EDS)
 * [_Exploration Upper Stage (EUS)*_](#EUS)
+* [_Earth Departure Stage (EDS)*_](#EDS)
 * [_Advanced Cryogenic Evolved Stage (ACES)*_](#ACES)
 
 *Not (yet) included in BDB mod
