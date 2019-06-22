@@ -11,8 +11,9 @@
 * [Inertial Upper Stage (IUS)](#IUS)
 * [Transfer Orbit Stage (TOS)](#TOS)
 * [_Delta Cryogenic Second Stage (DCSS)*_](#DCSS)
-* [_Advanced Cryogenic Evolved Stage (ACES)*_](#ACES)
+* [_Earth Departure Stage (EDS)*_](#EDS)
 * [_Exploration Upper Stage (EUS)*_](#EUS)
+* [_Advanced Cryogenic Evolved Stage (ACES)*_](#ACES)
 
 *Not (yet) included in BDB mod
 
@@ -178,21 +179,10 @@ DCSS comes in two sizes (4m & 5m diameter / 2.5m & 3.125m KSP Scale), both power
 
 ![image](https://user-images.githubusercontent.com/12999059/59868727-8bfe1d00-9389-11e9-91eb-37302d1a20ad.png)
 
-### ACES
-The Advanced Cryogenic Evolved Stage is still in development but is essentially an upgrade on the Centaur, with tankage widened to 5m (3.125m KSP scale) and powered by four enhanced RL10 engines.
-
-* Vulcan
-
-![image](https://user-images.githubusercontent.com/12999059/58511554-f8bf3680-8192-11e9-8def-4b14f2acd2e9.png)
-
-_Reference Pic: globalsecurity.org_
-
 ### EUS
-Exploration Upper Stage is a derivative of the Saturn S-IV in development for the Space Launch System Block 1B, succeeding the Block 1's ICPS.  EUS uses a cluster of four RL10C engines.  EUS is planned to evolve into the more powerful Earth Departure stage using a single J-2X engine.
+Exploration Upper Stage is a derivative of the Saturn S-IV in development for the Space Launch System Block 1B, succeeding the Block 1's ICPS.  EUS uses a cluster of four RL10C engines.
 
 * SLS Block 1B (EUS)
-* SLS Block 2 (EDS)
-* Ares V (EDS)
 
 ![image](https://user-images.githubusercontent.com/12999059/59956914-812bb100-948b-11e9-922f-9f584d1d299f.png)
 
@@ -201,3 +191,18 @@ EUS Kitbash Build
 * Kerbodyne S3 Liquid Fuel Tanks
 * NFLV NR-AD-K1 Adapter
 * Restock Corgi Cluster
+
+### EDS
+The final (2008) Ares V EDS design uses a single J-2X engine on a 10m diameter (6.25m KSP Scale) tank.  While development is on hold for the SLS BLock 2 EDS, it is expected to use up to 3x J2X engines on a 8m tank (5m KSP Scale) to match the diameter of the SLS core.
+
+* Ares V
+* SLS Block 2
+
+### ACES
+The Advanced Cryogenic Evolved Stage is still in development but is essentially an upgrade on the Centaur, with tankage widened to 5m (3.125m KSP scale) and powered by four enhanced RL10 engines.
+
+* Vulcan
+
+![image](https://user-images.githubusercontent.com/12999059/58511554-f8bf3680-8192-11e9-8def-4b14f2acd2e9.png)
+
+_Reference Pic: globalsecurity.org_
