@@ -23,22 +23,22 @@ Ares V, originally known simply as the Cargo Launch Vehicle, reuses a Space Shut
 
 ![image](https://user-images.githubusercontent.com/12999059/59956342-9ef71700-9487-11e9-960c-2b7749a4020c.png)
 
-_Ares IV & Ares V_
+_Ares IV and Ares V (2007)_
 
 ## SLS
 SLS is an evolution of the Ares I and V combined into a single heavy launch vehicle for both crew and cargo (5m Diameter KSP Scale).  The addition of a modified Delta Cryogenic Upper Stage (the Interim Cryogenic Propulsion Stage) on the Block 1 provides a significant boost for high energy missions. Block 1B and Block 2 use an RL10 powered Exploration Upper Stage in place of the ICPS.
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
 |---|---|---|---|
-|Block I  | SLS Core (4x RS-25) | 2x STS Typhoon | ICPS |
-|Block IB | SLS Core            | 2x STS Typhoon | EUS  |
-|Block II | SLS Core            | 2x STS Monsoon | EUS  |
+|Block 1  | SLS Core (4x RS-25) | 2x STS Typhoon | ICPS |
+|Block 1B | SLS Core            | 2x STS Typhoon | EUS  |
+|Block 2  | SLS Core            | 2x SRB (TBD)   | EUS  |
 
 ![SLS Block I (Artemis 1)](https://user-images.githubusercontent.com/12999059/59549635-64a5eb00-8f58-11e9-9df8-18eede3d1714.png)
 
-![SLS Block 1   2 Plan](https://user-images.githubusercontent.com/12999059/59549631-4b9d3a00-8f58-11e9-9139-00fdaa1fd58d.png)
+![image](https://user-images.githubusercontent.com/12999059/59956566-ffd31f00-9488-11e9-92be-f69ccdfbd91b.png)
 
-_SLS Block I and Block 2_
+_SLS Block 1 (Artemis 1) and Block 1B Crew_
 
 ## Direct
 The Direct Shuttle Derivative proposal (not to be confused with Mars Direct) uses a shuttle external tank as the core powered by three or four Space Shuttle Main Engines (SSME) and augmented by a pair of four-segment SRBs.  Procedural Fairings mod is recommended for shaping the interstage fairings correctly.
