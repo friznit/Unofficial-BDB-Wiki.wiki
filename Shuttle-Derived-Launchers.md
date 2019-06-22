@@ -9,7 +9,7 @@ Shuttle Derived Vehicles (SDVs) aim to reuse technology and components from the 
 Mod: [reDIRECT](https://forum.kerbalspaceprogram.com/index.php?/topic/172187-16x-redirect-stockalike-orion-sls-shuttle-derived-launchers-craft-files-v096/) by Benjee
 
 ## Constellation
-The Constellation Programme included the Orion Crew Exploration Vehicle, Altair lander and Ares launch vehicles.  The Ares I features a Saturn-derived upper stage powered by a single J-2X engine and a five segment solid rocket booster acting as a first stage.  Ares IV is a combination of an Ares I upper stage on the Ares V body.
+The Constellation Programme included the Orion Crew Exploration Vehicle, Altair lander and Ares launch vehicles.  Ares I "The Stick" CLV features a Saturn-derived upper stage powered by a single J-2X engine and a five segment solid rocket booster acting as a first stage.  Ares IV is a combination of an Ares I upper stage on the Ares V body.
 
 The core of Ares V, originally known simply as the Cargo Launch Vehicle (CaLV), is derived from a Space Shuttle external tank widened to 10m (6.25m KSP Scale).  The final 2008 configuration features a first stage stretched from 64m (41m KSP Scale) of the previous versions to a massive 71m (44m KSP Scale) and is powered by five RS-68 cryogenic engines and augmented by two 5.5 segment SRB's.  The upper, or Earth Departure Stage, uses a single J-2X engine.
 
@@ -18,8 +18,6 @@ The core of Ares V, originally known simply as the Cargo Launch Vehicle (CaLV), 
 |Ares I       | 1x SRB          |                | 1x J-2X |
 |Ares IV      | 5x RS-25        | 2x 5 Seg SRB   | 1x J-2X |
 |Ares V (2005)| 5m Diam; 5x RS-25 | 2x 5 Seg SRB | 5.24m EDS (2x J-2S) |
-|Ares V (2006)| 6.25m; 5x RS-68 | 2x 5 Seg SRB   | 5.24m EDS (1x J-2X) |
-|Ares V (2007)| 6.25m; 5x RS-68 | 2x 5 Seg SRB   | 6.25m EDS (1x J-2X) |
 |Ares V (2008)| 6.25m; 6x RS-68 | 2x 5.5 Seg SRB | 6.25m EDS (1x J-2X) |
 
 ![image](https://user-images.githubusercontent.com/12999059/59144306-01531080-89ce-11e9-8710-e9b3af789b32.png)
@@ -35,9 +33,9 @@ SLS is an evolution of the Ares I and V combined into a single heavy launch vehi
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
 |---|---|---|---|
-|Block 1  | SLS Core (4x RS-25) | 2x STS Typhoon | ICPS |
-|Block 1B | SLS Core            | 2x STS Typhoon | EUS  |
-|Block 2  | SLS Core            | 2x SRB (TBD)   | EUS  |
+|Block 1  | 5m SLS Core; 4x RS-25 | 2x STS Typhoon        | ICPS |
+|Block 1B | SLS Core            | 2x STS Typhoon          | EUS  |
+|Block 2  | SLS Core            | 2x Advanced SRB (TBD)   | EUS  |
 
 ![SLS Block I (Artemis 1)](https://user-images.githubusercontent.com/12999059/59549635-64a5eb00-8f58-11e9-9df8-18eede3d1714.png)
 
