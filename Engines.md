@@ -37,7 +37,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |RS-25 Cluster||Mammoth|
 |RS-27|Delta 2K, 3K, 5K, 7K|BDB Daleth-SSR-27a "Darkah"|
 |RS-56|Atlas II|BDB MUO-89 "Buzzard" (Upgraded)|
-|RS-68|Delta IV|Cryo Ks-68 Mars|
+|RS-68|Delta IV; Ares V|Cryo Ks-68 Mars|
 |RD-107/8|R-7 (USSR)|Kodiak|
 |RD-120|Zenit-2 (USSR/Ukraine)|Ct-65 Yucutan|
 |RD-180|Atlas V|BDB "Czar"|
