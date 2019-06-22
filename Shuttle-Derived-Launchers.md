@@ -52,7 +52,7 @@ Jupiter uses a three number designation Jupiter-xyz, where:
 
 ![Jupiter 246 (Direct)](https://user-images.githubusercontent.com/12999059/59956793-7a506e80-948a-11e9-81bb-6cfa263b11a5.png)
 
-![image](https://user-images.githubusercontent.com/12999059/59552699-481ea880-8f82-11e9-89eb-66071e134b61.png)
+![Jupiter Direct Plan](https://user-images.githubusercontent.com/12999059/59956880-272aeb80-948b-11e9-966a-1f40a296ae42.png)
 
 _Jupiter 130 and Jupiter 246_
 
