@@ -50,7 +50,7 @@ Jupiter uses a three number designation Jupiter-xyz, where:
 * y = Number of SSMEs on core
 * z = Number of RL-10 engines on Jupiter Upper Stage
 
-![Jupiter 246 (Direct)](https://user-images.githubusercontent.com/12999059/59552716-6b495800-8f82-11e9-8bd4-0e9779c2c9fe.png)
+![Jupiter 246 (Direct)](https://user-images.githubusercontent.com/12999059/59956793-7a506e80-948a-11e9-81bb-6cfa263b11a5.png)
 
 ![image](https://user-images.githubusercontent.com/12999059/59552699-481ea880-8f82-11e9-89eb-66071e134b61.png)
 
