@@ -18,6 +18,7 @@ The core of Ares V, originally known simply as the Cargo Launch Vehicle (CaLV), 
 |Ares I       | 1x SRB          |                | 1x J-2X |
 |Ares IV      | 5x RS-25        | 2x 5 Seg SRB   | 1x J-2X |
 |Ares V (2005)| 5m Diam; 5x RS-25 | 2x 5 Seg SRB | 5.24m EDS (2x J-2S) |
+|Ares V (2006)| 6.25m; 5x RS-68 | 2x 5 Seg SRB   | 5.24m EDS (1x J-2X) |
 |Ares V (2008)| 6.25m; 6x RS-68 | 2x 5.5 Seg SRB | 6.25m EDS (1x J-2X) |
 
 ![image](https://user-images.githubusercontent.com/12999059/59144306-01531080-89ce-11e9-8710-e9b3af789b32.png)
