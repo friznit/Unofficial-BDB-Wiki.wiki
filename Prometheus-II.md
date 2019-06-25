@@ -4,18 +4,10 @@ Titan II(23)G (or Titan 23G) was a re-purposed Titan II ICBM. It was a medium-li
 |---|---|---|---|---|
 |Titan II(23)G        | LR-87-5        |                     | LR-91-5      | _Staara 37 / 37S_|
 |Titan II GLV         | LR-87-5        |                     | LR-91-5      | Leo (Gemini)     |
-|Titan IIIB           | LR-87-5        |                     | LR-91-5      | Belle D          |
-
-Rather confusingly, Titan IIIB is a collective name for four derivatives of the Titan II launch vehicle, using Titan II engines and unlike the rest of the Titan III series which uses Titan IV engines.
-+ Titan 23B was a Titan II with an Agena upper stage.
-+ Titan 33B was the same as the 23B but enclosed the Agena in an enlarged fairing.
-+ Titan 24B used a stretched Titan IIIM rocket as the base.
-+ Titan 34B was the same as the 24B but enclosed the Agena in an enlarged fairing.
 
 ### Upper Stages
-* Staara-37 _optional_ (Prometheus 23G)
-* Belle D (Agena) (Prometheus IIIB)
-* Leo (Gemini) Command Pod (Prometheus II GLV)
+* Staara-37 _optional_ (Titan 23G)
+* Leo (Gemini) Command Pod (Titan II GLV)
 ### Second Stage
 * Prometheus-II fairing base (or -875 low profile stack decoupler for the GLV)
 * Prometheus-II-1160 Liquid fuel tank
