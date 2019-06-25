@@ -19,7 +19,7 @@ Titan 34D features a stretched second stage tank with a pair of UA1206 boosters.
 * Transfer Orbit Stage (Titan 34D)
 ### Second Stage
 * Prometheus-II fairing base
-* Prometheus-III Avionics Truss (Titan 3D, 3E)
+* Prometheus-III Avionics Truss (Titan 3D, 3E, CT-3 & 34D _without Transtage_)
 * Prometheus-II-1160 Liquid fuel tank
 * Prometheus-IV LR91-177 "Asteria" Liquid Engine
 ### First Stage
