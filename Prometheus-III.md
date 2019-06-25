@@ -1,4 +1,4 @@
-Titan III core is Titan II tanks fitted with Titan IV engines and topped with the Titan-T Transtage. Variants swap out the Titan-T third stage for an Agena D (Titan IIIB), Centaur D-1 (Titan IIIE), or use no third stage at all (Titan IIID). Titan IIIC, D & E featured a pair of UA1205 boosters (Prometheus-III-5) while the Titan 34D used the more powerful UA1206 SRBs.
+Titan III core is Titan II tanks fitted with Titan IV engines and topped with the Titan-T Transtage. Variants swap out the Transtage for Centaur D-1 (Titan IIIE) or use no third stage at all (Titan IIID). Titan IIIC, D & E featured a pair of UA1205 boosters (Prometheus-III-5) while the Titan 34D used the more powerful UA1206 SRBs.
 
 Titan 34D features stretched first and second stages with a pair of UA1206 boosters.  It uses a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage.  It also forms the core of the Titan IIIM used for launching the MOL, and Commercial Titan III (CT-III).
 
