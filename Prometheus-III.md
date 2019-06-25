@@ -39,7 +39,7 @@ Titan IIIE features a distinctive widened fairing enclosing a Centaur D-1T upper
 
 
 
-### WIP Notes
+# WIP Notes
 ### Second Stage
 * Prometheus-II fairing base
 * Prometheus-III Avionics Truss (Titan 3D, 3E, CT-3 & 34D _without Transtage_)
@@ -50,7 +50,7 @@ Titan IIIE features a distinctive widened fairing enclosing a Centaur D-1T upper
 * Prometheus-II-3080 Liquid fuel tank
 * Prometheus-II-1960 Liquid fuel tank
 * Prometheus-IV LR87-605 “Astreous” liquid engine
-###
+
 
 ![image](https://user-images.githubusercontent.com/12999059/59499739-eb42c580-8e8f-11e9-9fc5-e0aae3fd7ed2.png)
 
