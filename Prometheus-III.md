@@ -7,13 +7,21 @@ Titan 34D features a stretched second stage tank with a pair of UA1206 boosters.
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
 |Titan IIIA           | LR-87-5        |                     | LR-91-11     | Transtage        |
+|Titan IIIB           | LR-87-5        |                     | LR-91-5      | Belle D          |
 |Titan IIIC           | LR-87-5        | 2x UA1205           | LR-91-11     | Transtage        |
 |Titan IIID           | LR-87-11       | 2x UA1205           | LR-91-11     | None             |
 |Titan IIIE           | LR-87-11       | 2x UA1205           | LR-91-11     | Inon D-1T+_Star37_|
 |Titan 34D            | LR-87-11       | 2x UA1206           | LR-91-11     | Transtage / IUS / TOS |
 
+Rather confusingly, Titan IIIB is a collective name for four derivatives of the Titan II launch vehicle, using Titan II engines and unlike the rest of the Titan III series which uses Titan IV engines.
++ Titan 23B was a Titan II with an Agena upper stage.
++ Titan 33B was the same as the 23B but enclosed the Agena in an enlarged fairing.
++ Titan 24B used a stretched Titan IIIM rocket as the base.
++ Titan 34B was the same as the 24B but enclosed the Agena in an enlarged fairing.
+
 ### Upper Stages
 * Prometheus-T Transtage (Titan 3A, 3C, 34D)
+* Belle D (Agena) (Titan 3B)
 * Inon D-1 plus optional Staara-37 fourth stage (Titan 3E)
 * Inertial Upper Stage (Titan 34D)
 * Transfer Orbit Stage (Titan 34D)
