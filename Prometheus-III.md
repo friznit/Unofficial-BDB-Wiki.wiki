@@ -49,7 +49,7 @@ The Titan III-M was the proposed launch vehicle for the MOL military space stati
 
 Titan III-E features a distinctive widened fairing enclosing a high energy Centaur D-1T upper stage. A Star 37 stage was optional. The III-E performed a number of very high profile scientific missions for NASA including Voyager and Viking.
 
-Titan 34D features a stretched second stage tank with a pair of UA1206 boosters.  It uses a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage. It also forms the basis of Commercial Titan III aka Titan CT3
+Titan 34D features stretched first and second stage tanks with a pair of UA1206 boosters.  It uses a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage. It also forms the basis of Commercial Titan III aka Titan CT3
 
 |Launch Vehicle|Boosters|First Stage|1st Stage Tanks|Second Stage|Avionics Truss|Third Stage|Fairing|
 |---|---|---|---|---|---|---|---|
