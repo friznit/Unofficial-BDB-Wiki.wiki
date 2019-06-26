@@ -1,16 +1,17 @@
-## Titan III overview
+Titan III is an upgrade on the Titan II using more powerful Solid Rocket Boosters and uprated liquid fuelled engines.  Variants include stretched first and second stage tanks (first proposed for the Titan III-M core) and a number of different upper stage options.  The first variant was in fact the Titan IIIC, combining a Titan II core with a pair of UA1205 SRBs.  Titan IIIA was developed as a testbed for the new Transtage, while Titan IIIB employed the Agena D upper stage.  Latter variants featured a range of upper stage options including Centaur D, IUS and TOS.
 
-The Titan III was an upgrade on the Titan II. The first Titan III was in fact the Titan III-C which combined a Titan II core with powerful solid rocket boosters. Single core variants and other improvements followed over the years.
+## Basic Build Guide
+* The base Titan III core stage is the same as Titan II, using a Prometheus-II-1960 lower tank and Prometheus-II-2480 upper tank.  The build guides below refer to this setup as **Titan 2 tanks**.
 
-* The Titan III core first stage is identical to the Titan II first stage and consists of  Prometheus II 1960 Tank on the bottom and a Prometheus II 2480 Tank on the top. This guide will refer to these as **Titan 2 tanks**
+* Later variants use a stretched core with the same Prometheus-II-1960 lower tank but adding a Prometheus-III-3080 on top. The build guides refer to this setup as **Titan III-M tanks**.
 
-* Some variants use a stretched core with a Prometheus II 960 Tank on the bottom and a Prometheus III 3080 on top. This guide will refer to these as **Titan III-M tanks**.
+* The second stage uses the Titan III variant of the Prometheus-II-1160 tank (selected in the part action window).
 
-* The second stage uses the Titan II upper stage tank (Prometheus II 1160). Be sure to select Titan III in the part switcher menu. The Prometheus III Avionics Truss should be placed on top of the second stage of some Titan III variants.
+* A Prometheus-III Avionics Truss shoudl be added on top of the second stage for variants that do _not_ employ the Transtage.
 
-* The real world Titan III used various generations of LR87 and LR91 engines, AJ7, AJ9 and AJ11. Since BDB has only the AJ5 and AJ11, the closest available BDB analogue is recommended by this guide. 
+* Titan III used various generations of LR87 and LR91 engines (AJ7, AJ9 and AJ11) but since BDB simplifies engine variants to only the AJ5 and AJ11, the build guides recommend the closest available analogue. 
 
-* Use the Titan 2 fairing on the 1st stage engines for single core versions and Titan 3 fairing when using with solid rocket boosters.
+* The first stage engines should use the Titan 2 fairing for single core versions and the Titan 3 fairing when using solid rocket boosters.
 
 ### Titan IIIA
 Titan IIIA was developed as a test vehicle for the Titan-T Transtage, which saw operational use on the Titan IIIC
@@ -20,7 +21,7 @@ Titan IIIA was developed as a test vehicle for the Titan-T Transtage, which saw 
 |Titan IIIA           | LR-87-5        |  Titan 2       | LR-91-11     | Transtage        |
 
 ### Titan IIIB
-There are four variants of the Titan III-B all of which use the Agena D upper stage. 23B and 33B use Titan II tanks while 24B and 34B use the stretched tanks developed for the cancelled Titan III-M
+There are four variants of the Titan IIIB all of which use the Agena D upper stage. 23B and 33B use Titan II tanks while 24B and 34B use the stretched tanks developed for the cancelled Titan III-M
 
 + Titan 23B was a Titan II with an Agena D upper stage.
 + Titan 33B was the same as the 23B but enclosed the Agena in an enlarged fairing. Use the 1.875m fairing
@@ -40,14 +41,14 @@ The Titan III-C combined the Titan II core stages with powerful UA1205 solid roc
 
 |Launch Vehicle|Boosters|First Stage|1st Stage Tanks|Second Stage|Avionics Truss|Third Stage|Fairing|
 |---|---|---|---|---|---|---|---|
-|Titan III-C           |2x UA1205| LR-87-5        |  Titan 2       | LR-91-11     || Transtage        |1.875m|
-|Titan III-D           |2x UA1205| LR-87-5        |  Titan 2      | LR-91-11     | Yes|       |1.875m|
+|Titan IIIC           |2x UA1205| LR-87-5        |  Titan 2       | LR-91-11     || Transtage        |1.875m|
+|Titan IIID           |2x UA1205| LR-87-5        |  Titan 2      | LR-91-11     | Yes|       |1.875m|
 
 ### Titan IIIE, III-M, 34D, CT-3
 
 The Titan III-M was the proposed launch vehicle for the MOL military space station. It was cancelled before seeing production although its core stage saw use on Titan III-B and its boosters on Titan IV later.
 
-Titan III-E features a distinctive widened fairing enclosing a high energy Centaur D-1T upper stage. A Star 37 stage was optional. The III-E performed a number of very high profile scientific missions for NASA including Voyager and Viking.
+Titan IIIE features a distinctive widened fairing enclosing a high energy Centaur D-1T upper stage. A Star 37 stage was optional. The IIIE performed a number of very high profile scientific missions for NASA including Voyager and Viking.
 
 Titan 34D features stretched first and second stage tanks with a pair of UA1206 boosters.  It uses a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage. It also forms the basis of Commercial Titan III aka Titan CT3
 
