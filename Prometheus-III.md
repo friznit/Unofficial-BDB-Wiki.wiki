@@ -70,14 +70,14 @@ Titan 34D forms the basis of Commercial Titan III (aka CT-3), which has its own 
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
-|Titan III-E | Titan II tanks; LR-87-11    | 2x UA1205 | LR-91-11 | Centaur D-1 _+ Star 37_ |
+|Titan IIIE | Titan II tanks; LR-87-11    | 2x UA1205 | LR-91-11 | Centaur D-1 _+ Star 37_ |
 |Titan III-M | Titan III-M tanks; LR-87-11 | 2x UA1207 | LR-91-11 | _Transtage_ |
 |Titan 34D   | Titan III-M tanks; LR-87-11 | 2x UA1206 | LR-91-11 | IUS/TOS/Transtage |
-|Titan CT3   | Titan III-M tanks; LR-87-11 | 2x UA1206 | LR-91-11 | _TOS_ |
+|Titan CT-3   | Titan III-M tanks; LR-87-11 | 2x UA1206 | LR-91-11 | _TOS_ |
 
 _Titan 34D_
 ![image](https://user-images.githubusercontent.com/12999059/59499739-eb42c580-8e8f-11e9-9fc5-e0aae3fd7ed2.png)
 
-![image](https://user-images.githubusercontent.com/12999059/59123068-476b8e00-8954-11e9-87a6-5a0dbcbed279.png)
+![image](https://user-images.githubusercontent.com/12999059/60297069-532ced80-991f-11e9-9b33-ff9576acdf4a.png)
 
-_Titan IIIE_
+_Titan IIIE & Titan CT-3_
