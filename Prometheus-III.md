@@ -15,6 +15,8 @@ The first variant was in fact the Titan IIIC, combining a Titan II core with a p
 
 * A Prometheus-III Avionics Truss should be added on top of the second stage for variants that do _not_ employ the Transtage.
 
+![image](https://user-images.githubusercontent.com/12999059/60296270-a43be200-991d-11e9-8e16-e43e613ac1bd.png)
+
 * Titan III used various generations of LR87 and LR91 engines (AJ7, AJ9 and AJ11) but since BDB simplifies engine variants to only the AJ5 and AJ11, the build guides recommend the closest available analogue. 
 
 * The first stage engines should use the Titan II fairing for single core versions and the Titan III fairing when using solid rocket boosters.
