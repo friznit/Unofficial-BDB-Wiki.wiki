@@ -34,12 +34,12 @@ Titan IIIB is the collective name for four derivatives using the Agena (Belle) u
 |Titan 34B	| Titan III-M tanks; LR-87-11 | LR-91-11 | Agena D | 1.875m |
 
 ### Titan IIIC & IIID
-The Titan IIIC combined the Titan II core stages with powerful UA1205 solid rocket boosters and a Transtage 3rd stage. The Titan IIID dropped the Transtage and was primarily used to send large payloads to low orbit. The IIIC was also the proposed orbital launch vehicle for the X-20 DynaSoar space plane. See the X-20 Moroz mod.
+The Titan IIIC combines the Titan II core with powerful UA1205 (Prometheus-III-5) Solid Rocket Boosters and a Transtage 3rd stage.  It was the proposed orbital launch vehicle for the X-20 DynaSoar space plane (model available in the X-20 Moroz mod).  As the primary use case for Titan IIID is to send large payloads into low orbit, it drops the Transtage and has an Avionics Truss fitted above the second stage instead.  Both variants use the widened 1.875m fairing base.
 
-|Launch Vehicle|Boosters|First Stage|1st Stage Tanks|Second Stage|Avionics Truss|Third Stage|Fairing|
-|---|---|---|---|---|---|---|---|
-|Titan IIIC           |2x UA1205| LR-87-5        |  Titan 2       | LR-91-11     || Transtage        |1.875m|
-|Titan IIID           |2x UA1205| LR-87-5        |  Titan 2      | LR-91-11     | Yes|       |1.875m|
+|Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
+|---|---|---|---|---|
+|Titan IIIC | Titan II tanks; LR-87-5 | 2x UA1205 | LR-91-11 | Transtage |
+|Titan IIID | Titan II tanks; LR-87-5 | 2x UA1205 | LR-91-11 | None |
 
 ### Titan IIIE, III-M, 34D, CT-3
 
