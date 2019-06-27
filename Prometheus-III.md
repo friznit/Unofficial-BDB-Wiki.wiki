@@ -52,8 +52,8 @@ Titan 34D features stretched first and second stage tanks with a pair of UA1206 
 
 Titan 34D forms the basis of Commercial Titan III (aka CT-3), which has its own 2.5m CT-3 fairing base.
 
-|Launch Vehicle|First Stage|Boosters|Second Stage|Avionics Truss|Third Stage|
-|---|---|---|---|---|---|---|
+|Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
+|---|---|---|---|---|
 |Titan III-E | Titan II tanks; LR-87-11    | 2x UA1205 | LR-91-11 | Centaur D-1 _+ Star 37_ |
 |Titan III-M | Titan III-M tanks; LR-87-11 | 2x UA1207 | LR-91-11 | _Transtage_ |
 |Titan 34D   | Titan III-M tanks; LR-87-11 | 2x UA1206 | LR-91-11 | IUS/TOS/Transtage |
