@@ -1,6 +1,6 @@
 Titan III is an upgrade on the Titan II using more powerful Solid Rocket Boosters and uprated liquid fuelled engines.  Variants include stretched first and second stage tanks (first proposed for the Titan III-M core) and a number of different upper stage options.
 
-The first variant was in fact the Titan IIIC, combining a Titan II core with a pair of UA1205 SRBs.  Titan IIIA was developed as a testbed for the new Transtage, while Titan IIIB employed the Agena D upper stage.  Latter variants featured a range of upper stage options including Centaur D, IUS and TOS.
+The first variant was in fact the Titan IIIC, combining a Titan II core with a pair of UA1205 SRBs.  Titan IIIA was developed as a testbed for the new Transtage, while Titan IIIB employed the Agena D upper stage.  Later variants use a range of upper stage options including Centaur D, IUS and TOS.
 
 ## Basic Build Guide
 * The base Titan III core stage is the same as Titan II, using a Prometheus-II-1960 lower tank and Prometheus-II-2480 upper tank.  The build guides below refer to this setup as **Titan II tanks**.
