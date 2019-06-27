@@ -13,7 +13,7 @@ The first variant was in fact the Titan IIIC, combining a Titan II core with a p
 
 * The second stage uses the Titan III variant of the Prometheus-II-1160 tank (selecte it in the Part Action Window).
 
-* A Prometheus-III Avionics Truss should be added on top of the second stage for variants that do _not_ employ the Transtage.
+* A Prometheus-III Avionics Truss should be added on top of the second stage for variants that do _not_ employ the Transtage or the Agena D.
 
 ![image](https://user-images.githubusercontent.com/12999059/60296366-dcdbbb80-991d-11e9-90e6-108524f52235.png)
 
