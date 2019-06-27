@@ -55,6 +55,10 @@ As the primary use case for Titan IIID is to send large payloads into low orbit,
 |Titan IIIC | Titan II tanks; LR-87-5 | 2x UA1205 | LR-91-11 | Transtage |
 |Titan IIID | Titan II tanks; LR-87-5 | 2x UA1205 | LR-91-11 | None |
 
+![image](https://user-images.githubusercontent.com/12999059/60296662-8458ee00-991e-11e9-9dbe-1fdd412ea228.png)
+
+_Titan IIIC_
+
 ### Titan IIIE, III-M, 34D & CT-3
 Titan IIIE features a distinctive 2.6m widened fairing enclosing a bare metal variant of the Centaur, designated as the D-1T, and an optional Star 37 apogee kick motor (use the standard Centaur D-1).  An Avionics Truss goes on top of the second stage and below the fairing base.  The IIIE performed a number of high profile scientific missions for NASA including the Voyager and Viking probes.
 
