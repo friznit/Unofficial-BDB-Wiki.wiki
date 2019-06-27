@@ -41,6 +41,10 @@ Titan IIIB is the collective name for four derivatives using the Agena (Belle) u
 |Titan 24B	| Titan III-M tanks; LR-87-11 | LR-91-11 | Agena D | 1.875m |
 |Titan 34B	| Titan III-M tanks; LR-87-11 | LR-91-11 | Agena D | 1.875m |
 
+![image](https://user-images.githubusercontent.com/12999059/60296566-422fac80-991e-11e9-8ee1-8bd1135657b0.png)
+
+_Titan 34B_
+
 ### Titan IIIC & IIID
 The Titan IIIC combines the Titan II core with powerful UA1205 (Prometheus-III-5) Solid Rocket Boosters and a Transtage 3rd stage.  It was the proposed orbital launch vehicle for the X-20 DynaSoar space plane (model available in the X-20 Moroz mod).
 
