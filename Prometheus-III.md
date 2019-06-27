@@ -1,43 +1,40 @@
-Titan III is an upgrade on the Titan II using more powerful Solid Rocket Boosters and uprated liquid fuelled engines.  Variants include stretched first and second stage tanks (first proposed for the Titan III-M core) and a number of different upper stage options.  The first variant was in fact the Titan IIIC, combining a Titan II core with a pair of UA1205 SRBs.  Titan IIIA was developed as a testbed for the new Transtage, while Titan IIIB employed the Agena D upper stage.  Latter variants featured a range of upper stage options including Centaur D, IUS and TOS.
+Titan III is an upgrade on the Titan II using more powerful Solid Rocket Boosters and uprated liquid fuelled engines.  Variants include stretched first and second stage tanks (first proposed for the Titan III-M core) and a number of different upper stage options.
+
+The first variant was in fact the Titan IIIC, combining a Titan II core with a pair of UA1205 SRBs.  Titan IIIA was developed as a testbed for the new Transtage, while Titan IIIB employed the Agena D upper stage.  Latter variants featured a range of upper stage options including Centaur D, IUS and TOS.
 
 ## Basic Build Guide
-* The base Titan III core stage is the same as Titan II, using a Prometheus-II-1960 lower tank and Prometheus-II-2480 upper tank.  The build guides below refer to this setup as **Titan 2 tanks**.
+* The base Titan III core stage is the same as Titan II, using a Prometheus-II-1960 lower tank and Prometheus-II-2480 upper tank.  The build guides below refer to this setup as **Titan II tanks**.
 
 * Later variants use a stretched core with the same Prometheus-II-1960 lower tank but adding a Prometheus-III-3080 on top. The build guides refer to this setup as **Titan III-M tanks**.
 
-* The second stage uses the Titan III variant of the Prometheus-II-1160 tank (selected in the part action window).
+* The second stage uses the Titan III variant of the Prometheus-II-1160 tank (selecte it in the Part Action Window).
 
-* A Prometheus-III Avionics Truss shoudl be added on top of the second stage for variants that do _not_ employ the Transtage.
+* A Prometheus-III Avionics Truss should be added on top of the second stage for variants that do _not_ employ the Transtage.
 
 * Titan III used various generations of LR87 and LR91 engines (AJ7, AJ9 and AJ11) but since BDB simplifies engine variants to only the AJ5 and AJ11, the build guides recommend the closest available analogue. 
 
-* The first stage engines should use the Titan 2 fairing for single core versions and the Titan 3 fairing when using solid rocket boosters.
+* The first stage engines should use the Titan II fairing for single core versions and the Titan III fairing when using solid rocket boosters.
 
+## Variants
 ### Titan IIIA
-Titan IIIA was developed as a test vehicle for the Titan-T Transtage, which saw operational use on the Titan IIIC
+Titan IIIA was developed as a test vehicle for the Titan-T Transtage, which then saw operational use on the Titan IIIC
 
-|Launch Vehicle|First Stage|1st Stage Tanks|Second Stage|Third Stage|
-|---|---|---|---|---|
-|Titan IIIA           | LR-87-5        |  Titan 2       | LR-91-11     | Transtage        |
+|Launch Vehicle|First Stage|Second Stage|Third Stage|
+|---|---|---|---|
+|Titan IIIA           | Titan II tanks; LR-87-5 | LR-91-11 | Transtage |
 
 ### Titan IIIB
-There are four variants of the Titan IIIB all of which use the Agena D upper stage. 23B and 33B use Titan II tanks while 24B and 34B use the stretched tanks developed for the cancelled Titan III-M
+Titan IIIB is the collective name for four derivatives using the Agena (Belle) upper stage.  Titan 23B and 33B use Titan II tanks while 24B and 34B use the stretched tanks developed for Titan III-M and also feature an enlarged fairing.
 
-+ Titan 23B was a Titan II with an Agena D upper stage.
-+ Titan 33B was the same as the 23B but enclosed the Agena in an enlarged fairing. Use the 1.875m fairing
-+ Titan 24B used a stretched Titan IIIM rocket as the base.
-+ Titan 34B was the same as the 24B but enclosed the Agena in an enlarged fairing. Use the 1.875m fairing
-
-|Launch Vehicle|First Stage|1st Stage Tanks|Second Stage|Third Stage|Fairing|
-|---|---|---|---|---|---|
-|Titan 23B           | LR-87-5        |  Titan 2       | LR-91-11     | Agena D |0.9375m |
-|Titan 24B	| LR-87-11	| Titan III-M | LR-91-11 | Agena D | 1.875m |
-|Titan 33B           | LR-87-5        |  Titan 2      | LR-91-11     | Agena D |0.9375m |
-|Titan 34B	| LR-87-11	| Titan III-M | LR-91-11 | Agena D | 1.875m |
+|Launch Vehicle|First Stage|Second Stage|Third Stage|Fairing|
+|---|---|---|---|---|
+|Titan 23B      | Titan II tanks; LR-87-5 | LR-91-11     | Agena D | 0.9375m |
+|Titan 33B      | Titan II tanks; LR-87-5 | LR-91-11     | Agena D | 0.9375m |
+|Titan 24B	| Titan III-M tanks; LR-87-11 | LR-91-11 | Agena D | 1.875m |
+|Titan 34B	| Titan III-M tanks; LR-87-11 | LR-91-11 | Agena D | 1.875m |
 
 ### Titan IIIC & IIID
-
-The Titan III-C combined the Titan II core stages with powerful UA1205 solid rocket boosters and a Transtage 3rd stage. The Titan III-D dropped the Transtage and was primarily used to send large payloads to low orbit. The III-C was also the proposed orbital launch vehicle for the X-20 DynaSoar space plane. See the X-20 Moroz mod.
+The Titan IIIC combined the Titan II core stages with powerful UA1205 solid rocket boosters and a Transtage 3rd stage. The Titan IIID dropped the Transtage and was primarily used to send large payloads to low orbit. The IIIC was also the proposed orbital launch vehicle for the X-20 DynaSoar space plane. See the X-20 Moroz mod.
 
 |Launch Vehicle|Boosters|First Stage|1st Stage Tanks|Second Stage|Avionics Truss|Third Stage|Fairing|
 |---|---|---|---|---|---|---|---|
