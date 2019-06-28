@@ -15,7 +15,7 @@ Tags: Chryslus
 From top to bottom
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/58322914-4f86e200-7e1a-11e9-86e1-5bbe536bf3f3.png" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/60352183-38aa5100-99bf-11e9-9096-982bae2f9baf.png" align="right" />
 </p>
 
 ### Upper Stages
