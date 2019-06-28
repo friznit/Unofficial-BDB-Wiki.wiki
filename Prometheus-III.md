@@ -29,7 +29,7 @@ Titan IIIA was developed as a test vehicle for the Titan-T Transtage, which then
 |---|---|---|---|
 |Titan IIIA           | Titan II tanks; LR-87-5 | LR-91-11 | Transtage |
 
-![image](https://user-images.githubusercontent.com/12999059/60350867-6c37ac00-99bc-11e9-93f5-4198b215d440.png)
+![image](https://user-images.githubusercontent.com/12999059/60350942-95f0d300-99bc-11e9-8ccd-c957f6048dfe.png)
 
 ### Titan IIIB
 Titan IIIB is the collective name for four derivatives using the Agena (Belle) upper stage.  Titan 23B and 33B use Titan II tanks while 24B and 34B use the stretched tanks developed for Titan III-M and also feature an enlarged fairing.
