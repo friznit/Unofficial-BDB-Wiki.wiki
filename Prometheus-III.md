@@ -15,7 +15,7 @@ The first variant was in fact the Titan IIIC, combining a Titan II core with a p
 
 * A Prometheus-III Avionics Truss should be added on top of the second stage for variants that do _not_ employ the Transtage or the Agena D.
 
-![image](https://user-images.githubusercontent.com/12999059/60296366-dcdbbb80-991d-11e9-90e6-108524f52235.png)
+![image](https://user-images.githubusercontent.com/12999059/60349357-5674b780-99b9-11e9-81f4-45db1af09aa4.png)
 
 * Titan III used various generations of LR87 and LR91 engines (AJ7, AJ9 and AJ11) but since BDB simplifies engine variants to only the AJ5 and AJ11, the build guides recommend the closest available analogue. 
 
