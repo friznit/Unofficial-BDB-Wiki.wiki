@@ -1,4 +1,6 @@
-Titan II(23)G (or Titan 23G) was a re-purposed Titan II ICBM. It was a medium-lift launch vehicle that carried payloads for USAF, NASA and NOAA including the famous manned Gemini Launch Vehicle.  Modified Titan II SLVs were launched from Vandenberg Air Force Base up until 2003.  BDB Titan II parts have switchable subtypes and paint jobs to match the different variants.
+Titan II(23)G (or Titan 23G) re-purposed parts harvested from decommissioned Titan II ICBMs. It served as medium-lift launch vehicle that carried payloads for USAF, NASA and NOAA.  Modified Titan II SLVs were launched from Vandenberg Air Force Base up until 2003, with the final launch taking place nearly 42 years after the first Titan II missile test.
+
+The famous Gemini Launch Vehicle was manufactured specifically for the manned space programme and were near copies of the Titan ICBM, albeit with a number of innovations to improve safety and reliability for manned space flight.
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
