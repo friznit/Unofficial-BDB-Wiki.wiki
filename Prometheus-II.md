@@ -20,4 +20,4 @@ The famous Gemini Launch Vehicle was manufactured specifically for the manned sp
 * Prometheus-II-1960 Liquid fuel tank
 * Prometheus-II LR87-548 “Pallas” liquid engine
 
-![image](https://user-images.githubusercontent.com/12999059/59494795-d7926180-8e85-11e9-8901-92de373ad818.png)
+![image](https://user-images.githubusercontent.com/12999059/60350538-aeacb900-99bb-11e9-8fdb-6118e15f612f.png)
