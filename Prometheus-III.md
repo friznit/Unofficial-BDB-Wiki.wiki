@@ -9,7 +9,7 @@ The first variant was in fact the Titan IIIC, combining a Titan II core with a p
 
 * Later variants use a stretched core with the same Prometheus-II-1960 lower tank but adding a Prometheus-III-3080 on top. The build guides refer to this setup as **Titan III-M tanks**.
 
-![image](https://user-images.githubusercontent.com/12999059/60295873-b0736f80-991c-11e9-80c1-70047770e70d.png)
+![image](https://user-images.githubusercontent.com/12999059/60349357-5674b780-99b9-11e9-81f4-45db1af09aa4.png)
 
 * The second stage uses the Titan III variant of the Prometheus-II-1160 tank (selecte it in the Part Action Window).
 
