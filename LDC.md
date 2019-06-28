@@ -1,7 +1,9 @@
 ## Background
-Large Diameter Core (LDC) Titan was a never-flown proposal to handle heavier MOL payloads than the Titan 3M.  Employing four LR87-AJ11 engines, UA1207 SRBs, a single LR-91 second stage and a Centaur D upper stage, it would have been able to lift 36 tonnes to near-polar orbit.  Given the very high TWR, the 3L2 uses only two main engines at lift off, igniting the second pair at booster separation.  The 3L4 air starts all main engines just before SRB burnout.
+Titan III LDC (Large Diameter Core) was a proposal to handle heavier MOL payloads than Titan III-M.  Employing four LR87-AJ11 engines, a pair of UA1207 SRBs and a vacuum optimised LR-91-AJ11 second stage, LDC-2 would have been able to lift 23 tonnes to near-polar orbit.  Only two main engines start at lift off with all four burning just before and after SRB separation.
 
-The Zenith Star laser missile defence programme dusted off the concept 20 years later.  Barbarian features the same booster but uses a single LR-87-AJ11 engine on the second stage.  
+Titan 3L2 and 3L4 were extensions of the LDC design using 2 or 4x UA1207 SRBs and the addition of a Centaur D upper stage, providing a lift capability of up to 36 tonnes.  The 3L4 air starts all main engines just before SRB burnout.
+
+The Zenith Star laser missile defence programme dusted off the concept 20 years later.  Barbarian used a Large Diameter Core powered by 5x LR87-AJ11 engines, topped by a second stage using a single vacuum optimised LR87 and boosted by 5x UA1207 SRBs.  All engines fire at lift off providing a 45 tonne lift capability to low orbit.
 
 Tags: Konan, Barbarian
 
@@ -9,8 +11,9 @@ Tags: Konan, Barbarian
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
-| Titan 3L2 | LDC-1 4x LR87-AJ11 | 2/4x UA1207 SRB | LDC-2 LR-91 | Inon D |
-| Barbarian | 4x LR87-AJ11 | 5x UA1207 SRB | 1x LR-87 | |
+| Titan LDC     | 4x LR87-AJ11 | 2x UA1207 SRB   | 1x LR-91 |        |
+| Titan 3L2 / 4 | 4x LR87-AJ11 | 2/4x UA1207 SRB | 1x LR-91 | Inon D |
+| Barbarian     | 5x LR87-AJ11 | 5x UA1207 SRB   | 1x LR-87 |        |
 
 ## Basic Build Guide
 From top to bottom
@@ -18,10 +21,6 @@ From top to bottom
 ### Upper Stages
 * Centaur D
 
-### First Stage & Boosters
-* LDC-1 / MM-1
-* 2/4/5x UA1207 SRB
-
-![3L2](https://user-images.githubusercontent.com/12999059/57971547-64c9bf80-7987-11e9-9e51-9ceb699cc34b.png)
+![image](https://user-images.githubusercontent.com/12999059/60354155-8628bd00-99c3-11e9-8664-25cc6cf961b9.png)
 
 _Titan 3L2_
