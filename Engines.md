@@ -9,7 +9,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |AJ10-138|Titan III Transtage|BDB Prometheus-T Transtage|
 |AJ10-190|SS OMS; Orion SM|reDirect xx|
 |BE-4|Vulcan|NFLV RE-4 "Buzzard"|
-|F-1|Saturn V S-IC|Mainsail; Mastadon; BDB Sarnus-LE1F-2214 "Regor"|
+|F-1|Saturn V S-IC|Mastadon; BDB Sarnus-LE1F-2214 "Regor"|
 |H-1 (rebranded RS-27 for Delta 2K)|Saturn I, IB; Delta 2K|BDB Sarnus-HD1-260 "Navi" & HC1-280 "Grivan"|
 |M-1|Saturn V Proposal (Unused)|Rhino|
 |HG-3|Saturn IB-B; MLV; INT-17|Available via MM patch in BDB Optionals|
@@ -26,6 +26,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |LR-91-5|Titan II|BDB Prometheus-II LR91-167 “Lelantos”|
 |LR-91-11|Titan III, Titan IV|BDB Prometheus-IV LR91-177 "Asteria"|
 |LR-105|Atlas|BDB MUO-105 "Vulture"|
+|NK-33|N-1; Soyuz|Restock "Mainsail"|
 |Raptor|SpaceX Super Heavy|NFLV S6-V "Kite"|
 |Raptor Vac|SpaceX Starship|NFLV R1-D "Osprey"|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
