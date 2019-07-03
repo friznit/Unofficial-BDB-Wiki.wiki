@@ -13,12 +13,12 @@ Tags: Sarnus
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|
 |---|---|---|---|---|---|
-|Saturn V INT-20  |Sarnus S-IC  | 2x SRB1207  |S-IVB     ||
-|Saturn V INT-21  |Sarnus S-IC  | 4x SRB1207  |S-II      ||
-|Saturn V ELV     |Sarnus MS-IC | 4x SRB1207  |MS-II     |MS-IVB |
-|Saturn MLV-V-4   |Sarnus MS-IC-4| 4x SRB1205 |MS-II     |MS-IVB |
+|Saturn V INT-20  |Sarnus S-IC  | 2x UA1207  |S-IVB     ||
+|Saturn V INT-21  |Sarnus S-IC  | 4x UA1207  |S-II      ||
+|Saturn V ELV     |Sarnus MS-IC | 4x UA1207  |MS-II     |MS-IVB |
+|Saturn MLV-V-4   |Sarnus MS-IC-4| 4x UA1205 |MS-II     |MS-IVB |
 |Saturn V-C       |Sarnus S-ID  |             |S-IVB     |S-V (Centaur)||
-|Saturn V-D       |Sarnus S-ID  | 4x SRB1207  | S-II     |S-IVB|S-V (Centaur)|
+|Saturn V-D       |Sarnus S-ID  | 4x UA1207  | S-II     |S-IVB|S-V (Centaur)|
 
 ## Basic Build Guide
 From top to bottom
