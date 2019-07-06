@@ -16,13 +16,12 @@ Though the real Titan I never orbited anything, this version is quite overpowere
 * Prometheus-I-1200 Liquid fuel tank
 * Prometheus-I LR8703-367 “Perses” liquid engine
 
-/
-/
-/
-/
-/
-/
-/
+\
+\
+\
+\
+\
+\
 ![image](https://user-images.githubusercontent.com/12999059/60458394-6cdb7700-9c36-11e9-9442-ad0da55a33e5.png)
 
 _Kerbal Koncepts: [Titan Vanguard](http://www.astronautix.com/t/titan-vanguard.html)_
