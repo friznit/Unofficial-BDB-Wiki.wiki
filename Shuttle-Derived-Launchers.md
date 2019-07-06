@@ -65,3 +65,9 @@ _Jupiter 130 and Jupiter 246_
 OmegA, also known as OmegAAAAAAAAA, is the Orbital ATK plan for a next gen launcher using a Space Shuttle SRB and a cryogenic upper stage powered by dual RL10, similar to the DCSS.  The design principle is the same as Ares 1 and the Liberty rocket, which would have used the Ariane 5 second stage.
 
 ![image](https://user-images.githubusercontent.com/12999059/58720240-27baef80-83c1-11e9-95e8-e021f25573d9.png)
+
+![image](https://user-images.githubusercontent.com/12999059/60758661-b4d11400-a011-11e9-9f35-21482b866f84.png)
+
+![image](https://user-images.githubusercontent.com/12999059/60758661-b4d11400-a011-11e9-9f35-21482b866f84.png)
+
+Kerbal Koncepts: SRB-X.  Once described as the single worst shuttle-derived launcher ever proposed.
