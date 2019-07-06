@@ -4,7 +4,7 @@ Shuttle Derived Vehicles (SDVs) aim to reuse technology and components from the 
 * [Constellation (Ares)](#Constellation)
 * [Space Launch System (Artemis)](#SLS)
 * [Direct (Jupiter)](#Direct)
-* [OmegA](#OmegA)
+* [Other SDVs](#Others)
 
 Mod: [reDIRECT](https://forum.kerbalspaceprogram.com/index.php?/topic/172187-16x-redirect-stockalike-orion-sls-shuttle-derived-launchers-craft-files-v096/) by Benjee
 
