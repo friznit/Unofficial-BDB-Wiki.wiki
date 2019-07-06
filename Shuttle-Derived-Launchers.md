@@ -68,6 +68,4 @@ OmegA, also known as OmegAAAAAAAAA, is the Orbital ATK plan for a next gen launc
 
 ![image](https://user-images.githubusercontent.com/12999059/60758661-b4d11400-a011-11e9-9f35-21482b866f84.png)
 
-![image](https://user-images.githubusercontent.com/12999059/60758661-b4d11400-a011-11e9-9f35-21482b866f84.png)
-
 Kerbal Koncepts: SRB-X.  Once described as the single worst shuttle-derived launcher ever proposed.
