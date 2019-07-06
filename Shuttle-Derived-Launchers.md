@@ -62,10 +62,13 @@ Jupiter uses a three number designation Jupiter-xyz, where:
 _Jupiter 130 and Jupiter 246_
 
 ## Others
+### OmegA
 OmegA, also known as OmegAAAAAAAAA, is the Orbital ATK plan for a next gen launcher using a Space Shuttle SRB and a cryogenic upper stage powered by dual RL10, similar to the DCSS.  The design principle is the same as Ares 1 and the Liberty rocket, which would have used the Ariane 5 second stage.
 
 ![image](https://user-images.githubusercontent.com/12999059/58720240-27baef80-83c1-11e9-95e8-e021f25573d9.png)
 
+### SRB-X
+Kerbal Koncepts: [SRB-X](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19850015556.pdf).  Once described as the single worst shuttle-derived launcher ever proposed.
+
 ![image](https://user-images.githubusercontent.com/12999059/60758745-b8b16600-a012-11e9-849b-e0c3c08ab0d2.png)
 
-Kerbal Koncepts: [SRB-X](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19850015556.pdf).  Once described as the single worst shuttle-derived launcher ever proposed.
