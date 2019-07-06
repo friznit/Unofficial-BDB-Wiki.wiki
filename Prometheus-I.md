@@ -6,16 +6,15 @@ Though the real Titan I never orbited anything, this version is quite overpowere
 
 ### Upper Stage
 * 0.625 stack decoupler
-* Prometheus-I-160 Structural adaptor
-* Prometheus-I-1300 Liquid fuel tank
-* Prometheus-I LR91-3 “Letto” liquid engine
+* Prometheus-I Structural adaptor
+* Prometheus-I-700 Liquid fuel tank
+* Prometheus-I Separation Bottle (x2)
+* Prometheus-I LR9103-133 “Leto” liquid engine
 ### First Stage
-* Prometheus-I-15 stack decoupler
-* Prometheus-I-140 Structural adaptor or Prometheus-I-340 Liquid fuel tank
-* Prometheus-I-4000 Liquid fuel tank
-* Prometheus-I LR87-3 “Perses” liquid engine
-
-
+* Prometheus-II 1.875m Stack decoupler
+* Prometheus-I-1700 Liquid fuel tank
+* Prometheus-I-1200 Liquid fuel tank
+* Prometheus-I LR8703-367 “Perses” liquid engine
 
 ![image](https://user-images.githubusercontent.com/12999059/60458394-6cdb7700-9c36-11e9-9442-ad0da55a33e5.png)
 
