@@ -1,7 +1,7 @@
 Though the real Titan I never orbited anything, this version is quite overpowered and will put payloads in to orbit (stock solar system). It comes with a 1.5m fairing base or a "warhead" probe core with a materials bay experiment built in.
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/60755170-a10eb900-9fe3-11e9-95f4-4ab489546d47.png" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/60755177-c4396880-9fe3-11e9-9f99-43144d5772d2.png" align="right" />
 </p>
 
 ### Upper Stage
