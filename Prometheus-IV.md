@@ -20,3 +20,7 @@ The Titan IV can launch with either a Centaur T (a modified Centaur G Prime), In
 * 2x Prometheus-IV SRBU (Titan IVB)
 
 ![Titan IVB Explo](https://user-images.githubusercontent.com/12999059/60336541-8cee0a80-9998-11e9-95ed-453477b33709.png)
+
+
+[placeholder]
+Alliant Systems Low Cost Launch System bid for the Evolved Expendable Launch Vehicle competition in the 1990's.  Three Titan IV SRBU boosting a cryogenic upper stage powered by a single RL60 engine
