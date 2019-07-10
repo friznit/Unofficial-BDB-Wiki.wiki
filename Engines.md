@@ -36,7 +36,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |RL-10C|Centaur V, EUS, OmegA||
 |RS-18|Constellation Altair Lander|NFLV S1-V "Eaglet"|
 |RS-25 (SSME)|STS; SLS|Restock Vector|
-|RS-25 Cluster||Mammoth|
+|RS-25 Cluster|SLS|Mammoth|
 |RS-27|Delta 2K, 3K, 5K, 7K|BDB Daleth-SSR-27a "Darkah"|
 |RS-56|Atlas II|BDB MUO-89 "Buzzard" (Upgraded)|
 |RS-68|Delta IV; Ares V|Cryo Ks-68 Mars|
