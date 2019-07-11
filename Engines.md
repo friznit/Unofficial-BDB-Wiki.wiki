@@ -50,4 +50,4 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |X-405H|Vega|BDB Vejur-E78 "Decker"|
 |XLR50|Vanguard|BDB Viklun-50 "Viking"|
 |XLR81|Agena A, B|BDB Belle-A-25 "Hadar"|
-|XLR81-BA-11|Agenda D|BDB Belle-D-35 "Mafuni"|
+|XLR81-BA-11|Agena D|BDB Belle-D-35 "Mafuni"|
