@@ -23,4 +23,4 @@ The Titan IV can launch with either a Centaur T (a modified Centaur G Prime), In
 
 ![image](https://user-images.githubusercontent.com/12999059/61072875-20e5ba80-a40c-11e9-913f-cde85eae3842.png)
 
-_Kerbal Koncepts: Alliant Systems Low Cost Launch System / Evolved Expendable Launch Vehicle
+_Kerbal Koncepts: Alliant Systems Low Cost Launch System / Evolved Expendable Launch Vehicle_
