@@ -45,4 +45,9 @@ From top to bottom
 \
 \
 \
+\
+\
+\
+\
+\
 _Kerbal Koncepts: [Conestoga-1620 Pre-Explosion Version](https://en.wikipedia.org/wiki/Conestoga_(rocket))_
