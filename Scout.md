@@ -39,13 +39,13 @@ From top to bottom
 * Dioscuri-MGU27 SRB
 * 4x Dioscuri-AFD1 Control Surfaces
 
+\
+\
+\
+\
+\
+\
+\
 ![image](https://user-images.githubusercontent.com/12999059/60620926-59fea900-9dd4-11e9-80e1-25534100c116.png)
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 
 _Kerbal Koncepts: [Conestoga-1620 Pre-Explosion Version](https://en.wikipedia.org/wiki/Conestoga_(rocket))_
