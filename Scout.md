@@ -40,10 +40,7 @@ From top to bottom
 * 4x Dioscuri-AFD1 Control Surfaces
 
 ![image](https://user-images.githubusercontent.com/12999059/60620926-59fea900-9dd4-11e9-80e1-25534100c116.png)
-\
-\
-\
-\
+
 \
 \
 \
