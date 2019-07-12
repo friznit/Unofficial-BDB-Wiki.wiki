@@ -48,7 +48,7 @@ _Titan 34B_
 ### Titan IIIC & IIID
 The Titan IIIC combines the Titan II core with powerful UA1205 (Prometheus-III-5) Solid Rocket Boosters and a Transtage 3rd stage.  It was the proposed orbital launch vehicle for the X-20 DynaSoar space plane (model available in the X-20 Moroz mod).
 
-![Titan IIIC X-20](https://user-images.githubusercontent.com/12999059/61119373-972d0000-a492-11e9-8fac-bcef9d852213.png)
+![Titan IIIC X-20](https://user-images.githubusercontent.com/12999059/61121080-41f2ed80-a496-11e9-8d4e-e2fb644e42f3.png)
 
 Titan III(23)C is a post-MOL standardisation of the Titan IIIC featuring an air started LR87-11 first stage engine and a modified attitude control configuration on the Transtage.
 
