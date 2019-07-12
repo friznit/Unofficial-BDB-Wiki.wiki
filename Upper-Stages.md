@@ -117,6 +117,8 @@ Centaur G Prime features a stretched tank.  Centaur T is a modified version for 
 
 
 ## Transtage
+The early variant used on Titan 3A & 3C uses﻿ 2x linear and 2x 3-way RCS.  Titan 3A also features a small engineering launch antenna.  The later Transtage used on Titan 23C & 34D switches to a 6 RCS pod design using 4x linear and 2x 2-way RCS.  There is also a 4-way RCS for use with the X-20 space plane or other similar payloads.﻿﻿﻿﻿﻿
+
 * Titan IIIA, IIIC, 34D
 
 ![Transtage](https://user-images.githubusercontent.com/12999059/57930237-5a3af780-78ad-11e9-8650-ae4417e65f17.png)
