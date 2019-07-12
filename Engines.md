@@ -11,7 +11,8 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |BE-4|Vulcan|NFLV RE-4 "Buzzard"|
 |E-1|Titan I, Saturn I|BDB Prometheus RB-1E471 "Cordele"|
 |F-1|Saturn V S-IC|Mastadon; BDB Sarnus-LE1F-2214 "Regor"|
-|H-1|Saturn I, IB|BDB Sarnus-HD1-260 "Navi" & HC1-280 "Grivan"|
+|H-1C|Saturn I, IB|BDB Sarnus HC1-280 "Grivan"|
+|H-1D|Saturn I, IB|BDB Sarnus-HD1-260 "Navi"|
 |M-1|Saturn V Proposal (Unused)|Restock Rhino|
 |HG-3|Saturn IB-B; MLV; INT-17|Available via MM patch in BDB Extras|
 |J-2|Saturn V S-II, S-IVB|Skiff; BDB Sarnus HE2J-515 "Dnoces"|
