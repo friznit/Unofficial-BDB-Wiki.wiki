@@ -46,7 +46,9 @@ Titan IIIB is the collective name for four derivatives using the Agena (Belle) u
 _Titan 34B_
 
 ### Titan IIIC & IIID
-The Titan IIIC combines the Titan II core with powerful UA1205 (Prometheus-III-5) Solid Rocket Boosters and a Transtage 3rd stage.  It was the proposed orbital launch vehicle for the X-20 DynaSoar space plane (model available in the X-20 Moroz mod).  Titan III(23)C is a post-MOL standardisation of the Titan IIIC featuring the uprated LR87-11 first stage engines and a modified attitude control configuration on the Transtage.
+The Titan IIIC combines the Titan II core with powerful UA1205 (Prometheus-III-5) Solid Rocket Boosters and a Transtage 3rd stage.  It was the proposed orbital launch vehicle for the X-20 DynaSoar space plane (model available in the X-20 Moroz mod).
+
+Titan III(23)C is a post-MOL standardisation of the Titan IIIC featuring an air started LR87-11 first stage engine and a modified attitude control configuration on the Transtage.
 
 As the primary use case for Titan IIID is to send large payloads into low orbit, it drops the Transtage and has an Avionics Truss fitted above the second stage instead.  Both variants use the widened 1.875m fairing base.
 
