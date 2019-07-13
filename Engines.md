@@ -44,7 +44,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |RS-56|Atlas II|BDB MUO-89 "Buzzard" (Upgraded)|
 |RS-68|Delta IV; Ares V|Cryo Ks-68 Mars|
 |RD-107/8|R-7 (USSR)|Kodiak|
-|RD-0120|Zenit-2 (USSR/Ukraine)|Ct-65 Yucutan|
+|RD-0120|Energia (USSR/Ukraine)|Ct-65 Yucutan|
 |RD-180|Atlas V|BDB Muo-V-DR180 "Czar"|
 |S-3D|Jupiter/Juno II, Juno IV, Thor|BDB Chryslus-3DS "Polaris"|
 |Vulcain|Ariane 5|Cryo VL-1 Volcano|
