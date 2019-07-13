@@ -16,7 +16,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |M-1|Saturn V Proposal (Unused)|Restock Rhino|
 |HG-3|Saturn IB-B; MLV; INT-17|Available via MM patch in BDB Extras|
 |J-2|Saturn V S-II, S-IVB|Skiff; BDB Sarnus HE2J-515 "Dnoces"|
-|J-2X|Ares, SLS Blk II|Rhino; Cryo Ct-2X Tunguska|
+|J-2X|Ares, SLS Blk II|Rhino; Cryo Ct-2X Tunguska; reDirect K-2X "Jackdaw"|
 |LE-7 / 9|H-II (Japan)|Cryo KS-01 Odin|
 |LR-79 / MB-3|Thor; Delta|BDB Fenris-215 "Odin"|
 |LR-87-3|Titan I|Bobcat; BDB Prometheus-I LR87-3 “Perses"|
@@ -34,7 +34,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
 |RL-10A|Centaur; S-IV|Skipper; BDB Inon-R-10A "Isor" (& Upgrades)|
 |RL-10A-4-1|Centaur III|BDB Inon-R-10A41 "Sorau"|
-|RL-10B2|DCSS|BDB Inon-R-10B2 "Eisorau"; Cryo Ct-10 "Chelyabinsk"; reDirect KL-10B "Caesar"; Restock+ "Corgi" Cluster|
+|RL-10B2|ICPS/DCSS|BDB Inon-R-10B2 "Eisorau"; Cryo Ct-10 "Chelyabinsk"; reDirect KL-10B "Caesar"; Restock+ "Corgi" Cluster|
 |RL-10C|DCSS, Centaur V, EUS, OmegA||
 |RL-60|||
 |RS-18|Constellation Altair Lander|NFLV S1-V "Eaglet"|
