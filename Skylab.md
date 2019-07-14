@@ -11,7 +11,7 @@ Tags: Hokulani
    - 4x Apollo DTS RCS Thruster Quads on the small platforms on sides of ATM
    - 4x PP Solar Panels at 45 degrees on side of ATM
 * MDA Multiple Docking Adapter with 3x Apollo Passive Docking Ports
-* ALM Airlock Module
+* RAM Adapter Module
 * S-IVB Instrument Unit
 * OWS Orbital Workshop
 * RMPS Radiator Unit
@@ -37,7 +37,7 @@ The second launch is a crewed Apollo Saturn 1B. The ATM should be built upside d
 
 ![image](https://user-images.githubusercontent.com/12999059/58294071-1a4da600-7dc0-11e9-8b9f-913df5e888da.png)
 
-Unneeded LiquidFuel and Oxidizer in the Ascent Module and MonoPropellant in the ATM should be removed to save weight. The LEM/ATM is stored in the SLA and extracted by the CSM once in orbit in the same way a Lunar LEM would be. Then the CSM/LEM/ATM flys to Skylab, crew is transferred to the LEM/ATM and the CSM and LEM/ATM separately dock with Skylab.
+Unneeded Liquid Fuel and Oxidizer in the Ascent Module and Monopropellant in the ATM should be removed to save weight. The LEM/ATM is stored in the SLA and extracted by the CSM once in orbit in the same way a Lunar LEM would be. Then the CSM/LEM/ATM flys to Skylab, crew is transferred to the LEM/ATM and the CSM and LEM/ATM separately dock with Skylab.
 
 ![image](https://user-images.githubusercontent.com/12999059/58294101-318c9380-7dc0-11e9-9851-704485edbb24.png)
 
