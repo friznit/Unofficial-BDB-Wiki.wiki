@@ -42,6 +42,7 @@ Unneeded Liquid Fuel and Oxidizer in the Ascent Module and Monopropellant in the
 ![image](https://user-images.githubusercontent.com/12999059/58294101-318c9380-7dc0-11e9-9851-704485edbb24.png)
 
 ## Extras
+* Hokulani-ALM Airlock Module  (Spacelab) - replaces the RAM Adapter Module
 * Hokulani-EALM Expansion Airlock Module (Spacelab) - Used to add an airlock to Spacelab. Generally flown up later.
 * Hokulani-FRM Foreign Research Module (Spacelab) - 4 tons, 4 scientists, equal to the WWS lab. For when one lab isn't enough. Flown up later as well.
 
