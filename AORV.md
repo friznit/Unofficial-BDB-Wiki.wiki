@@ -4,7 +4,7 @@ The smallest of the AORV's (Automated Orbital Resupply Vehicles), the Belle ORVâ
 ![image](https://user-images.githubusercontent.com/12999059/58323306-7eea1e80-7e1b-11e9-870c-24a76d96622e.png)
 
 ## Augustus (Gemini) RRV
-Designed to maximize use of existing technology, the Augustus RRV (Rendezvous Resupply Vehicle) reuses the service module and most of the exterior command module hardware of the Leo CSM.  In place of crew, it is filled with an autonomous avionics package and pressurized supply pallets.  It has a reasonable volume and can be flown on the same launch systems as the Leo CSM.  The Block II variant substitutes the upper assembly with an APAS docking port and additionally the Block IIb uses the narrower 1.5m diameter "Malhena" Service Module.
+Designed to maximize use of existing technology, the Augustus RRV (Rendezvous Resupply Vehicle) reuses the service module and most of the exterior command module hardware of the Leo CSM.  In place of crew, it is filled with an autonomous avionics package and pressurized supply pallets.  It has a reasonable volume and can be flown on the same launch systems as the Leo CSM.  Fitted with a parachute and heathshield, it can also be used to return precious experiment data to the surface.  The Block II variant features an APAS docking port and additionally the Block IIb uses 1.5m diameter "Malhena" Service Module.
 
 ![Rhea](https://user-images.githubusercontent.com/12999059/61241002-77b80080-a73a-11e9-8f71-adbd3fe04e56.png)
 
