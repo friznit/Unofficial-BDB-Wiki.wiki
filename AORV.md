@@ -4,9 +4,9 @@ The smallest of the AORV's (Automated Orbital Resupply Vehicles), the Belle ORVâ
 ![image](https://user-images.githubusercontent.com/12999059/58323306-7eea1e80-7e1b-11e9-870c-24a76d96622e.png)
 
 ## Augustus (Gemini) RRV
-Designed to maximize use of existing technology, the Augustus RRV (Rendezvous Resupply Vehicle) reuses the service module and most of the exterior command module hardware of the Leo CSM.  In place of crew, it is filled with an autonomous avionics package and pressurized supply palletes.  It has a reasonable volume and can be flown on the same launch systems as the Leo CSM.
+Designed to maximize use of existing technology, the Augustus RRV (Rendezvous Resupply Vehicle) reuses the service module and most of the exterior command module hardware of the Leo CSM.  In place of crew, it is filled with an autonomous avionics package and pressurized supply pallets.  It has a reasonable volume and can be flown on the same launch systems as the Leo CSM.  The Block II variant substitutes the upper assembly with an APAS docking port and additionally the Block IIb uses the narrower 1.5m diameter "Malhena" Service Module.
 
-![image](https://user-images.githubusercontent.com/12999059/58323403-c375ba00-7e1b-11e9-96f9-4c1c9cc2f349.png)
+![Rhea](https://user-images.githubusercontent.com/12999059/61241002-77b80080-a73a-11e9-8f71-adbd3fe04e56.png)
 
 ## Transtage MOS ORV
 The Rhea ORV is based on the Titan Transtage and is large enough to mount a MOS-DM Docking Mechanism, allowing crew to travel in and out of the pressurized compartment without conducting an EVA. Having both presurrized and unpressurized containers, it can send up experiment palettes and hardware to be mounted to the outside of the station as well as supplies. The downside is its size and weight, as it requires a relatively large and exepensive launce vehicle.
