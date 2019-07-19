@@ -19,7 +19,7 @@ The Titan IV can launch with either a Centaur T (a modified Centaur G Prime), In
 * 2x Prometheus-III-7 (Titan IVA)
 * 2x Prometheus-IV SRBU (Titan IVB)
 
-![Titan IVB Explo](https://user-images.githubusercontent.com/12999059/60336541-8cee0a80-9998-11e9-95ed-453477b33709.png)
+![image](https://user-images.githubusercontent.com/12999059/61550801-5e20fc80-aa4b-11e9-88df-2a93b74f0882.png)
 
 ![image](https://user-images.githubusercontent.com/12999059/61072875-20e5ba80-a40c-11e9-913f-cde85eae3842.png)
 
