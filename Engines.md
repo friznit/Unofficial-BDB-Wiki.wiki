@@ -16,6 +16,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |M-1|Saturn V Proposal (Unused)|Restock Rhino|
 |HG-3|Saturn IB-B; MLV; INT-17|Available via MM patch in BDB Extras|
 |J-2|Saturn V S-II, S-IVB|Skiff; BDB Sarnus HE2J-515 "Dnoces"|
+|J-2S|Saturn V S-II, S-IVB Upgrade, Ares V (2005)|BDB|
 |J-2X|Ares, SLS Blk II|Rhino; Cryo Ct-2X Tunguska; reDirect K-2X "Jackdaw"|
 |LE-7 / 9|H-II (Japan)|Cryo KS-01 Odin|
 |LR-79 / MB-3|Thor; Delta|BDB Fenris-215 "Odin"|
