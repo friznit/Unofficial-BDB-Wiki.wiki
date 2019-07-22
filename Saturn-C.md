@@ -7,9 +7,9 @@ Saturn C-3 features a widened S-IB-2 first stage tank with two or three F-1 engi
 
 Saturn C-4 consists of three stages: an S-IB-4 first stage with four F-1 engines, the S-II second stage, and a J-2 powered S-IVB third stage.  The C-5 adds a fifth J-2 to the S-II stage, finalising the configuration that would become the Saturn V launch vehicle.
 
-![image](https://user-images.githubusercontent.com/12999059/61652857-d6d4c280-acb0-11e9-8bed-62458e1a2ecd.png)
-
 Saturn C-8 is a larger than Saturn V "Nova Class" rocket designed for Apollo direct ascent lunar missions.  Almost but not quite entirely identical to the post-Apollo Nova C8 concept for manned Mars missions, the C-8 features eight F-1 engines on a widened S-IC-8 first stage, eight J-2 engines on a widened S-II-8 second stage and a stretched S-IVB stage with a single J-2 engine.
+
+![image](https://user-images.githubusercontent.com/12999059/61652857-d6d4c280-acb0-11e9-8bed-62458e1a2ecd.png)
 
 Tags: Sarnus
 
