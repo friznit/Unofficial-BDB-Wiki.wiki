@@ -94,7 +94,7 @@ Centaur II extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas
 ![Inon II](https://user-images.githubusercontent.com/12999059/57926486-50ac9200-78a3-11e9-9c17-f032b748d556.png)
 
 ### Centaur III (Common Centaur)
-Like Centaur II, Centaur III can use either one RL10-C (Single Engine Centaur) or two RL-10-A (Dual Engine Centaur) engines.  Often referred to as Atlas V Centaur.
+Like Centaur II, Centaur III can use either one RL10-C (Single Engine Centaur) or two RL-10-A (Dual Engine Centaur) engines.  Often referred to as Atlas V Centaur.  Use the regular Inon Engine Mounting Plate for DEC.
 * Atlas IIIB, V, V Heavy
 
 ![Inon V](https://user-images.githubusercontent.com/12999059/57928814-9c623a00-78a9-11e9-8f0b-982372d5d206.png)
