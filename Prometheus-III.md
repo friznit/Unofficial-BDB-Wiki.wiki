@@ -19,7 +19,7 @@ The first variant was in fact the Titan IIIC, combining a Titan II core with a p
 
 * Titan III used various generations of LR87 and LR91 engines (AJ7, AJ9 and AJ11) but since BDB simplifies engine variants to only the AJ5 and AJ11, the build guides recommend the closest available analogue. 
 
-* The first stage engines should use the Titan II fairing for single core versions and the Titan III fairing when using solid rocket boosters.
+* The first stage engines have multiple part switches.  Use the Titan II fairing for single core versions and the Titan III fairing when using solid rocket boosters.
 
 ## Variants
 ### Titan IIIA
