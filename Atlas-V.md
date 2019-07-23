@@ -18,7 +18,7 @@ Tags: Muo, Inon
 From top to bottom
 
 ### Upper Stage
-The 400 and 500 series typically use a Single Engine Centaur III (Common Centaur) as the second stage, though Dual Engine Centaur is available.
+The 400 and 500 series typically use a Single Engine Centaur III (Common Centaur) as the second stage, though Dual Engine Centaur is available with the regular Inon Engine Mounting Plate.  Use tweakables to switch the the Inon 1.875m Interstage to the truss variant.
 * Centaur III (Common Centaur)
 
 ![image](https://user-images.githubusercontent.com/12999059/57980027-6645c700-7a1d-11e9-8ac2-1d4bda260ae1.png)
