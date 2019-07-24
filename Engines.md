@@ -1,24 +1,29 @@
 List of real life rocket engines and their in game analogues.  Includes references to Stock, Restock, Restock+, BDB, CryoEngines, reDirect, Near Future.
 
-|Engine|Used On|KSP Analogue|
+|Engine|Vehicle|KSP Analogue|
 |---|---|---|
 |AJ10-104|Ablestar|BDB Fenris-18 "Alphastar"|
 |AJ10-118|Able; Delta Upper Stage|BDB Viklun-12 "Alpha" (& upgrades)|
 |AJ10-118K|Delta-K|BDB Daleth-K-5-75 "Bahdal"|
-|AJ10-137|Apollo SM|Wolfhound; BDB Kane-11-SE60|
+|AJ10-137|Apollo SPS|Wolfhound; BDB Kane-11-SE60|
 |AJ10-138|Titan III Transtage|BDB Prometheus-T Transtage|
-|AJ10-190|SS OMS; Orion SM|reDirect xx|
-|BE-4|Vulcan|NFLV RE-4 "Buzzard"|
-|E-1|Titan I, Saturn I|BDB Prometheus RB-1E471 "Cordele"|
+|AJ10-190|Space Shuttle OMS; Orion CEV|reDirect KJ-10 "Viking"|
+|BE-3|New Shepard||
+|BE-3U|New Glenn Upper Stage||
+|BE-4|New Glenn; Vulcan|NFLV RE-4 "Buzzard"|
+|E-1|Titan I; Saturn I (Unused)|BDB Prometheus RB-1E471 "Cordele"|
 |F-1|Saturn V S-IC|Mastadon; BDB Sarnus-LE1F-2214 "Regor"|
 |H-1C|Saturn I, IB|BDB Sarnus HC1-280 "Grivan"|
 |H-1D|Saturn I, IB|BDB Sarnus-HD1-260 "Navi"|
-|M-1|Saturn V Proposal (Unused)|Restock Rhino|
+|M-1|Saturn V (Unused)|Restock Rhino|
 |HG-3|Saturn IB-B; MLV; INT-17|Available via MM patch in BDB Extras|
 |J-2|Saturn V S-II, S-IVB|Skiff; BDB Sarnus HE2J-515 "Dnoces"|
-|J-2S|Saturn V S-II, S-IVB Upgrade, Ares V (2005)|BDB|
-|J-2X|Ares, SLS Blk II|Rhino; Cryo Ct-2X Tunguska; reDirect K-2X "Jackdaw"|
-|LE-7 / 9|H-II (Japan)|Cryo KS-01 Odin|
+|J-2S|Saturn V S-II, S-IVB Upgrade, Ares V (2005)|BDB Sarnus HE2JS-428 "Dnoces"|
+|J-2SL|Saturn II INT-18, INT-19|BDB Sarnus HESL2J-475 "Dnoces Sea Level"|
+|J-2T|Saturn MLV S-II, S-IVB (Unused)|BDB Sarnus HE2JT "Tohces"|
+|J-2X|Ares EDS; SLS Blk II EDS|Rhino; Cryo Ct-2X Tunguska; reDirect K-2X "Jackdaw"; BDB Sarnus-HE2JX-447 "Dnoces"|
+|LE-7|H-II (Japan)|Restock Skipper; Cryo KS-01 Odin|
+|LE-9|H-III (Japan)||
 |LR-79 / MB-3|Thor; Delta|BDB Fenris-215 "Odin"|
 |LR-87-3|Titan I|Bobcat; BDB Prometheus-I LR87-3 “Perses"|
 |LR-87-5|Titan II|BDB Prometheus-II LR87-548 “Pallas”|
@@ -33,7 +38,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |Raptor|SpaceX Super Heavy|NFLV S6-V "Kite"|
 |Raptor Vac|SpaceX Starship|NFLV R1-D "Osprey"|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
-|RL-10A|Centaur; S-IV|Skipper; BDB Inon-R-10A "Isor" (& Upgrades)|
+|RL-10A|Centaur; S-IV|BDB Inon-R-10A "Isor" (& Upgrades)|
 |RL-10A-4-1|Centaur III|BDB Inon-R-10A41 "Sorau"|
 |RL-10B2|ICPS/DCSS|BDB Inon-R-10B2 "Eisorau"; Cryo Ct-10 "Chelyabinsk"; reDirect KL-10B "Caesar"; Restock+ "Corgi" Cluster|
 |RL-10C|DCSS, Centaur V, EUS, OmegA||
