@@ -11,7 +11,7 @@ The first variant was in fact the Titan IIIC, combining a Titan II core with a p
 
 ![image](https://user-images.githubusercontent.com/12999059/60295873-b0736f80-991c-11e9-80c1-70047770e70d.png)
 
-* The second stage uses the Titan III variant of the Prometheus-II-1160 tank (selecte it in the Part Action Window).
+* The second stage uses the Titan III variant of the Prometheus-II-1160 tank (select it in the Part Action Window).
 
 * A Prometheus-III Avionics Truss should be added on top of the second stage for variants that do _not_ employ the Transtage or the Agena D.
 
@@ -20,6 +20,10 @@ The first variant was in fact the Titan IIIC, combining a Titan II core with a p
 * Titan III used various generations of LR87 and LR91 engines (AJ7, AJ9 and AJ11) but since BDB simplifies engine variants to only the AJ5 and AJ11, the build guides recommend the closest available analogue. 
 
 * The first stage engines have multiple part switches.  Use the Titan II fairing for single core versions and the Titan III fairing when using solid rocket boosters.
+
+* Correct placement of the SRB separatrons should have both nosecone and radial nozzles point away from the core and in the same direction.  The radial nozzles fit just underneath the decoupler infrastructure and may need a gentle nudge with the move tool to get them to sit just right.
+
+![image](https://user-images.githubusercontent.com/12999059/61896913-d71dc980-af0d-11e9-8479-452a0914342c.png)
 
 ## Variants
 ### Titan IIIA
