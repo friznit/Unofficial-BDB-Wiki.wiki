@@ -23,7 +23,7 @@ The first variant was in fact the Titan IIIC, combining a Titan II core with a p
 
 * Correct placement of the SRB separatrons should have both nosecone and radial nozzles point away from the core and in the same direction.  The radial nozzles fit just underneath the decoupler infrastructure and may need a gentle nudge with the move tool to get them to sit just right.
 
-![image](https://user-images.githubusercontent.com/12999059/61896913-d71dc980-af0d-11e9-8479-452a0914342c.png)
+![image](https://user-images.githubusercontent.com/12999059/61897250-94102600-af0e-11e9-9e7e-d09222da6cd1.png)
 
 ## Variants
 ### Titan IIIA
