@@ -50,4 +50,4 @@ _Kerbal Koncepts: Saturn V ELV with an ACES fourth stage_
 
 ![image](https://user-images.githubusercontent.com/12999059/61902407-ea369680-af19-11e9-8bc9-1ce52f41dc0f.png)
 
-_Kerbal Koncepts: [Jarvis](http://www.astronautix.com/j/jarvislaunchvehicle.html)
+_Kerbal Koncepts: [Jarvis](http://www.astronautix.com/j/jarvislaunchvehicle.html)_
