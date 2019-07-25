@@ -7,15 +7,15 @@ Tags: Sarnus
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
 |---|---|---|---|
-|Saturn II INT-17 |Sarnus S-II (7x HG-3-SL)   |                      | S-IVB     |
-|Saturn II INT-18 |Sarnus S-II (5x HE-2JS-550)| 2/4x SRB1205 or 1207 | S-IVB     |
-|Saturn II INT-19 |Sarnus S-II (5x HE-2JS-550)| 4-12x Minuteman SRB  | S-IVB     |
+|Saturn II INT-17 |Sarnus S-II (7x HG-3SL)|                      | S-IVB     |
+|Saturn II INT-18 |Sarnus S-II (5x J-2SL)| 2/4x SRB1205 or 1207 | S-IVB     |
+|Saturn II INT-19 |Sarnus S-II (5x J-2SL)| 4-12x Minuteman SRB  | S-IVB     |
 
 ## Basic Build Guide
 From top to bottom
 
 ### Upper Stage
-* S-IVB with Sarnus-HE2JS-550 "Dnoces" Cryogenic engine
+* S-IVB with Sarnus-HE2JS-428 "Dnoces" Cryogenic engine
 
 ### First Stage & Boosters
 
@@ -23,7 +23,7 @@ From top to bottom
 + S-II
    + Sarnus SII-47k Cryogenic fuel tank
    + Sarnus SII-2300 Engine mount
-   + Sarnus HE2J-515 "Dnoces Sea Level" Cryogenic engine
+   + Sarnus HESL2J-475 "Dnoces Sea Level" Cryogenic engine
 + Sarnus SII Interstage
 + 0-4x Prometheus-1205 or 1207 SRB
 
