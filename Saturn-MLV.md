@@ -41,10 +41,13 @@ From top to bottom
 
 ![image](https://user-images.githubusercontent.com/12999059/58336461-abae2e00-7e3b-11e9-93d1-6f7852b9c940.png)
 ![image](https://user-images.githubusercontent.com/12999059/58336477-b36dd280-7e3b-11e9-8c57-40d3285ec222.png)
-![image](https://user-images.githubusercontent.com/12999059/61902344-bf4c4280-af19-11e9-9aad-db30a1fdd510.png)
 
-_Saturn V INT-20, INT-21, Jarvis_
+_Saturn V INT-20, INT-21_
 
 ![image](https://user-images.githubusercontent.com/12999059/59548849-b0529780-8f4c-11e9-9ca0-1bc750b4e934.png)
 
 _Kerbal Koncepts: Saturn V ELV with an ACES fourth stage_
+
+![image](https://user-images.githubusercontent.com/12999059/61902407-ea369680-af19-11e9-8bc9-1ce52f41dc0f.png)
+
+_Kerbal Koncepts: [Jarvis](http://www.astronautix.com/j/jarvislaunchvehicle.html)
