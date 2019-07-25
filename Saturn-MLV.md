@@ -41,7 +41,7 @@ From top to bottom
 
 ![image](https://user-images.githubusercontent.com/12999059/58336461-abae2e00-7e3b-11e9-93d1-6f7852b9c940.png)
 ![image](https://user-images.githubusercontent.com/12999059/58336477-b36dd280-7e3b-11e9-8c57-40d3285ec222.png)
-![image](https://user-images.githubusercontent.com/12999059/61902146-49e07200-af19-11e9-9658-4b51f17e042a.png)
+![image](https://user-images.githubusercontent.com/12999059/61902344-bf4c4280-af19-11e9-9aad-db30a1fdd510.png)
 
 _Saturn V INT-20, INT-21, Jarvis_
 
