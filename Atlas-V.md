@@ -24,7 +24,7 @@ The 400 and 500 series typically use a Single Engine Centaur III (Common Centaur
 ![image](https://user-images.githubusercontent.com/12999059/57980027-6645c700-7a1d-11e9-8ac2-1d4bda260ae1.png)
 
 ### First Stage
-The Common Core Booster (CCB) consists of four parts. The upper and lower tanks and the engine. The RD-180 engine has multiple meshes. The 2.5 meter with pipe is used on Atlas V. 6 Star-5F retro motors should be placed on the intertank, aligning the nozzles with the shrouds modelled into the lower core tank.
+The Common Core Booster (CCB) consists of three parts: the upper and lower tanks and the engine. The RD-180 engine has multiple meshes. The 2.5 meter with pipe is used on Atlas V. 6 Star-5F retro motors should be placed on the intertank, aligning the nozzles with the shrouds modelled into the lower core tank.
 
 ![image](https://user-images.githubusercontent.com/12999059/57980036-79589700-7a1d-11e9-9220-5e39cbf14f3b.png)
 
