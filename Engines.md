@@ -41,9 +41,9 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |RL-10A|Centaur; S-IV|BDB Inon-R-10A "Isor" (& Upgrades)|
 |RL-10A-4-1|Centaur III|BDB Inon-R-10A41 "Sorau"|
 |RL-10A-5|DC-X|Cryo CR-10A "Stromboli"|
-|RL-10B2|ICPS/DCSS|BDB Inon-R-10B2 "Eisorau"; Cryo CE-10 "Hecate"; reDirect KL-10B "Caesar"|
+|RL-10B2|ICPS/DCSS|BDB Inon-R-10B2 "Eisorau"; reDirect KL-10B "Caesar"|
 |RL-10B2 Cluster|EUS, ACES|Restock+ "Corgi" Cluster|
-|RL-10C|DCSS, Centaur V, EUS, OmegA||
+|RL-10C|DCSS, Centaur V, EUS, OmegA|Cryo CE-10 "Hecate"|
 |RL-60||Cryo CE-60 "Pavonis"|
 |RL-60 Cluster|Constellation|Cryo CE-602 "Tharsis"|
 |RS-18|Constellation Altair Lander|NFLV S1-V "Eaglet"|
