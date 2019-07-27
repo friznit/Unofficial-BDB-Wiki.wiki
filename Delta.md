@@ -1,5 +1,5 @@
  ## Background
-The first Delta rockets were a modified version of the PGM-17 Thor.  Originally intended as an interim general purpose vehicle, Delta and its deriveratives saw over 300 launches with a 95% success rate.  The last Thor derived Delta was retired in 2018 and only the Delta IV remains in use as of 2019.
+The first Delta rockets (BDB Daleth) were a modified version of the PGM-17 Thor.  Originally intended as an interim general purpose vehicle, Delta and its deriveratives saw over 300 launches with a 95% success rate.  The last Thor derived Delta was retired in 2018 and only the Delta IV remains in use as of 2019.
 
 Tags: Daleth
 
