@@ -1,5 +1,5 @@
 ## Background
-The Saturn C series study oversaw the evolution of a heavy launch vehicle that would eventually become the Saturn V.  Only the Saturn C-1 and C-5 variants actually flew, as [Saturn I](Saturn-I) and [Saturn V](Saturn-V) respectively.
+The Saturn C series (BDB Sarnus) study oversaw the evolution of a heavy launch vehicle that would eventually become the Saturn V.  Only the Saturn C-1 and C-5 variants actually flew, as [Saturn I](Saturn-I) and [Saturn V](Saturn-V) respectively.
 
 Saturn C-2 is a four-stage launch vehicle using the S-I and S-IV stages from Saturn I, and inserting an S-II second stage powered by four J-2 engines (a smaller variant of the five engine S-II used on Saturn V).  The launch vehicle is topped by Centaur D (S-V stage).
 
