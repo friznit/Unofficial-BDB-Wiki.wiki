@@ -26,11 +26,11 @@ From top to bottom
 
 ### S-IVB Upper Stage
 
-![image](https://user-images.githubusercontent.com/12999059/58368642-7ced9180-7ee7-11e9-9398-183d41f07f61.png)
+![Saturn V Upper Stage](https://user-images.githubusercontent.com/12999059/62005993-bc786a00-b132-11e9-8c36-04dcfdae2dd4.png)
 
 ### S-II Second Stage
 
-![Saturn V Upper Stage](https://user-images.githubusercontent.com/12999059/62005993-bc786a00-b132-11e9-8c36-04dcfdae2dd4.png)
+![Saturn S-II Stage](https://user-images.githubusercontent.com/12999059/62006010-11b47b80-b133-11e9-9443-773a5bfc5d01.png)
 
 ### S-IC First Stage
 
