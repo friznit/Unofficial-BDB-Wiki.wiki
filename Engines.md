@@ -17,11 +17,11 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |H-1D|Saturn I, IB|BDB Sarnus-HD1-260 "Navi"|
 |M-1|Saturn V (Unused)|Restock Rhino|
 |HG-3|Saturn IB-B; MLV; INT-17|Available via MM patch in BDB Extras|
-|J-2|Saturn V S-II, S-IVB|Skiff; BDB Sarnus HE2J-515 "Dnoces"|
+|J-2|Saturn V S-II, S-IVB|Skiff; Restock+ Caravel; BDB Sarnus HE2J-515 "Dnoces"|
 |J-2S|Saturn V S-II, S-IVB Upgrade, Ares V (2005)|BDB Sarnus HE2JS-428 "Dnoces"|
 |J-2SL|Saturn II INT-18, INT-19|BDB Sarnus HESL2J-475 "Dnoces Sea Level"|
 |J-2T|Saturn MLV S-II, S-IVB (Unused)|BDB Sarnus HE2JT "Tohces"|
-|J-2X|Ares EDS; SLS Blk II EDS|Rhino; Cryo CE-2X "Ulysses"; reDirect K-2X "Jackdaw"; BDB Sarnus-HE2JX-447 "Dnoces"|
+|J-2X|Ares EDS; SLS Blk II EDS|Cryo CE-2X "Ulysses"; reDirect K-2X "Jackdaw"; BDB Sarnus-HE2JX-447 "Dnoces"|
 |LE-7|H-II (Japan)|Restock Skipper|
 |LE-9|H-III (Japan)|Cryo CR-98 "Fuji"|
 |LR-79 / MB-3|Thor; Delta|BDB Fenris-215 "Odin"|
@@ -42,8 +42,8 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |RL-10A-4-1|Centaur III|BDB Inon-R-10A41 "Sorau"|
 |RL-10A-5|DC-X|Cryo CR-10A "Stromboli"|
 |RL-10B2|ICPS/DCSS|BDB Inon-R-10B2 "Eisorau"; reDirect KL-10B "Caesar"|
-|RL-10B2 Cluster|EUS, ACES|Restock+ "Corgi" Cluster|
 |RL-10C|DCSS, Centaur V, EUS, OmegA|Cryo CE-10 "Hecate"|
+|RL-10C2 Cluster|EUS, ACES|Restock+ "Corgi" Cluster|
 |RL-60||Cryo CE-60 "Pavonis"|
 |RL-60 Cluster|Constellation|Cryo CE-602 "Tharsis"|
 |RS-18|Constellation Altair Lander|NFLV S1-V "Eaglet"|
