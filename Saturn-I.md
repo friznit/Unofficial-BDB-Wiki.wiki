@@ -35,7 +35,9 @@ From top to bottom
 ![Saturn I Lineup](https://user-images.githubusercontent.com/12999059/62005653-496cf480-b12e-11e9-9984-33824c85bd65.png)
 
 _Saturn I "Big G", Saturn IB-CE & Saturn IB Apollo_
-
+\
+\
+\
 ![image](https://user-images.githubusercontent.com/12999059/62005766-f7c56980-b12f-11e9-982c-b8194e957007.png)
 
 _Kerbal Koncepts: Saturn IB INT-16 featuring clustered Titan UA1205 SRBs as a first stage_
