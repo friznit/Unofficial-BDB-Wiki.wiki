@@ -32,6 +32,6 @@ From top to bottom
 
 ![image](https://user-images.githubusercontent.com/12999059/58325975-654cd500-7e23-11e9-80b0-1a59a7a4f210.png)
 
-![image](https://user-images.githubusercontent.com/12999059/58594165-d39af880-8264-11e9-8693-1b5f231e69bd.png)
+![Saturn I Lineup](https://user-images.githubusercontent.com/12999059/62005653-496cf480-b12e-11e9-9984-33824c85bd65.png)
 
-_Saturn IB "Big G", Saturn 1B-CE & Saturn IB Apollo_
+_Saturn I "Big G", Saturn IB-CE & Saturn IB Apollo_
