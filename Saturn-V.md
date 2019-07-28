@@ -30,7 +30,7 @@ From top to bottom
 
 ### S-II Second Stage
 
-![image](https://user-images.githubusercontent.com/12999059/58368681-32b8e000-7ee8-11e9-8176-39f2664457c9.png)
+![Saturn V Upper Stage](https://user-images.githubusercontent.com/12999059/62005993-bc786a00-b132-11e9-8c36-04dcfdae2dd4.png)
 
 ### S-IC First Stage
 
