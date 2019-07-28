@@ -10,5 +10,6 @@
 1. Planetshine
 1. Distance Object Enhancement
 1. Engine Light Relit
+1. Real Plumes / Smokescreen
 1. Plumeparty/Realplumes integration
 1. Hi Res Screenshot Setting
