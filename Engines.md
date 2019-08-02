@@ -1,4 +1,6 @@
-List of real life rocket engines and their in game analogues.  Includes references to Stock, Restock, Restock+, BDB, CryoEngines, reDirect, Near Future.
+This is a list of real life rocket engines and their in game analogues, with reference to appropriate mods.  The list of engines is not exhaustive.
+
+While there are many modded engines available, as a general rule the ones listed here are relatively up to date and being actively maintained by their authors.  So far the list includes: Restock, Restock+, Bluedog Design Bureau (BDB), CryoEngines (CE), reDirect, Near Future Launch Vehicles (NFLV) and Provenance Aerospace (PA).
 
 |Engine|Vehicle|KSP Analogue|
 |---|---|---|
@@ -9,7 +11,7 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |AJ10-138|Titan III Transtage|BDB Prometheus-T Transtage|
 |AJ10-190|Space Shuttle OMS; Orion CEV|reDirect KJ-10 "Viking"|
 |BE-3|New Shepard||
-|BE-3U|New Glenn Upper Stage||
+|BE-3U|New Glenn Upper Stage|PE BE-3U|
 |BE-4|New Glenn; Vulcan|NFLV RE-4 "Buzzard"|
 |E-1|Titan I; Saturn I (Unused)|BDB Prometheus RB-1E471 "Cordele"|
 |F-1|Saturn V S-IC|Mastadon; BDB Sarnus-LE1F-2214 "Regor"|
@@ -21,9 +23,9 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |J-2S|Saturn V S-II, S-IVB Upgrade, Ares V (2005)|BDB Sarnus HE2JS-428 "Dnoces"|
 |J-2SL|Saturn II INT-18, INT-19|BDB Sarnus HESL2J-475 "Dnoces Sea Level"|
 |J-2T|Saturn MLV S-II, S-IVB (Unused)|BDB Sarnus HE2JT "Tohces"|
-|J-2X|Ares EDS; SLS Blk II EDS|Cryo CE-2X "Ulysses"; reDirect K-2X "Jackdaw"; BDB Sarnus-HE2JX-447 "Dnoces"|
+|J-2X|Ares EDS; SLS Blk II EDS|CE CE-2X "Ulysses"; reDirect K-2X "Jackdaw"; BDB Sarnus-HE2JX-447 "Dnoces"|
 |LE-7|H-II (Japan)|Restock Skipper|
-|LE-9|H-III (Japan)|Cryo CR-98 "Fuji"|
+|LE-9|H-III (Japan)|CE CR-98 "Fuji"|
 |LR-79 / MB-3|Thor; Delta|BDB Fenris-215 "Odin"|
 |LR-87-3|Titan I|Bobcat; BDB Prometheus-I LR87-3 “Perses"|
 |LR-87-5|Titan II|BDB Prometheus-II LR87-548 “Pallas”|
@@ -40,23 +42,23 @@ List of real life rocket engines and their in game analogues.  Includes referenc
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
 |RL-10A|Centaur; S-IV|BDB Inon-R-10A "Isor" (& Upgrades)|
 |RL-10A-4-1|Centaur III|BDB Inon-R-10A41 "Sorau"|
-|RL-10A-5|DC-X|Cryo CR-10A "Stromboli"|
+|RL-10A-5|DC-X|CE CR-10A "Stromboli"|
 |RL-10B2|ICPS/DCSS|BDB Inon-R-10B2 "Eisorau"; reDirect KL-10B "Caesar"|
-|RL-10C|DCSS, Centaur V, EUS, OmegA|Cryo CE-10 "Hecate"|
+|RL-10C|DCSS, Centaur V, EUS, OmegA|CE CE-10 "Hecate"|
 |RL-10C2 Cluster|EUS, ACES|Restock+ "Corgi" Cluster|
-|RL-60||Cryo CE-60 "Pavonis"|
-|RL-60 Cluster|Constellation|Cryo CE-602 "Tharsis"|
+|RL-60||CE CE-60 "Pavonis"|
+|RL-60 Cluster|Constellation|CE CE-602 "Tharsis"|
 |RS-18|Constellation Altair Lander|NFLV S1-V "Eaglet"|
 |RS-25 (SSME)|STS; SLS|Restock Vector|
 |RS-25 Cluster|SLS|Mammoth|
 |RS-27|Delta 2K, 3K, 5K, 7K|BDB Daleth-SSR-27a "Darkah"|
 |RS-56|Atlas II|BDB MUO-89 "Buzzard" (Upgraded)|
-|RS-68|Delta IV; Ares V|Cryo CR-68 "Etna"|
+|RS-68|Delta IV; Ares V|CE CR-68 "Etna"|
 |RD-107/8|R-7 (USSR)|Kodiak|
-|RD-0120|Energia (USSR/Ukraine)|Cryo CR-0120 "Erebus"|
+|RD-0120|Energia (USSR/Ukraine)|CE CR-0120 "Erebus"|
 |RD-180|Atlas V|BDB Muo-V-DR180 "Czar"|
 |S-3D|Jupiter/Juno II, Juno IV, Thor|BDB Chryslus-3DS "Polaris"|
-|Vulcain|Ariane 5|Cryo CR-2 "Vesuvius"|
+|Vulcain|Ariane 5|CE CR-2 "Vesuvius"|
 |X-405H|Vega|BDB Vejur-E78 "Decker"|
 |XLR50|Vanguard|BDB Viklun-50 "Viking"|
 |XLR81|Agena A, B|BDB Belle-A-25 "Hadar"|
