@@ -13,7 +13,7 @@ Tags: Bossart
 | Atlas-Centaur LV-3C  | BMS LR79-5            | Inon A/B/C/D |                  |
 | Atlas-Vega           | BMS LR79-5            | Vejur        | Optional JPL6K 3rd stage|
 | Atlas SLV-3A         | BMST LR79-7           | Belle D      |                  |
-| Atlas SLV-3B         | BMMT LR79-7           | Belle D      |                  |
+| Atlas SLV-3B         | BMM LR79-7           | Belle D      | Agena inside 1.875m fairing|
 | Atlas SLV-3C         | BMM LR79-7            | Inon D       |                  |
 | Atlas SLV-3D         | BMM LR79-7            | Inon D-1A    |                  |
 | Atlas E/F/G/H/I      | BMMS LR79-7           | Inon D-1A    | HA2-340 (BDB Extras)|
