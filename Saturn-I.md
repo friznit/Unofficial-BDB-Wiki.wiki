@@ -42,4 +42,4 @@ _Kerbal Koncepts: Saturn IB INT-16 featuring clustered Titan UA1205 SRBs as a fi
 
 ![image](https://user-images.githubusercontent.com/12999059/58596546-7d31b800-826c-11e9-9ba8-542d23169784.png)
 
-_Saturn I SRB can be used to replace the whole first stage_
+_Kerbal Koncepts: Saturn I SRB can be used to replace the whole first stage_
