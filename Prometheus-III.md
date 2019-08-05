@@ -36,7 +36,7 @@ Titan IIIA was developed as a test vehicle for the Titan-T Transtage, which then
 ![image](https://user-images.githubusercontent.com/12999059/60350942-95f0d300-99bc-11e9-8ccd-c957f6048dfe.png)
 
 ### Titan IIIB
-Titan IIIB is the collective name for four derivatives using the Agena (Belle) upper stage.  Titan 23B and 33B use Titan II tanks while 24B and 34B use the stretched tanks developed for Titan III-M and also feature an enlarged fairing.
+Titan IIIB is the collective name for four derivatives using the Agena (Belle) upper stage.  Titan 23B and 33B use Titan II tanks while 24B and 34B use the stretched tanks developed for Titan III-M. In Titan 33B and 34B, the Agena is fully enclosed inside a 1.875m fairing.
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fairing|
 |---|---|---|---|---|
