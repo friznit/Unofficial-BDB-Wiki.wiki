@@ -33,7 +33,7 @@ From top to bottom
 
 ![Saturn I Lineup](https://user-images.githubusercontent.com/12999059/62005653-496cf480-b12e-11e9-9984-33824c85bd65.png)
 
-_Saturn I "Big G" Koncept, Saturn IB-CE Proposal & Saturn IB Apollo used for delivery crew to Skylab_
+_Saturn I "Big G" lunar mission concept, Saturn IB-CE proposal & Saturn IB Apollo used for delivering crew to Skylab_
 \
 \
 \
