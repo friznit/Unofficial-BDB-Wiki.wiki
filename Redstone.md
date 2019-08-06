@@ -1,5 +1,5 @@
  ## Background
-The Restone (BDB Etoh) family of rockets were derived from the PGM-11 ballistic missile.  Jupiter-A and -C were sounding rockets use to test components and early re-entry vehicles.  Juno 1, a derivative of Jupiter-C, launched Explorer 1, the first US orbital satellite in 1958.  Mercury-Redstone Launch Vehicle (MRLV) carried the first US astronauts into space in 1961.
+The Restone (BDB Etoh) family of rockets were derived from the PGM-11 ballistic missile.  Jupiter-A and -C were sounding rockets use to test components and early re-entry vehicles.  Juno 1, a derivative of Jupiter-C, launched Explorer 1, the first US orbital satellite in 1958.  Sparta launched from the Woomera Test Range in Australia as part of a joint US-UK-AUS research programme in 1966.  Mercury-Redstone Launch Vehicle (MRLV) carried the first US astronauts into space in 1961.
 
 Tags: Etoh
 
