@@ -5,6 +5,8 @@ Titan 3L2 and 3L4 are extensions of the LDC design using 2 or 4x UA1207 SRBs and
 
 The Zenith Star laser missile defence programme dusted off the concept 20 years later.  Barbarian uses a Large Diameter Core powered by 5x LR87-AJ11 engines, topped by a second stage using a single vacuum optimised LR87 and boosted by 5x UA1207 SRBs.  All engines fire at lift off providing a 45 tonne lift capability to low orbit.
 
+In the end, none of the LDC concepts ever flew.
+
 Tags: Konan, Barbarian
 
 ## Variants
