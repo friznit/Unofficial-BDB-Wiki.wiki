@@ -6,9 +6,14 @@ This is a game inspired by real events, not a simulation striving for realism.
 
 Quite apart from the massive engineering challenges, space programmes have been riven by political, economic, budgetary and legal issues throughout a long and exciting history.  For every rocket that launched into space, there are hundreds of theoretical design concepts that never made it.  Many are simple variations on a theme.  Some are really interesting.  A few are truly bonkers.
 
+This wiki does not claim to cover every US rocket ever conceived.  There are plenty of lovingly maintained resources for that.  The aim here is to highlight some of the more popular, unique or interesting rockets that can be built using the BDB mod parts (and a few other bits), with instructions for how to put them together and call them roughly the right thing so that you can at least pretend you're playing a credibly realistic space programme.
+
+Most of the Launch Vehicle variants listed flew at least once in reality.  Some rockets are included that never actually reached production but might have done if different historical decisions had been made.  These are clearly marked to avoid confusion.
+
+### A Note on Names
 It's mighty confusing for the uninitiated.  When is a Thor a Delta?  Is Delta the upper stage or the whole rocket?  What is the difference between Atlas Centaur and Common Centaur? Is it Common Booster Core or Common Core Booster?  Why is Saturn II a later version than Saturn V but not the same as Saturn MLV?  Why can I find no reference to Saturn IC? Is Juno I the same as Juno II the same as Jupiter the same as Redstone?  Who ate all the snacks anyway?
 
-This wiki does not claim to cover every US rocket ever conceived.  There are plenty of lovingly maintained resources for that.  The aim here is to highlight some of the more popular, unique or interesting rockets that can be built using the BDB mod parts (and a few other bits), with instructions for how to put them together and call them roughly the right thing so that you can at least pretend you're playing a credibly realistic space programme.
+BDB uses [Kerbalised names](BDB-Names) by default, which can make it quite challenging to cross reference with real life rockets.  The historical background notes and variants refer to rockets by their real names but the tags and build guides use Kerbalised names to make funding parts easier in the VAB.
 
 ![image](https://user-images.githubusercontent.com/12999059/58372985-fc965300-7f1d-11e9-9231-5774c7f89149.png)
 
