@@ -14,6 +14,7 @@ Tags: MX, Minotaur, Athena
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|Remarks|
 |---|---|---|---|---|---|
 |Peacekeeper/MX|SR-118|SR-119|SR-120|Paxus Post Boost Vehicle|Black paint|
+|Minotaur III|SR-118|SR-119|SR-120|Super HAPS|White paint|
 |Minotaur IV|SR-118|SR-119|SR-120|Pulgasari Guidance & Control Assembly|White paint|
 |Minotaur V|SR-118|SR-119|SR-120|Star-48BV|Star-37FM Fifth Stage|
 |Athena I|Castor 120|Castor 30||Minerva Orbit Adjust Module||
