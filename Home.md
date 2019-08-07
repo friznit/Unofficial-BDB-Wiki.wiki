@@ -13,7 +13,7 @@ Most of the Launch Vehicle variants listed flew at least once in reality.  Some 
 ### A Note on Names
 It's mighty confusing for the uninitiated.  When is a Thor a Delta?  Is Delta the upper stage or the whole rocket?  What is the difference between Atlas Centaur and Common Centaur? Is it Common Booster Core or Common Core Booster?  Why is Saturn II a later version than Saturn V but not the same as Saturn MLV?  Why can I find no reference to Saturn IC? Is Juno I the same as Juno II the same as Jupiter the same as Redstone?  Who ate all the snacks anyway?
 
-BDB uses [Kerbalised names](BDB-Names) by default, which can make it quite challenging to cross reference with real life rockets.  The historical background notes and variants refer to rockets by their real names but the tags and build guides use Kerbalised names to make funding parts easier in the VAB.
+BDB uses [Kerbalised names](BDB-Names) by default, which can make it quite challenging to cross reference with real life rockets.  The historical background notes and variants refer to rockets by their real names but the tags and build guides use Kerbalised names to make finding parts in the VAB easier.
 
 ![image](https://user-images.githubusercontent.com/12999059/58372985-fc965300-7f1d-11e9-9231-5774c7f89149.png)
 
