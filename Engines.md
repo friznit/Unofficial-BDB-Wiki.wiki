@@ -11,7 +11,7 @@ While there are many modded engines available, as a general rule the ones listed
 |AJ10-138|Titan III Transtage|BDB Prometheus-T Transtage|
 |AJ10-190|Space Shuttle OMS; Orion CEV|reDirect KJ-10 "Viking"|
 |BE-3|New Shepard||
-|BE-3U|New Glenn Upper Stage|PE BE-3U|
+|BE-3U|New Glenn Upper Stage|PA BE-3U|
 |BE-4|New Glenn; Vulcan|NFLV RE-4 "Buzzard"|
 |E-1|Titan I; Saturn I (Unused)|BDB Prometheus RB-1E471 "Cordele"|
 |F-1|Saturn V S-IC|Mastadon; BDB Sarnus-LE1F-2214 "Regor"|
