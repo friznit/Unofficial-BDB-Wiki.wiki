@@ -14,16 +14,16 @@ Variants are designated by a three digit number denoting the first stage (Block 
 From top to bottom
 
 ### Third Stage
-0. = None
-1. = Bi-Propellant Third Stage (BTS) Orbit Raising Kit (ORK)
-1. = Star 48BV
-1. = Orion 38 (as used on Minotaur & Pegasus)
+0. None
+1. Bi-Propellant Third Stage (BTS) Orbit Raising Kit (ORK)
+1. Star 48BV
+1. Orion 38 (as used on Minotaur & Pegasus)
 
 ### Second Stage
-1 = Castor 30A (only used on Block 1)
-2 = Castor 30B
-3 = Castor 30XL
+1. Castor 30A (only used on Block 1)
+1. Castor 30B
+1. Castor 30XL
 
 ### First Stage
-Block 1 = 2x AJ26 Liquid Fuel Engines (NK-33 derived = Restock Mainsail)
-Block 2 = 2x RD-181 - could use BDB Muo-V-DR180 "Czar" maybe??
+Block 1 2x AJ26 Liquid Fuel Engines (NK-33 derived = Restock Mainsail)
+Block 2 2x RD-181 - could use BDB Muo-V-DR180 "Czar" maybe??
