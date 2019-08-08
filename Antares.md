@@ -26,4 +26,4 @@ From top to bottom
 
 ### First Stage
 1. 2x AJ26 Liquid Fuel Engines (NK-33 derived = Restock Mainsail)
-2. 2x RD-181 - could use BDB Muo-V-DR180 "Czar" maybe??
+2. 2x RD-181 (RD-191 derived = SSTU RD-191 or Real Engines)
