@@ -4,7 +4,7 @@ The Gemini B is externally similar to the Gemini spacecraft but with a truncated
 
 Tags: MOS
 
-## Base Build Guide
+## Basic Build Guide
 
 ![image](https://user-images.githubusercontent.com/12999059/58323808-fa000480-7e1c-11e9-9a28-0cf56f43096a.png)
 
