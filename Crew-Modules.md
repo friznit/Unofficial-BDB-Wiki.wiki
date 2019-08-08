@@ -29,13 +29,13 @@ Tags: Kane
 ![image](https://user-images.githubusercontent.com/12999059/57966272-73908200-7947-11e9-99fb-19126931c482.png)
 
 ### Block III
-Block III is a cut down CSM for low orbit missions.
+Block III was conceptualised for the Apollo Applications Project as a cut down CSM for low orbit missions, such as ferrying crew to Skylab.
 ![image](https://user-images.githubusercontent.com/12999059/57966314-07624e00-7948-11e9-9baf-2be42287f2a5.png)
 
-### Block III+
-A more efficiently design interior and the addition of an Orbital Mission Module can expand total crew capacity to 7 or provide additional living space for deep space missions.
+### Block III+ & Block IV
+The (Eyes Turned Skyward)[https://www.alternatehistory.com/wiki/doku.php?id=timelines:eyes_turned_skyward_spacecraft_and_launch_vehicle_technical_data#apollo] alternate history envisions a more efficiently designed interior and the addition of an Orbital Mission Module to expand total crew capacity to 7 or provide additional living space for deep space missions.  Block IV is built to use the additional payload capacity of the Saturn Multibody and features a larger Mission Module.
 ![image](https://user-images.githubusercontent.com/12999059/57966319-16490080-7948-11e9-8107-8055802ad8b2.png)
 
 ### Block V
-Block V features a more powerful engine, solar panels for generating power and an extended range.
+Block V features a more powerful engine, solar panels for generating power and an extended range for ETS moon missions.
 ![image](https://user-images.githubusercontent.com/12999059/57966347-7b045b00-7948-11e9-801d-bf9cd229e856.png)
