@@ -14,10 +14,10 @@ Variants are designated by a three digit number denoting the first stage (Block 
 From top to bottom
 
 ### Third Stage
-0 = None
-1 = Bi-Propellant Third Stage (BTS) Orbit Raising Kit (ORK)
-2 = Star 48BV
-3 = Orion 38 (as used on Minotaur & Pegasus)
+0. = None
+1. = Bi-Propellant Third Stage (BTS) Orbit Raising Kit (ORK)
+1. = Star 48BV
+1. = Orion 38 (as used on Minotaur & Pegasus)
 
 ### Second Stage
 1 = Castor 30A (only used on Block 1)
