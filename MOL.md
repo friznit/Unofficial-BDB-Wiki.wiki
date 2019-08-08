@@ -13,7 +13,7 @@ Tags: MOS
 * MOS Control Block Segment
 * MOS-HS Dorian Orbital Habitation Segment
    + 4x MOS-CB RCS Control Block
-* MOS-UCS Cargo Segment (Pressurised or Pressurised as preferred)
+* MOS-UCS Cargo Segment (Pressurised or Unpressurised as preferred)
    + 2x MOS-PVP-2 Solar Array (in radial symmetry on sides of cargo segment)
    + 2x MOS-PS-80 Monoprop Storage Packs (in mirror symmetry on back of cargo segment)
 * MOS-LS Mossy Orbital Lab Segment
