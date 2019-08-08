@@ -90,3 +90,10 @@ _Titan 34D_
 ![image](https://user-images.githubusercontent.com/12999059/60297069-532ced80-991f-11e9-9b33-ff9576acdf4a.png)
 
 _Titan IIIE & Titan CT-3_
+\
+\
+\
+\
+![image](https://user-images.githubusercontent.com/12999059/62735888-1971fb00-ba24-11e9-96c6-aefcb6e9d240.png)
+
+_Kerbal Koncepts: [SRM/CORE-2](https://www.spacelaunchreport.com/SRM-Core2-Card.jpg)_
