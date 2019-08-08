@@ -73,7 +73,7 @@
 
 ## Centaur
 ### Centaur D
-Atlas Centaur D is the first operational Centaur upper stage using two RL10A engine.
+Atlas Centaur D is the first operational Centaur upper stage using two RL10A engines.
 * Atlas Centaur LV-3C, SLV-3C, G
 
 ![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
@@ -139,7 +139,6 @@ The Transtage used on Titan 3A & 3C uses﻿ 2x linear and 2x 3-way RCS and also 
 ![image](https://user-images.githubusercontent.com/12999059/57922693-3caf6300-7898-11e9-8475-09bc5a2666ef.png)
 
 ### S-IVC
-Used on:
 * Saturn M43, H03
 
 ![S-IVC](https://user-images.githubusercontent.com/12999059/57931673-e0a50880-78b0-11e9-85ee-cb46d4c7fd54.png)
@@ -158,7 +157,7 @@ Used on:
 ![image](https://user-images.githubusercontent.com/12999059/59867221-87376a00-9385-11e9-9f43-3c24c1708eb0.png)
 
 ### IUS
-The two Stage Inertial Upper Stage is an Orbus-6 Solid Rocket Motor atop an Orbus-21.  Alternatives include two Orbus-21s and a three stage version with two Orbus-21 and an Orbus-6 on the top.  (Model in development).
+The two Stage Inertial Upper Stage is an Orbus-6 Solid Rocket Motor atop an Orbus-21.  Alternatives include two Orbus-21s and a three stage version with two Orbus-21 and an Orbus-6 on the top.
 
 * Titan 34D
 * Titan IV (Third Stage)
