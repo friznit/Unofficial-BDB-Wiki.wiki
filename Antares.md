@@ -25,5 +25,5 @@ From top to bottom
 1. Castor 30XL
 
 ### First Stage
-Block 1 2x AJ26 Liquid Fuel Engines (NK-33 derived = Restock Mainsail)
-Block 2 2x RD-181 - could use BDB Muo-V-DR180 "Czar" maybe??
+1. 2x AJ26 Liquid Fuel Engines (NK-33 derived = Restock Mainsail)
+2. 2x RD-181 - could use BDB Muo-V-DR180 "Czar" maybe??
