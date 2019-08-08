@@ -5,6 +5,7 @@
 1. KS3P Custom Config
 1. Kopernicus
 1. Kopernicus Configs (Planet pack dependent)
+1. Kopernicus Expansion: Footprints
 1. Environment Visual Enhancements
 1. Scatterer
 1. Planetshine
