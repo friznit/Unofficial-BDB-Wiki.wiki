@@ -50,3 +50,7 @@ To fit the boosters, start by placing 3x radial decouplers in symmetry using the
 The usual arrangement is 3x, 4x, or 9x boosters. With 9x boosters, 6 light on the ground and the other three in the air. The 6 spent boosters can be jettisoned then or all 9 can be jettisoned at the same time after the second set burns out.
 
 ![image](https://user-images.githubusercontent.com/12999059/57979887-490ff900-7a1b-11e9-8881-f6e5382d9eba.png)
+
+![Delta II 7925 Mars Odyssey](https://user-images.githubusercontent.com/12999059/62796141-5e536b80-bad0-11e9-9a05-65b28d982642.png)
+
+_Delta II 7925 with Mars Odyssey_
