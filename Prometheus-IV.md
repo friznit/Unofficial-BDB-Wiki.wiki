@@ -21,9 +21,10 @@ The Titan IV can launch with either a Centaur T (a modified Centaur G Prime), In
 
 ![image](https://user-images.githubusercontent.com/12999059/61550801-5e20fc80-aa4b-11e9-88df-2a93b74f0882.png)
 
-![image](https://user-images.githubusercontent.com/12999059/61072875-20e5ba80-a40c-11e9-913f-cde85eae3842.png)
-
 ![Titan IVB Centaur T Cassini Huygens](https://user-images.githubusercontent.com/12999059/62795947-d40b0780-bacf-11e9-8b08-5fbbf11db8f6.png)
+
 _Titan IVB with Cassini-Huygens_
+
+![image](https://user-images.githubusercontent.com/12999059/61072875-20e5ba80-a40c-11e9-913f-cde85eae3842.png)
 
 _Kerbal Koncepts: Alliant Systems Low Cost Launch System / Evolved Expendable Launch Vehicle_
