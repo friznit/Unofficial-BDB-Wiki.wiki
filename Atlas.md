@@ -61,3 +61,7 @@ _Atlas II and Atlas IIAS_
 ![image](https://user-images.githubusercontent.com/12999059/57980000-fcc5b880-7a1c-11e9-8ba8-0605f7098b30.png)
 
 _Atlas IIIA, IIIB and Atlas V_
+
+![Atlas LV3 Agena D Mariner 3](https://user-images.githubusercontent.com/12999059/62796202-89d65600-bad0-11e9-9079-e3acc0c68415.png)
+
+_Atlas LV3 Agena D with Mariner 3_
