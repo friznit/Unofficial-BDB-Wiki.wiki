@@ -12,13 +12,17 @@ Tags: Hermes
 ## Gemini
 Bridging the gap between Hermes (Mercury) and Kane (Apollo), the two man Leo (Gemini) Command Pod introduces a number of innovations including a docking port and a service module that also serves as an adaptor for the Titan II Gemini Launch Vehicle.
 
-Gemini B, developed for the Titan IIIC MOL, is externally similar but has a shorter service module and does away with the Orbital Attitude Manoeuvre Systems.
-
-Big Gemini or "Big G" in advanced version of the Gemini intended to provide large-capacity, all-purpose access to space.  The extended crew compartment replaces the Gemini service module.
-
 Tags: Leo
 
 ![Leo](https://user-images.githubusercontent.com/12999059/57970790-9047ac80-797d-11e9-831c-c4848bb4ac32.png)
+
+The Advanced Gemini programme proposed a range of applications for the spacecraft.  Gemini B, developed for the Titan IIIC MOL, is externally similar but has a shorter service module and does away with the Orbital Attitude Manoeuvre Systems.  
+
+There are several Gemini Ferry propositions for both manned and unmanned cargo flights and Big Gemini or "Big G" is intended to provide large-capacity, all-purpose access to space for up to 12 crew.  The extended crew compartment replaces the Gemini service module and it relies on a heavy lift vehicle such as the Titan IIIG or Saturn INT-20 to get into orbit.
+
+The initial proposal for lunar landings involved a Lunar Orbit Rendezvous using a Gemini spacecraft and a lightweight one-man lander launched on a Saturn C-3.
+
+![Dona Lander](https://user-images.githubusercontent.com/12999059/62767202-14e12d00-ba8c-11e9-83b2-d0b519178e1d.png)
 
 ## Apollo
 Block 1 was abandoned during testing and replaced with the safer and more capable Block 2. With a 3 man crew, the design was meant to be a general purpose orbiter but was modified for a Direct Ascent Mun landing before being pressed into service for Munar Orbit Rendezvous. The flexibility of the design is testament to its superb engineering.
