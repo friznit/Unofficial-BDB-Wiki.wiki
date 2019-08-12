@@ -150,11 +150,12 @@ The Transtage used on Titan 3A & 3C uses﻿ 2x linear and 2x 3-way RCS and also 
 ![image](https://user-images.githubusercontent.com/12999059/57922721-4fc23300-7898-11e9-800c-0262dac6cdfd.png)
 
 ### PAM
+Apogee Kick Motors, Payload Assist Modules and MSPB-II Upper Stage Kit for Burner / Burner-2
 * Thor-Burner
 * Delta
 * Titan II
 
-![image](https://user-images.githubusercontent.com/12999059/59867221-87376a00-9385-11e9-9f43-3c24c1708eb0.png)
+![image](https://user-images.githubusercontent.com/12999059/62889389-331f8500-bd39-11e9-8542-d26e357fb256.png)
 
 ### IUS
 The two Stage Inertial Upper Stage is an Orbus-6 Solid Rocket Motor atop an Orbus-21.  Alternatives include two Orbus-21s and a three stage version with two Orbus-21 and an Orbus-6 on the top.
