@@ -58,7 +58,6 @@ _Delta II 7925 with Mars Odyssey_
 \
 \
 \
-
 ![image](https://user-images.githubusercontent.com/12999059/62890506-88f52c80-bd3b-11e9-9e18-0bcafd8da361.png)
 
-_Kerbal Koncepts: MDD Barbarian Zenith Star Launcher_
+_Kerbal Koncepts: MDD Barbarian Zenith Star Launcher (Credit to Zorg for the pic)_
