@@ -54,3 +54,5 @@ The usual arrangement is 3x, 4x, or 9x boosters. With 9x boosters, 6 light on th
 ![Delta II 7925 Mars Odyssey](https://user-images.githubusercontent.com/12999059/62796141-5e536b80-bad0-11e9-9a05-65b28d982642.png)
 
 _Delta II 7925 with Mars Odyssey_
+
+_Kerbal Koncepts: MDD Barbarian Zenith Star Launcher_
