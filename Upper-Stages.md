@@ -123,7 +123,7 @@ The Transtage used on Titan 3A & 3C uses﻿ 2x linear and 2x 3-way RCS and also 
 
 ![Transtage](https://user-images.githubusercontent.com/12999059/57930237-5a3af780-78ad-11e9-8650-ae4417e65f17.png)
 
-![image](https://user-images.githubusercontent.com/12999059/62888298-dfac3780-bd36-11e9-9ea8-17d532fd14ad.png)
+![image](https://user-images.githubusercontent.com/12999059/62888840-0cad1a00-bd38-11e9-8b96-6235211a3344.png)
 
 ## Saturn
 ### S-IV
