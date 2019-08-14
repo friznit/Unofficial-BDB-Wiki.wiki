@@ -12,7 +12,7 @@ Tags: Bossart
 | Atlas-Mercury LV-3B  | BMS LR89-5            | Hermes       |                  |
 | Atlas-Centaur LV-3C  | BMS LR89-5            | Inon A/B/C/D |                  |
 | Atlas-Vega           | BMS LR89-5            | Vejur        | Optional JPL6K 3rd stage|
-| Atlas SLV-3          | BMST LR89-7           | Belle D      |                  |
+| Atlas SLV-3          | BMT LR89-7            | Belle D      |                  |
 | Atlas SLV-3B         | BMM LR89-7            | Belle D      | Agena inside 1.875m fairing|
 | Atlas SLV-3C         | BMM LR89-7            | Inon D       |                  |
 | Atlas SLV-3D         | BMM LR89-7            | Inon D-1AR   |                  |
