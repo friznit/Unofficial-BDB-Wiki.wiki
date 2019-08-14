@@ -9,10 +9,11 @@ Tags: Bossart
 |---|---|---|---|
 | Atlas-Able           | BMT LR89-5            | Alpha        |                  |
 | Atlas-Agena LV-3A    | BMT LR89-5            | Belle A/B/D  |                  |
-| Atlas-Mercury LV-3B  | BMS LR89-5            | Hermes       |                  |
-| Atlas-Centaur LV-3C  | BMS LR89-5            | Inon A/B/C/D |                  |
-| Atlas-Vega           | BMS LR89-5            | Vejur        | Optional JPL6K 3rd stage|
+| Atlas-Mercury LV-3B  | BMT LR89-5            | Hermes       |                  |
+| Atlas-Centaur LV-3C  | BMM LR89-5            | Inon A/B/C/D |                  |
+| Atlas-Vega           | BMM LR89-5            | Vejur        | Optional JPL6K 3rd stage|
 | Atlas SLV-3          | BMT LR89-7            | Belle D      |                  |
+| Atlas SLV-3A         | BMST LR89-7           | Belle D      |                  |
 | Atlas SLV-3B         | BMM LR89-7            | Belle D      | Agena inside 1.875m fairing|
 | Atlas SLV-3C         | BMM LR89-7            | Inon D       |                  |
 | Atlas SLV-3D         | BMM LR89-7            | Inon D-1AR   |                  |
@@ -29,7 +30,7 @@ Tags: Bossart
 ### Upper Stages
 Belle (Agena) sees heavy use in the early days, while Inon (Centaur) is continuously upgraded alongside Atlas. Atlas-Centaur is a capable platform for moderate geostationary and interplanetary payloads.
 
-Atlas-Vega is an Atlas LV3-C with a Vega second stage powered by a Vanguard first stage engine. In the three stage variant, a JPL 6K stage taken from Juno IV (Chryslus) can be added.  Vega is a drop in replacement for Centaur and uses the same interstage and fairing base under the avionics Unit, just like Centaur. The 6K stage has an angled tank, engine and 4x Micro RCS booms.
+Atlas-Vega is an unflown variant of Atlas LV3-C with a Vega second stage powered by a Vanguard first stage engine. In the three stage variant, a JPL 6K stage taken from Juno IV (Chryslus) can be added.  Vega is a drop in replacement for Centaur and uses the same interstage and fairing base under the avionics Unit, just like Centaur. The 6K stage has an angled tank, engine and 4x Micro RCS booms.
 
 * Alpha
 * Belle
