@@ -16,10 +16,10 @@ Tags: Bossart
 | Atlas SLV-3A         | BMST LR89-7           | Belle D      |                  |
 | Atlas SLV-3B         | BMM LR89-7            | Belle D      | Agena inside 1.875m fairing|
 | Atlas SLV-3C         | BMM LR89-7            | Inon D       |                  |
-| Atlas SLV-3D         | BMM LR89-7            | Inon D-1A(R) |                  |
+| Atlas SLV-3D         | BMM LR89-7            | Inon D-1A    |                  |
 | Atlas E/F            | BM LR89-7             | Staara-37/48B|Refurbished ICBM  |
 | Atlas H              | BMM LR89-7            |              |                  |
-| Atlas I              | BMMS LR89-7           | Inon D-1AR   |                  |
+| Atlas I              | BMMS LR89-7           | Inon D-1A    |                  |
 | Atlas II             | BMMM RS56-OBA         | Inon II      | Straight Fairing |
 | Atlas IIA            | BMMM RS56-OBA         | Inon II      | 2.5m Fairing     |
 | Atlas IIAS           | BMMM RS56-OBA         | Inon II      | 4x Dioscuri Perseir SRB |
