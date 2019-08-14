@@ -8,7 +8,7 @@ Tags: Bossart
 |Launch Vehicle|First Stage|Second Stage|Remarks|
 |---|---|---|---|
 | Atlas-Able           | BMT LR89-5            | Alpha        |                  |
-| Atlas-Agena LV-3A    | BMT LR89-5            | Belle A/B    |                  |
+| Atlas-Agena LV-3A    | BMT LR89-5            | Belle A/B/D  |                  |
 | Atlas-Mercury LV-3B  | BMS LR89-5            | Hermes       |                  |
 | Atlas-Centaur LV-3C  | BMS LR89-5            | Inon A/B/C/D |                  |
 | Atlas-Vega           | BMS LR89-5            | Vejur        | Optional JPL6K 3rd stage|
