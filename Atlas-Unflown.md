@@ -13,6 +13,7 @@ Tags: Bossart
 | Atlas SLV-3K         | 3m dia; 5x H-1D       | Centaur D-1  |                   |
 | Atlas II CELV        | 3.175m dia; 5x H-1D   | Centaur G Prime |                |
 
+## Basic Build Guide
 Atlas-Vega is a variant of Atlas LV3-C with a Vega (Vejur) second stage powered by a Vanguard (Viklun) first stage engine. In the three stage variant, a JPL 6K stage taken from Juno IV (Chryslus) can be added.  Vega is a drop in replacement for Centaur and uses the same interstage and fairing base under the avionics Unit. The 6K stage has an angled tank, engine and 4x Micro RCS booms.
 
 ![image](https://user-images.githubusercontent.com/12999059/57979964-3ea22f00-7a1c-11e9-9280-ae553b02c8ee.png)
