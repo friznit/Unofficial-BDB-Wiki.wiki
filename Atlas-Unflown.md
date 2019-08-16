@@ -23,13 +23,3 @@ The SLV-3X designation is reused often to refer to experimental designs.  The 19
 SLV-3K is a fatter Atlas with 3m diameter tanks boosted by 4x H-1D engines and a single H-1D sustainer topped by the extended Centaur D-1 and a widened fairing.
 
 Atlas II Centaur G Prime (not to be confused with the later Atlas II that actually flew) was proposed for the USAF Complementary Expendable Launch Vehicle (CELV) competition in 1984.  It features a 5m diameter first stage powered by 5x H-1D engines and 4x SRB's not dissimilar to the AJ-60A's used on Atlas V.
-
-## Basic Build Guide
-
-### Upper Stages
-* Vejur
-
-### First Stage
-All stage and a half designs are built from a common set of parts. The large fuel tank is the Base(B) with an adapter tank and single sustainer engine.  The booster fairing fits twin booster engines. Two "Crow" verniers go on the flat spot on side of the tank.  On top of the Base goes various combinations of Medium(M), Small(S) and Tapered(T) tanks.  Refer to the table above for details.
-
-![image](https://user-images.githubusercontent.com/12999059/57979955-292d0500-7a1c-11e9-8a4a-42ef85e603b4.png)
