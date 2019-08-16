@@ -11,7 +11,6 @@ Tags: Bossart
 | Atlas-Agena LV-3A    | BMT LR89-5            | Belle A/B/D  |                  |
 | Atlas-Mercury LV-3B  | BMT LR89-5            | Hermes       |                  |
 | Atlas-Centaur LV-3C  | BMM LR89-5            | Inon A/B/C/D |                  |
-| Atlas-Vega           | BMM LR89-5            | Vejur        | Optional JPL6K 3rd stage|
 | Atlas SLV-3          | BMT LR89-7            | Belle D      |                  |
 | Atlas SLV-3A         | BMST LR89-7           | Belle D      |                  |
 | Atlas SLV-3B         | BMM LR89-7            | Belle D      | Agena inside 1.875m fairing|
@@ -31,15 +30,9 @@ Tags: Bossart
 ### Upper Stages
 Belle (Agena) sees heavy use in the early days, while Inon (Centaur) is continuously upgraded alongside Atlas. Atlas-Centaur is a capable platform for moderate geostationary and interplanetary payloads.
 
-Atlas-Vega is an unflown variant of Atlas LV3-C with a Vega second stage powered by a Vanguard first stage engine. In the three stage variant, a JPL 6K stage taken from Juno IV (Chryslus) can be added.  Vega is a drop in replacement for Centaur and uses the same interstage and fairing base under the avionics Unit, just like Centaur. The 6K stage has an angled tank, engine and 4x Micro RCS booms.
-
 * Alpha
 * Belle
 * Inon
-* Vejur
-
-![image](https://user-images.githubusercontent.com/12999059/57979964-3ea22f00-7a1c-11e9-9280-ae553b02c8ee.png)
-_Vejur (Vega) Upper Stage_
 
 ### First Stage
 All stage and a half designs are built from a common set of parts. The large fuel tank is the Base(B) with an adapter tank and single sustainer engine.  The booster fairing fits twin booster engines. Two "Crow" verniers go on the flat spot on side of the tank.  On top of the Base goes various combinations of Medium(M), Small(S) and Tapered(T) tanks.  Refer to the table above for details.
