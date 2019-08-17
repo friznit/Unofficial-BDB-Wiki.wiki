@@ -5,7 +5,7 @@ Vulcan is derived from a mix of Delta IV and Atlas technology.  The first stage 
 
 The numbering convention for Vulcan is the same as Atlas V, with the first number referring to the fairing diameter, second being the number of boosters and third the number of engines on the upper stage.
 
-Mod: [Vulcan Parts Pack](https://forum.kerbalspaceprogram.com/index.php?/topic/164340-13x-ula-vulcan-rocket-parts-pack/) by Superpenguin160
+Mod: BDB, Tweakscale, Near Future Launch Vehicles, [Vulcan Parts Pack](https://forum.kerbalspaceprogram.com/index.php?/topic/164340-13x-ula-vulcan-rocket-parts-pack/) by Superpenguin160
 
 ## Variants
 
