@@ -201,6 +201,8 @@ The final (2008) Ares V EDS design uses a single J-2X engine on a 10m diameter (
 * Ares V
 * SLS Block 2
 
+![EDS](https://user-images.githubusercontent.com/12999059/63210265-f7434180-c0e3-11e9-94ac-a421c97524f6.png)
+
 ### ACES
 The Advanced Cryogenic Evolved Stage is still in development but is essentially an upgrade on the Centaur, with tankage widened to 5m (3.125m KSP scale) and powered by four enhanced RL10 engines (ACES tank model available in Vulcan Parts Pack by Superpenguin160).
 
