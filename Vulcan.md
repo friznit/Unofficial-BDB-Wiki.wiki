@@ -24,7 +24,8 @@ From top to bottom
 * Centaur V (1 or 2x RL10C)	
 
 ### First Stage
-* 2x BE4 Engines
+* Tweakscale BDB fuel tanks to 3.125m
+* Use Decoupler Shroud, Procedural Fairings or an Interstage Adapter from Vulcan Parts Pack
+* BE4 Engines from Near Future Launch Vehicles with Methalox patch
 
-![image](https://user-images.githubusercontent.com/12999059/58381776-7d565d00-7fb9-11e9-916c-3b7691de86ef.png)
-_Vulcan 562_ from the ULA website
+![Vulcan Centaur 562 Explo](https://user-images.githubusercontent.com/12999059/63210424-f01d3300-c0e5-11e9-8e02-a621bf962d44.png)
