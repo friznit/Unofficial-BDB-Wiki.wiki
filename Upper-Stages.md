@@ -206,4 +206,4 @@ The Advanced Cryogenic Evolved Stage is still in development but is essentially 
 
 * Vulcan
 
-![ACES](https://user-images.githubusercontent.com/12999059/63210178-fe1d8480-c0e2-11e9-9bc5-db38ba617e79.png)
+![ACES](https://user-images.githubusercontent.com/12999059/63210197-4c328800-c0e3-11e9-8e78-757f0ca334bc.png)
