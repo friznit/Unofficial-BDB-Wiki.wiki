@@ -9,7 +9,7 @@ Mod: [Vulcan Parts Pack](https://forum.kerbalspaceprogram.com/index.php?/topic/1
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
 |---|---|---|---|
-| Vulcan 441     | 2x BE4 | 4x GEM 63XL   | Centaur V SEC |
+| Vulcan 441     | 2x BE4 | 4x GEM 63XL   | Centaur III SEC |
 | Vulcan 562     | 2x BE4 | 6x GEM 63XL   | Centaur V DEC |
 | Vulcan ACES    | 2x BE4 | 0-6x GEM 63XL | ACES          |
 | Vulcan Heavy   | Tri-Core|              | Centaur V DEC |
