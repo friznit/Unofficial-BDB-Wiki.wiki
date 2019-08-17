@@ -29,3 +29,11 @@ From top to bottom
 * BE4 Engines from Near Future Launch Vehicles with Methalox patch
 
 ![Vulcan Centaur 562 Explo](https://user-images.githubusercontent.com/12999059/63210424-f01d3300-c0e5-11e9-8e02-a621bf962d44.png)
+
+![image](https://user-images.githubusercontent.com/12999059/63210502-0677be80-c0e7-11e9-95f9-82a6dc4ff3fd.png)
+
+_Vulcan Centaur 461 and Vulcan Centaur 552_
+
+![image](https://user-images.githubusercontent.com/12999059/63210517-3aeb7a80-c0e7-11e9-936f-0822fb80a07a.png)
+
+_Vulcan ACES 564 featuring Vulcan Parts Pack_
