@@ -30,7 +30,7 @@ From top to bottom
 
 ![Vulcan Centaur 562 Explo](https://user-images.githubusercontent.com/12999059/63210424-f01d3300-c0e5-11e9-8e02-a621bf962d44.png)
 
-![image](https://user-images.githubusercontent.com/12999059/63210502-0677be80-c0e7-11e9-95f9-82a6dc4ff3fd.png)
+![image](https://user-images.githubusercontent.com/12999059/63213476-c7f0fc80-c104-11e9-9bdb-1dba4c664998.png)
 
 _Vulcan Centaur 461 and Vulcan Centaur 552_
 
