@@ -46,6 +46,8 @@ The Athena first stage Castor 120 is a civilian variant of the MX missile's SR-1
 \
 ![image](https://user-images.githubusercontent.com/12999059/63597860-47c01080-c5b6-11e9-9320-e5e43194cea4.png)
 _Kerbal Koncepts: [Athena IIcS](https://www.spacelaunchreport.com/athenachart.jpg)_ features up to 6x Orion 50SX SRB affixed to the first stage motor.  The closest analogue in BDB is the Castor IV radial SRM.  They do not separate and instead should be turned to have identical burn times to the Castor 120.
-
+\
+\
+\
 ![image](https://user-images.githubusercontent.com/12999059/63598222-0d0aa800-c5b7-11e9-8d73-0424ba2b6f5d.png)
 _Kerbal Koncepts: [ETS Carrack](https://www.alternatehistory.com/wiki/lib/exe/fetch.php?cache=&media=timelines:carrack-family.jpg)_ from Eyes Turned Skyward.
