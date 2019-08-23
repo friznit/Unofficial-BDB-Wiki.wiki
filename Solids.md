@@ -39,3 +39,11 @@ The Minotaur GCA has a hollow interior that can mount parts up to 0.9375m wide, 
 The Athena first stage Castor 120 is a civilian variant of the MX missile's SR-118.  The Castor 120's are tailored to the mission, so the engine thrust slider should be set for an appropriate acceleration on the first stage and on the Athena II second stage. The Castor 30 stage uses a bell type thrust curve, with low initial thrust not reaching 100% until half fuel, then falling off again. The net effect is a slow buildup of acceleration for the first half of the burn and somewhat steady acceleration the second half.
 
 ![image](https://user-images.githubusercontent.com/12999059/57975943-e859cf80-79cc-11e9-91eb-ee7dc56dc294.png)
+\
+\
+\
+\
+\
+![image](https://user-images.githubusercontent.com/12999059/63597860-47c01080-c5b6-11e9-9320-e5e43194cea4.png)
+_Kerbal Koncepts: [Athena IIcS](https://www.spacelaunchreport.com/athenachart.jpg) features up to 6x Orion 50SX SRB affixed to the first stage motor.  The closest analogue in BDB is the Castor IV radial SRM.  They do not separate and instead should be turned to have identical burn times to the Castor 120.
+
