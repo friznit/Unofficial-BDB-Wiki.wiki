@@ -28,7 +28,7 @@ From top to bottom
 * Use Decoupler Shroud, Procedural Fairings or an Interstage Adapter from Vulcan Parts Pack
 * BE4 Engines from Near Future Launch Vehicles with Methalox patch
 
-![Vulcan Centaur 562 Explo](https://user-images.githubusercontent.com/12999059/63210424-f01d3300-c0e5-11e9-8e02-a621bf962d44.png)
+![Vulcan Centaur 562 Explo](https://user-images.githubusercontent.com/12999059/63597669-ebf58780-c5b5-11e9-9aca-c2f9c72d5b21.png)
 
 ![image](https://user-images.githubusercontent.com/12999059/63213476-c7f0fc80-c104-11e9-9bdb-1dba4c664998.png)
 
