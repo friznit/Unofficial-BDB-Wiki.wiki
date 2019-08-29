@@ -3,7 +3,8 @@ Saturn V is the largest rocket ever constructed. Significantly more massive than
 
 ![image](https://user-images.githubusercontent.com/12999059/58368701-7a3f6c00-7ee8-11e9-9b8a-1a5cf6f6d63a.png)
 
-The power of Saturn V comes from its enormous 10m diameter first stage*, the S-IC, powered by 5 mighty F-1 engines.  On top of the sheer lift off power, the rocket has a vast amount of the deltaV delivered by the equally massive S-II stage with its 5 J-2 cryogenic engines that push the upper stage and payload into orbit.  Where the Saturn I's original S-IV stage suffered from relatively low TWR, Saturn V's third stage, the S-IVB, replaces the clustered engines with a single but more powerful J2. Coupled with larger fuel tanks and attitude control thrusters, the S-IVB is a significant upgrade.
+The power of Saturn V comes from its enormous 10m diameter first stage*, the S-IC, powered by 5 mighty F-1 engines.  On top of the sheer lift off power, the rocket has a vast amount of the deltaV delivered by the equally massive S-II stage with its 5 J-2 cryogenic engines that push the upper stage and payload into orbit.  Where the Saturn I's original S-IV stage suffered from relatively low TWR, Saturn V's third stage, the S-IVB, replaces the clustered engines with a single but more powerful J2. Coupled with larger fuel tanks and attitude control thrusters, the S-IVB is a significant upgrade. 
+ Had there been further production runs of the Saturn V, potential enhancements might have included uprated J-2S and F-1A engines as well as removing the first stage fins to reduce drag.
 
 *The BDB rocket is scaled down slightly to 9m diameter (5.62m KSP Scale).  A config is available in the optional extras folder to rescale Saturn V parts to 10m (6.25m KSP Scale).
 
