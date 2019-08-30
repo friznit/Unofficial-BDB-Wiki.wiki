@@ -27,7 +27,6 @@ From top to bottom
 
 ### S-IVB Upper Stage
 
-![Saturn V Upper Stage](https://user-images.githubusercontent.com/12999059/62005993-bc786a00-b132-11e9-8c36-04dcfdae2dd4.png)
 ![image](https://user-images.githubusercontent.com/12999059/64024180-b3aff500-cb31-11e9-9a52-96b978219a95.png)
 
 ### S-II Second Stage
