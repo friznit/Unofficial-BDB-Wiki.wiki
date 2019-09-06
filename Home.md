@@ -4,7 +4,6 @@ This is an UNOFFICIAL wiki for the Bluedog Design Bureau mod for KSP, plus some 
 \
 \
 \
-
 ![image](https://user-images.githubusercontent.com/12999059/64445038-6dc4d500-d0cd-11e9-9106-4534609e2d4f.png)
 
 ### Caveats & Disclaimers
