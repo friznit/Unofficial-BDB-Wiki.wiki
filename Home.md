@@ -1,6 +1,8 @@
 ## Bluedog Design Bureau Officially Unofficial Manual (plus some other bits)
 This is an UNOFFICIAL wiki for the Bluedog Design Bureau mod for KSP, plus some other bits.  Credit for 99% of this goes to the mod authors (Cobaltwolf and JSO for BDB and Benjee for reDirect).  I just filled in the gaps.  All errors and omissions are strictly mine and nothing to do with the original mod authors.  If you spot errors feel free to stick it in an issue ticket and I'll amend.  Just don't go bothering the mod authors about it or the mod gods will have to start killing puppies.
 
+![image](https://user-images.githubusercontent.com/12999059/58372985-fc965300-7f1d-11e9-9231-5774c7f89149.png)
+
 ### Caveats & Disclaimers
 This is a game inspired by real events, not a simulation striving for realism.
 
@@ -16,8 +18,6 @@ Most of the Launch Vehicle variants listed flew at least once in reality.  Some 
 It's mighty confusing for the uninitiated.  When is a Thor a Delta?  Is Delta the upper stage or the whole rocket?  What is the difference between Atlas Centaur and Common Centaur? Is it Common Booster Core or Common Core Booster?  Why is Saturn II a later version than Saturn V but not the same as Saturn MLV?  Why can I find no reference to Saturn IC? Is Juno I the same as Juno II the same as Jupiter the same as Redstone?  Who ate all the snacks anyway?
 
 BDB uses [Kerbalised names](BDB-Names) by default, which can make it quite challenging to cross reference with real life rockets.  The historical background notes and variants refer to rockets by their real names but the tags and build guides use Kerbalised names to make finding parts in the VAB easier.
-
-![image](https://user-images.githubusercontent.com/12999059/58372985-fc965300-7f1d-11e9-9231-5774c7f89149.png)
 
 ### Launch Sequence
 The process of getting a payload into orbit goes something like this:
