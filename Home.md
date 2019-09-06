@@ -10,6 +10,8 @@ This wiki does not claim to cover every US rocket ever conceived.  There are ple
 
 Most of the Launch Vehicle variants listed flew at least once in reality.  Some rockets are included that never actually reached production but might have done if different historical decisions had been made.  These are clearly marked to avoid confusion.
 
+![image](https://user-images.githubusercontent.com/12999059/64445038-6dc4d500-d0cd-11e9-9106-4534609e2d4f.png)
+
 ### A Note on Names
 It's mighty confusing for the uninitiated.  When is a Thor a Delta?  Is Delta the upper stage or the whole rocket?  What is the difference between Atlas Centaur and Common Centaur? Is it Common Booster Core or Common Core Booster?  Why is Saturn II a later version than Saturn V but not the same as Saturn MLV?  Why can I find no reference to Saturn IC? Is Juno I the same as Juno II the same as Jupiter the same as Redstone?  Who ate all the snacks anyway?
 
