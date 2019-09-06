@@ -1,4 +1,4 @@
-## Reference for BDB and some other bits
+## Bluedog Design Bureau Officially Unofficial Manual (plus some other bits)
 This is an UNOFFICIAL wiki for the Bluedog Design Bureau mod for KSP, plus some other bits.  Credit for 99% of this goes to the mod authors (Cobaltwolf and JSO for BDB and Benjee for reDirect).  I just filled in the gaps.  All errors and omissions are strictly mine and nothing to do with the original mod authors.  If you spot errors feel free to stick it in an issue ticket and I'll amend.  Just don't go bothering the mod authors about it or the mod gods will have to start killing puppies.
 
 ### Caveats & Disclaimers
