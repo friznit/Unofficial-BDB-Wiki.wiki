@@ -71,7 +71,7 @@ _Atlas IIIA, IIIB and Atlas V_
 \
 \
 \
-
+\
 ![Atlas LV3 Agena D Mariner 3](https://user-images.githubusercontent.com/12999059/62796202-89d65600-bad0-11e9-9079-e3acc0c68415.png)
 
 _Atlas LV3 Agena D with Mariner 3_
