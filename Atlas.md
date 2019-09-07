@@ -17,7 +17,7 @@ Tags: Bossart
 | Atlas SLV-3C         | BMM LR89-7            | Inon D       |                  |
 | Atlas SLV-3D         | BMM LR89-7            | Inon D-1A    |                  |
 | Atlas E/F            | BM LR89-7             | Staara-37/48B|Refurbished ICBM  |
-| Atlas H              | BMM LR89-7            |              |                  |
+| Atlas H              | BMM LR89-7            |              |SLV-3D first stage|
 | Atlas I              | BMMS LR89-7           | Inon D-1A    |                  |
 | Atlas II             | BMMM RS56-OBA         | Inon II      | Straight Fairing |
 | Atlas IIA            | BMMM RS56-OBA         | Inon II      | 2.5m Fairing     |
@@ -41,21 +41,35 @@ All stage and a half designs are built from a common set of parts. The large fue
 
 The MUO-105 "Vulture" main engine (LR-105) is optimised for vacuum and is supported by two MUO-89 "Buzzard" booster engines (LR-89).  The booster engines have two upgrades representing the LR79-5, LR79-7 and RS56-OBA.  Starting with Atlas III the stage and a half section is replaced by the single part RD-180 engine. The model of the RD-180 can be switched to fit either Atlas III or Atlas V.
 
+## First Generation
+The first generation launch vehicles were derived from the Atlas D ICBM and used LR89-5 booster engines with a single LR105-5 sustainer.  LV-3C is the original Atlas Centaur featuring the first ever liquid hydrogen upper stage.  The tapered fuel tank has a variant switch to fit the Able upper stage.
+
 ![image](https://user-images.githubusercontent.com/12999059/57979971-61344800-7a1c-11e9-972b-0196e366ffaa.png)
 
-_LV3-A, LV3-B, and LV3-C_
+_LV-3A, LV-3B, and LV-3C_
+
+## Second Generation
+SLV-3 is the first dedicated satellite launch vehicle and included uprated LR98-7 and LR105-7 engines.  Atlas G and it's similar cousin Atlas 1 flew until 1997.
 
 ![image](https://user-images.githubusercontent.com/12999059/57979990-cbe58380-7a1c-11e9-82cf-cc2034ea0089.png)
 
-_SLV-3, SLV3-A, SLV3-B, SLV3-C, SLV3-D, and Atlas I_
+_SLV-3, SLV-3A, SLV-3B, SLV-3C, SLV-3D, and Atlas I_
 
+## Third Generation
+Developed for the USAF MLV-3 competition in 1988, Atlas II features stretched tanks on both the first stage and Centaur upper stage and uprated RS56-OBA engines.  The vernier engines are removed to make room for strap on boosters and replaced by a single roll control thruster on the Centaur interstage.  The boosters are ignited in pairs, with the second set staging just after the first pair burn out.
 ![image](https://user-images.githubusercontent.com/12999059/57979995-e881bb80-7a1c-11e9-9d39-bf1ad52fb07f.png)
 
 _Atlas II and Atlas IIAS_
 
+## Fourth Generation
+After the merger of Martin Marietta and General Dynamics in 1993, the Atlas launch vehicle was simplified.  The stage and a half design was replaced by a powerful RD-180 that allowed removal of one Centaur engine.  With two engines available throughout the burn Atlas III does not need vernier engines or roll control thrusters.
+
 ![image](https://user-images.githubusercontent.com/12999059/57980000-fcc5b880-7a1c-11e9-8ba8-0605f7098b30.png)
 
 _Atlas IIIA, IIIB and Atlas V_
+\
+\
+\
 
 ![Atlas LV3 Agena D Mariner 3](https://user-images.githubusercontent.com/12999059/62796202-89d65600-bad0-11e9-9079-e3acc0c68415.png)
 
