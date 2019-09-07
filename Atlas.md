@@ -57,6 +57,7 @@ _SLV-3, SLV-3A, SLV-3B, SLV-3C, SLV-3D, and Atlas I_
 
 ## Third Generation
 Developed for the USAF MLV-3 competition in 1988, Atlas II features stretched tanks on both the first stage and Centaur upper stage and uprated RS56-OBA engines.  The vernier engines are removed to make room for strap on boosters and replaced by a single roll control thruster on the Centaur interstage.  The boosters are ignited in pairs, with the second set staging just after the first pair burn out.
+
 ![image](https://user-images.githubusercontent.com/12999059/57979995-e881bb80-7a1c-11e9-9d39-bf1ad52fb07f.png)
 
 _Atlas II and Atlas IIAS_
