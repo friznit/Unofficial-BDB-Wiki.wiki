@@ -183,7 +183,7 @@ DCSS comes in two sizes (4m & 5m diameter / 2.5m & 3.125m KSP Scale), both power
 ![image](https://user-images.githubusercontent.com/12999059/59868727-8bfe1d00-9389-11e9-91eb-37302d1a20ad.png)
 
 ### EUS
-Exploration Upper Stage is a derivative of the Saturn S-IV in development for the Space Launch System Block 1B, succeeding the Block 1's ICPS.  EUS uses a cluster of four RL10C engines on a 8m diameter tank (5m KSP scale).
+Exploration Upper Stage is in development for the Space Launch System Block 1B, succeeding the Block 1's ICPS.  Similar to the Saturn S-IV, EUS uses a cluster of four RL10C engines on a 8m diameter tank (5m KSP scale) to complete the ascent phase then reignites to send payloads beyond orbit.
 
 * SLS Block 1B (EUS)
 
