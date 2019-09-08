@@ -155,7 +155,7 @@ Apogee Kick Motors, Payload Assist Modules and MSPB-II Upper Stage Kit for Burne
 * Delta
 * Titan II
 
-![image](https://user-images.githubusercontent.com/12999059/62889389-331f8500-bd39-11e9-8542-d26e357fb256.png)
+![image](https://user-images.githubusercontent.com/12999059/64492390-3be97500-d26b-11e9-9ef2-604f6231e40f.png)
 
 ### IUS
 The two Stage Inertial Upper Stage is an Orbus-6 Solid Rocket Motor atop an Orbus-21.  Alternatives include two Orbus-21s and a three stage version with two Orbus-21 and an Orbus-6 on the top.
