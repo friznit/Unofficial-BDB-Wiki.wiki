@@ -23,7 +23,7 @@ The SLV-3X designation is reused often to refer to experimental designs.  The 19
 
 ![image](https://user-images.githubusercontent.com/12999059/63214517-e957e580-c110-11e9-8c6f-29f539d4eb86.png)
 
-SLV-3K is an even fatter Atlas with 3m diameter tanks boosted by 4x H-1D engines and a single H-1D sustainer topped by the extended Centaur D-1 and a widened fairing. (There is no 5 engine stage and a half adaptor in BDB so this is bodged by clipping one skirt into another).
+SLV-3K is an even fatter Atlas with 3m diameter tanks boosted by 4x H-1D engines and a single H-1D sustainer topped by the extended Centaur D-1 and a widened fairing. (There is no 5 engine stage and a half adaptor in BDB yet so this is bodged by clipping one skirt into another).
 
 ![image](https://user-images.githubusercontent.com/12999059/63214521-f83e9800-c110-11e9-80de-311d980a28dd.png)
 
