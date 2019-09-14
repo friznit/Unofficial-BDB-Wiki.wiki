@@ -1,13 +1,19 @@
 ![image](https://user-images.githubusercontent.com/12999059/64909808-8c981c80-d708-11e9-8c31-afa5d027484a.png)
 
 This is an UNOFFICIAL wiki for the Bluedog Design Bureau mod plus some other bits.  Any errors and omissions are strictly mine and nothing to do with the original mod authors.  If you spot anything wrong, stick it in an issue ticket and I'll amend.
-
+\
+\
+\
 ![image](https://user-images.githubusercontent.com/12999059/64445038-6dc4d500-d0cd-11e9-9106-4534609e2d4f.png)
-
+\
+\
+\
 Quite apart from the massive engineering challenges, space programmes have been riven by political, economic, budgetary and legal issues throughout a long and exciting history.  For every rocket that launched into space, there are hundreds of theoretical design concepts that never made it.  Many are simple variations on a theme.  Some are really interesting.  A few are truly bonkers.
 
 This wiki does not claim to cover every US rocket ever conceived but aims to highlight some of the more popular, unique or interesting rockets that can be built using BDB parts (and a few other bits), with instructions for how to put them together.
-
+\
+\
+\
 ![image](https://user-images.githubusercontent.com/12999059/58372985-fc965300-7f1d-11e9-9231-5774c7f89149.png)
 
 ### A Note on Rocket Names
