@@ -15,13 +15,13 @@ This wiki does not claim to cover every US rocket ever conceived but aims to hig
 \
 \
 ![image](https://user-images.githubusercontent.com/12999059/58372985-fc965300-7f1d-11e9-9231-5774c7f89149.png)
-
+\
+\
+\
 ### A Note on Rocket Names
 It's mighty confusing for the uninitiated.  When is a Thor a Delta?  Is Delta the upper stage or the whole rocket?  What is the difference between Atlas Centaur and Common Centaur? Is it Common Booster Core or Common Core Booster?  Why is Saturn II a later version than Saturn V but not the same as Saturn MLV?  Why can I find no reference to Saturn IC? Is Juno I the same as Juno II the same as Jupiter the same as Redstone?  Who ate all the snacks anyway?
 
 BDB uses [Kerbalised names](BDB-Names) by default but there is an optional Real Names patch available. The historical background notes and variants in this manual refer to rockets by their real names but the tags and build guides use Kerbalised names to make finding parts in the VAB easier.
-
-![Skylab Full](https://user-images.githubusercontent.com/12999059/58372951-90b3ea80-7f1d-11e9-95c4-aa81702ca72d.png)
 
 ## Early Rocket Development
 
