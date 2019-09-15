@@ -21,20 +21,18 @@ It's mighty confusing for the uninitiated.  When is a Thor a Delta?  Is Delta th
 
 BDB uses [Kerbalised names](BDB-Names) by default but there is an optional Real Names patch available. The historical background notes and variants in this manual refer to rockets by their real names but the tags and build guides use Kerbalised names to make finding parts in the VAB easier.
 
-## Early Rockets
+## The Race for Space
 ![Icon_Scout](https://user-images.githubusercontent.com/12999059/64899127-d4c02c00-d681-11e9-87df-b2a4b047193d.png)
 ![Icon_Vanguard](https://user-images.githubusercontent.com/12999059/64899147-eb668300-d681-11e9-9097-9f79fe3e07cc.png)
 ![Icon_Juno1](https://user-images.githubusercontent.com/12999059/64646731-8ad00f80-d40f-11e9-9c40-1ddb767198b3.png)
 ![Icon_Jupiter](https://user-images.githubusercontent.com/12999059/64911040-d71f9600-d714-11e9-9575-e65ae88ae2ac.png)
 [![Icon_Thor](https://user-images.githubusercontent.com/12999059/64560768-15960900-d341-11e9-841f-ec7aabcbbed3.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Thor "Thor")
 ![Icon_delta](https://user-images.githubusercontent.com/12999059/64899219-4c8e5680-d682-11e9-894d-9f9ca37380e3.png)
-![Icon_Mx](https://user-images.githubusercontent.com/12999059/64899202-384a5980-d682-11e9-81c7-05b3fdb92189.png)
 
 ## Aiming for the Mun
 ![Icon_Atlas](https://user-images.githubusercontent.com/12999059/64911073-39789680-d715-11e9-9a27-74242ed1edd6.png)
 ![Icon_AtlasUnflown](https://user-images.githubusercontent.com/12999059/64899223-531cce00-d682-11e9-83f8-18c2d1f06d22.png)
 [![Icon_Titan](https://user-images.githubusercontent.com/12999059/64560753-0911b080-d341-11e9-832c-7e849ef10ded.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Titan "Titan")
-![Icon_AtlasV](https://user-images.githubusercontent.com/12999059/64911082-4d23fd00-d715-11e9-81a6-0070a1c8685d.png)
 
 ## The Mun Landings
 ![Icon_SatC](https://user-images.githubusercontent.com/12999059/64899262-7e9fb880-d682-11e9-8505-f4e9a848f423.png)
@@ -47,12 +45,16 @@ BDB uses [Kerbalised names](BDB-Names) by default but there is an optional Real 
 ![Icon_SatMLV](https://user-images.githubusercontent.com/12999059/64899289-9bd48700-d682-11e9-81b5-7e1c06f31f68.png)
 ![Icon_LDC](https://user-images.githubusercontent.com/12999059/64911049-02a28080-d715-11e9-92d3-6a834095a5e7.png)
 
-## The Top Bit
+## Into the Modern Era
+![Icon_Mx](https://user-images.githubusercontent.com/12999059/64899202-384a5980-d682-11e9-81c7-05b3fdb92189.png)
+![Icon_AtlasV](https://user-images.githubusercontent.com/12999059/64911082-4d23fd00-d715-11e9-81a6-0070a1c8685d.png)
+
+## Upper Stages & Crew Modules
 ![Icon_upper](https://user-images.githubusercontent.com/12999059/64911052-0e8e4280-d715-11e9-85a2-11e7051c38c9.png)
 ![Icon_CSM](https://user-images.githubusercontent.com/12999059/64911058-15b55080-d715-11e9-93f7-17324d8c4531.png)
 ![Icon_AORV](https://user-images.githubusercontent.com/12999059/64899323-b3ac0b00-d682-11e9-8db9-8150b74ed01d.png)
 
-## Orbital Bits
+## Satellites & Orbitals
 ![Icon_Sats](https://user-images.githubusercontent.com/12999059/64899335-bad31900-d682-11e9-97c8-1db53beb38a0.png)
 ![Icon_MOL](https://user-images.githubusercontent.com/12999059/64899339-c0c8fa00-d682-11e9-9744-39e8517cb910.png)
 ![Icon_skylab](https://user-images.githubusercontent.com/12999059/64899342-c45c8100-d682-11e9-98e2-f38a449a925e.png)
