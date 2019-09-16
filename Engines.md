@@ -23,7 +23,8 @@ While there are many modded engines available, as a general rule the ones listed
 |J-2S|Saturn V S-II, S-IVB Upgrade, Ares V (2005)|BDB Sarnus HE2JS-428 "Dnoces"|
 |J-2SL|Saturn II INT-18, INT-19|BDB Sarnus HESL2J-475 "Dnoces Sea Level"|
 |J-2T|Saturn MLV S-II, S-IVB (Unused)|BDB Sarnus HE2JT "Tohces"|
-|J-2X|Ares EDS; SLS Blk II EDS|CE CE-2X "Ulysses"; reDirect K-2X "Jackdaw"; BDB Sarnus-HE2JX-447 "Dnoces"|
+|J-2X|S-IVB (Unused)|BDB Sarnus-HE2JX-447 "Dnoces"|
+|J-2X|Ares EDS; SLS Blk II EDS|CE CE-2X "Ulysses"; reDirect K-2X "Jackdaw"|
 |LE-7|H-II (Japan)|Restock Skipper|
 |LE-9|H-III (Japan)|CE CR-98 "Fuji"|
 |LR-79 / MB-3|Thor; Delta|BDB Fenris-215 "Odin"|
