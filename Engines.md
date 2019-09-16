@@ -40,10 +40,10 @@ While there are many modded engines available, as a general rule the ones listed
 |Raptor|SpaceX Super Heavy|NFLV R1-D "Kite"|
 |Raptor Vac|SpaceX Starship|NFLV S6-V "Osprey"|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
-|RL-10A|Centaur; S-IV|BDB Inon-R-10A "Isor" (& Upgrades)|
-|RL-10A-4-1|Centaur III|BDB Inon-R-10A41 "Sorau"|
+|RL-10A-3|Centaur D, D1, G/T; S-IV|BDB Inon-R-10A "Isor" (& Upgrades)|
+|RL-10A-4-1|Centaur II, III|BDB Inon-R-10A41 "Sorau"|
 |RL-10A-5|DC-X|CE CR-10A "Stromboli"|
-|RL-10B2|ICPS/DCSS|BDB Inon-R-10B2 "Eisorau"; reDirect KL-10B "Caesar"|
+|RL-10B-2|ICPS/DCSS|BDB Inon-R-10B2 "Eisorau"; reDirect KL-10B "Caesar"|
 |RL-10C|DCSS, Centaur V, EUS, OmegA|CE CE-10 "Hecate"|
 |RL-10C2 Cluster|EUS, ACES|Restock+ "Corgi" Cluster|
 |RL-60||CE CE-60 "Pavonis"|
