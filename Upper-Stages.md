@@ -73,7 +73,7 @@
 
 ## Centaur
 ### Centaur D
-Atlas Centaur D is the first operational Centaur upper stage using two RL10A engines.
+Atlas Centaur D is the first operational Centaur upper stage using two RL10A-3 engines.
 * Atlas Centaur LV-3C, SLV-3C, G
 
 ![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
@@ -88,13 +88,13 @@ The improved Centaur D-1A uses an extended Inon-D3-1800 fuel tank and designed f
 * Saturn H03 (Third Stage)
 
 ### Centaur II
-Centaur II extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas IIIB) RL10A-4 engines.
+Centaur II extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas IIIB) RL10A-4 engines, which can be upgraded to the RL10-A4-1N with extending nozzles for better efficiency.
 * Atlas II, III
 
 ![Inon II](https://user-images.githubusercontent.com/12999059/57926486-50ac9200-78a3-11e9-9c17-f032b748d556.png)
 
 ### Centaur III (Common Centaur)
-Like Centaur II, Centaur III can use either one RL10-C (Single Engine Centaur) or two RL-10-A (Dual Engine Centaur) engines.  Often referred to as Atlas V Centaur.  Use the regular Inon Engine Mounting Plate for DEC.
+Like Centaur II, Centaur III can use either one (Single Engine Centaur) or two (Dual Engine Centaur) RL-10A-4-1N engines with the extendable nozzle.  Often referred to as Atlas V Centaur.  Use the regular Inon Engine Mounting Plate for DEC.
 * Atlas IIIB, V, V Heavy
 
 ![Inon V](https://user-images.githubusercontent.com/12999059/57928814-9c623a00-78a9-11e9-8f0b-982372d5d206.png)
@@ -110,7 +110,7 @@ Shuttle-Centaur (STS-Centaur) features a widened upper tank to fit the shuttle c
 ![image](https://user-images.githubusercontent.com/12999059/57922040-be05f600-7896-11e9-936a-141b6f7363b8.png)
 
 ### Centaur G' / T
-Centaur G Prime features a stretched tank.  Centaur T is a modified version for use on Titan IV.
+Centaur G Prime features a stretched tank.  Centaur T is a modified version for use on Titan IV.  Both use the RL-10A-3 engine.
 * Titan IV
 
 ![image](https://user-images.githubusercontent.com/12999059/57922630-14bfff80-7898-11e9-975c-1b50a15fa986.png)
