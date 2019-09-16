@@ -2,7 +2,7 @@ Skylab is a large orbital lab supporting up to 6 scientists. Two wet lab variant
 
 Tags: Hokulani
 
-## Base Build Guide
+## Basic Build Guide
 
 ![image](https://user-images.githubusercontent.com/12999059/58293981-b6c37880-7dbf-11e9-8138-045aa4dcab81.png)
 
