@@ -79,7 +79,7 @@ Atlas Centaur D is the first operational Centaur upper stage using two RL10A-3 e
 ![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
 
 ### Centaur D-1A
-The improved Centaur D-1A uses an extended Inon-D3-1800 fuel tank and designed for use on both Atlas and Titan.
+The improved Centaur D-1A uses an extended Inon-D3-1800 fuel tank and designed for use on both Atlas and Titan. Uses two RL10A-3 engines
 * Atlas SLV-3D, G (Centaur D-1A / D-1AR)
 * Atlas I (Centaur I)
 * Titan IIIE Third Stage (Centaur D-1T)
@@ -110,7 +110,7 @@ Shuttle-Centaur (STS-Centaur) features a widened upper tank to fit the shuttle c
 ![image](https://user-images.githubusercontent.com/12999059/57922040-be05f600-7896-11e9-936a-141b6f7363b8.png)
 
 ### Centaur G' / T
-Centaur G Prime features a stretched tank.  Centaur T is a modified version for use on Titan IV.  Both use the RL-10A-3 engine.
+Centaur G Prime features a stretched tank.  Centaur T is a modified version for use on Titan IV.  Both use the RL-10A-3 engine. Later versions of the Centaur T are upgraded with RL10-A4 engines.
 * Titan IV
 
 ![image](https://user-images.githubusercontent.com/12999059/57922630-14bfff80-7898-11e9-975c-1b50a15fa986.png)
