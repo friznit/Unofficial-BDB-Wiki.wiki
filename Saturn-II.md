@@ -25,7 +25,8 @@ From top to bottom
    + Sarnus SII-2300 Engine mount
    + Sarnus HESL2J-475 "Dnoces Sea Level" Cryogenic engine
 + Sarnus SII Interstage
-+ 0-4x Prometheus-1205 or 1207 SRB
++ 0-4x Prometheus-1205 or 1207 SRB (INT-18)
++ 4-12x Dioscuri-MGU27A "Perseir" SRB (INT-19)
 
 ![image](https://user-images.githubusercontent.com/12999059/58336440-a355f300-7e3b-11e9-93a0-556e1fbede3b.png)
 
