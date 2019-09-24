@@ -73,13 +73,13 @@
 
 ## Centaur
 ### Centaur D
-Atlas Centaur D is the first operational Centaur upper stage using two RL10A-3 engines.
+Atlas Centaur D is the first operational Centaur upper stage featuring two RL10A-3 engines.
 * Atlas Centaur LV-3C, SLV-3C, G
 
 ![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
 
 ### Centaur D-1A
-The improved Centaur D-1A uses an extended Inon-D3-1800 fuel tank and designed for use on both Atlas and Titan. Uses two RL10A-3 engines
+The improved Centaur D-1A uses an extended Inon-D3-1800 fuel tank powered by two RL10A-3 engines and is designed for use on both Atlas and Titan.
 * Atlas SLV-3D, G (Centaur D-1A / D-1AR)
 * Atlas I (Centaur I)
 * Titan IIIE Third Stage (Centaur D-1T)
@@ -125,8 +125,8 @@ The Transtage used on Titan 3A & 3C uses﻿ 2x linear and 2x 3-way RCS and also 
 
 ## Saturn
 ### S-IV
+S-IV uses a cluster of six RL10-A3 engines.
 * Saturn I
-Uses six RL10-A3 engines.
 ![image](https://user-images.githubusercontent.com/12999059/57922674-2bfeed00-7898-11e9-9fb0-3cbb301d1def.png)
 
 ### S-IVB
