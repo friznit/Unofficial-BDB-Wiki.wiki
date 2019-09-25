@@ -15,7 +15,7 @@ While there are many modded engines available, as a general rule the ones listed
 |BE-4|New Glenn; Vulcan|NFLV RE-4 "Buzzard"|
 |E-1|Titan I; Saturn I (Unused)|BDB Prometheus RB-1E471 "Cordele"|
 |F-1|Saturn V S-IC|Mastadon; BDB Sarnus-LE1F-2214 "Regor"|
-|H-1C|Saturn I, IB|BDB Sarnus HC1-280 "Grivan"|
+|H-1C|Saturn I, IB|Restock+ Torch; BDB Sarnus HC1-280 "Grivan"|
 |H-1D|Saturn I, IB|BDB Sarnus-HD1-260 "Navi"|
 |M-1|Saturn V (Unused)|Restock Rhino|
 |HG-3|Saturn IB-B; MLV; INT-17|Available via MM patch in BDB Extras|
@@ -36,7 +36,7 @@ While there are many modded engines available, as a general rule the ones listed
 |LR-91-3|Titan I|Cheetah; BDB Prometheus-I LR91-3 “Letto”|
 |LR-91-5|Titan II|BDB Prometheus-II LR91-167 “Lelantos”|
 |LR-91-11|Titan III, Titan IV|BDB Prometheus-IV LR91-177 "Asteria"|
-|LR-105|Atlas|BDB MUO-105 "Vulture"|
+|LR-105|Atlas|Swivel; BDB MUO-105 "Vulture"|
 |NK-33|N-1; Soyuz|Restock "Mainsail"|
 |Raptor|SpaceX Super Heavy|NFLV R1-D "Kite"|
 |Raptor Vac|SpaceX Starship|NFLV S6-V "Osprey"|
