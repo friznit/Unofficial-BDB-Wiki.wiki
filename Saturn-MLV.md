@@ -17,12 +17,16 @@ Tags: Sarnus
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|Fourth Stage|
 |---|---|---|---|---|---|
-|Saturn V INT-20  |Sarnus S-IC (3-5x F-1)    |          |S-IVB  ||
-|Saturn V INT-21  |Sarnus S-IC (5x F-1)      |          |S-II   ||
-|Saturn MLV-V-4   |Sarnus MS-IC-4| 4x UA1205 |MS-II     |MS-IVB |
-|Saturn V ELV     |Sarnus MS-IC | 4x UA1207  |MS-II     |MS-IVB |
-|Saturn V-C       |Sarnus S-ID  |            |S-IVB     |S-V (Centaur)||
-|Saturn V-D       |Sarnus S-ID  | 4x UA1207  | S-II     |S-IVB|S-V (Centaur)|
+|Saturn V INT-20   |Sarnus S-IC (3-5x F-1)    |           |S-IVB            |||
+|Saturn V INT-21   |Sarnus S-IC (5x F-1)      |           |S-II             |||
+|Saturn MLV-V-1    |Sarnus MS-IC-1 (5x F-1A)  |           |MS-II-1 (5x J-2) |MS-IVB-1 (1x J2)||
+|Saturn MLV-V-3    |Sarnus MS-IC-1            |           |MS-II-2 (5x HG-3)|MS-IVB-2 (1x HG-3)||
+|Saturn V ELV      |Sarnus MS-IC-4(S)B (5x F1)| 4x UA1207 |MS-II-1A (7x J2) |MS-IVB-1A (1x J2)||
+|Saturn V-C        |Sarnus S-ID (4+1x F1)     |           |S-IVB            |S-V (Centaur)||
+|Saturn V-D        |Sarnus S-ID               | 4x UA1207 |S-II             |S-IVB|S-V (Centaur)|
+|Saturn V/4-260)   |Sarnus S-IC               | 4x AJ-260X|MS-II-2          |||
+|Saturn V-24(L)    |Sarnus MS-IC-1            | 4x MS-LRB-24(L) (2x F1A)|S-II|MS-IVB-1A|||
+
 
 ## Basic Build Guide
 From top to bottom
