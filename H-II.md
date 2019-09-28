@@ -2,10 +2,11 @@
 The H-II family is a two-stage liquid-fueled expendable launch system operated by Mitsubishi Heavy Industries (MHI) for the Japan Aerospace Exploration Agency.
 
 H-II is suffixed by up to 4 numbers (wxyz):
-w = # stages
-x = LRBs
-y = SRBs (SRB-A)
-z = SSB Solid Strap On Booster (Castor 4A-XL)
+
+* w = # stages
+* x = LRBs
+* y = SRBs (SRB-A)
+* z = SSB Solid Strap On Booster (Castor 4A-XL)
 
 Mods: BDB, Cryo Engines, ReStock, NFLV, Procedural Tanks
 
@@ -25,24 +26,24 @@ From top to bottom
 </p>
 
 ### Upper Stage
-Rockomax X200-16 Fuel Tank
-NFLV NR-AD-K1 Adapter (1.875m Tweakscaled)
-BDB Vejur-280FT Balloon Fuel Tank
-BDB Vejur-125-EM Engine Mount
-BDB Inon-R-10A (Substitute for the LE-5B)
+* Rockomax X200-16 Fuel Tank
+* NFLV NR-AD-K1 Adapter (1.875m Tweakscaled)
+* BDB Vejur-280FT Balloon Fuel Tank
+* BDB Vejur-125-EM Engine Mount
+* BDB Inon-R-10A (Substitute for the LE-5B)
 
 ### First Stage
-Interstage (Decoupler Shroud or Procedural Fairings)
-Rockomax X200-32 Fuel Tank
-Rockomax X200-8 Fuel Tank*
-Rockomax X200-32 Fuel Tank
-Rockomax Jumbo-64 Fuel Tank
-Rockomax X200-8 Fuel Tank*
-EP-25 Engine Plate
-BDB BSF-0120 Fenris Engine Fairing
-ReStock Skipper with CryoTanks LH2 Patch (LE-7A Analogue)
-2-4x BDB Castor-120 (SRB-A Analogue)
-2-4x BDB Castor-4 SRB
+* Interstage (Decoupler Shroud or Procedural Fairings)
+* Rockomax X200-32 Fuel Tank
+* Rockomax X200-8 Fuel Tank*
+* Rockomax X200-32 Fuel Tank
+* Rockomax Jumbo-64 Fuel Tank
+* Rockomax X200-8 Fuel Tank*
+* EP-25 Engine Plate
+* BDB BSF-0120 Fenris Engine Fairing
+* ReStock Skipper with CryoTanks LH2 Patch (LE-7A Analogue)
+* 2-4x BDB Castor-120 (SRB-A Analogue)
+* 2-4x BDB Castor-4 SRB
 
 *Alternatively use 1m height Procedural Tank with the Green Interstage texture from Basic Procedural Textures.  A similar Proc Tank can also serve as the 1m high adaptor tank for the H-IIB
 \
