@@ -5,6 +5,8 @@ Saturn V INT-20 uses the S-IC and S-IVB, skipping the S-II altogether and option
 
 Saturn MLV features upgraded F-1A engines (or alternatively a sixth F1), stretched liquid fuel tanks and improved upper stage engines such as the J-2T-400K or HG-3 (both available via an optional patch in BDB Extras).  Unrestricted by VAB height, Saturn ELV is the ultimate stretched Saturn and has UA1207 strap on solid rocket boosters from the Titan programme.
 
+![image](https://user-images.githubusercontent.com/12999059/65821255-17aa0400-e22b-11e9-8f9a-c47370954940.png)
+
 Saturn V/4-260 works around load bearing challenges by adding liquid fuel tanks on top of massive AJ-260X solid rocket boosters.  An alternate approach employed by the Saturn V-24(L) uses strap on liquid rocket boosters with 2x F1A engines each.
 
 Saturn V-B/C/D concepts are a stage and a half designs, similar to Atlas.  The first stage consists of five F-1 engines, of which four are jettisoned leaving the single sustainer engine to carry the payload into orbit.  S-IVB is added to the V-C for achieving higher orbits and an optional Centaur upper stage for deep space missions.  The V-D is essentially a fully upgraded Saturn V with the addition of 4 large SRBs.  Truly a bonkers rocket.
