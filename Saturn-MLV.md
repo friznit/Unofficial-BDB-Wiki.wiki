@@ -60,7 +60,7 @@ _Saturn V INT-20, INT-21_
 
 ![image](https://user-images.githubusercontent.com/12999059/59548849-b0529780-8f4c-11e9-9ca0-1bc750b4e934.png)
 
-_Kerbal Koncepts: Saturn V ELV with an ACES fourth stage_
+_Kerbal Koncepts: Saturn V ELV with an S-V fourth stage_
 \
 \
 \
