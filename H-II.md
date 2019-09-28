@@ -11,34 +11,40 @@ Mods: BDB, Cryo Engines, ReStock, NFLV, Procedural Tanks
 
 ## Variants
 
-|Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|
-|---|---|---|---|---|
-|H-II|||||
-|H-IIA|||||
-|H-IIB|||||
+|Launch Vehicle|First Stage|Boosters|Second Stage|
+|---|---|---|---|
+|H-II |1x LE-7; 2.5m dia|2x |1x LE-5A|
+|H-IIA|1x LE-7A; 2.5m dia|2-4x SRB-A + 2-4x Castor 4A-XL|1x LE-5B|
+|H-IIB|2x LE-7A; 3.25m dia|4x SRB-A|1x LE-5B|
 
 ## Basic Build Guide
 From top to bottom
 
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/65817661-0567a000-e202-11e9-9e24-212a9ef76e7d.png" align="right" />
+</p>
+
 ### Upper Stage
-* Staara-10-LYC or Staara-20-IIA for the Scout B-1 and later variants
-* Viklun-3125 Fairing Base
-### Interstages
-* Staara-31-IIIA
-* Viklun 0.625m Decoupler
-* Discouri-4 SRM
-* Fenris 0.9375m Decoupler
+Rockomax X200-16 Fuel Tank
+NFLV NR-AD-K1 Adapter (1.875m Tweakscaled)
+BDB Vejur-280FT Balloon Fuel Tank
+BDB Vejur-125-EM Engine Mount
+BDB Inon-R-10A (Substitute for the LE-5B)
+
 ### First Stage
-* Dioscuri-MGU27 SRB
-* 4x Dioscuri-AFD1 Control Surfaces
+Interstage (Decoupler Shroud or Procedural Fairings)
+Rockomax X200-32 Fuel Tank
+Rockomax X200-8 Fuel Tank*
+Rockomax X200-32 Fuel Tank
+Rockomax Jumbo-64 Fuel Tank
+Rockomax X200-8 Fuel Tank*
+EP-25 Engine Plate
+BDB BSF-0120 Fenris Engine Fairing
+ReStock Skipper with CryoTanks LH2 Patch (LE-7A Analogue)
+2-4x BDB Castor-120 (SRB-A Analogue)
+2-4x BDB Castor-4 SRB
 
-\
-\
-\
-\
-\
-\
-\
-![image](https://user-images.githubusercontent.com/12999059/60620926-59fea900-9dd4-11e9-80e1-25534100c116.png)
+*Alternatively use 1m height Procedural Tank with the Green Interstage texture from Basic Procedural Textures.  A similar Proc Tank can also serve as the 1m high adaptor tank for the H-IIB
 
-_Kerbal Koncepts: [Conestoga-1620 Pre-Explosion Version](https://en.wikipedia.org/wiki/Conestoga_(rocket))_
+![image](https://user-images.githubusercontent.com/12999059/65817670-1c0df700-e202-11e9-9668-3855dddbefdc.png)
+_H-IIB_
