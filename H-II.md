@@ -39,8 +39,8 @@ From top to bottom
 * Rockomax X200-32 Fuel Tank
 * Rockomax Jumbo-64 Fuel Tank
 * Rockomax X200-8 Fuel Tank*
-* EP-25 Engine Plate
-* BDB BSF-0120 Fenris Engine Fairing
+* EP-25 Engine Plate & BDB BSF-0120 Fenris Engine Fairing (H-IIA)
+* BDB Herakles-EM1S Engine Mount (H-IIB)
 * ReStock Skipper with CryoTanks LH2 Patch (LE-7A Analogue)
 * 2-4x BDB Castor-120 (SRB-A Analogue)
 * 2-4x BDB Castor-4 SRB
@@ -48,4 +48,9 @@ From top to bottom
 *Alternatively use 1m height Procedural Tank with the Green Interstage texture from Basic Procedural Textures.  A similar Proc Tank can also serve as the 1m high adaptor tank for the H-IIB
 
 ![image](https://user-images.githubusercontent.com/12999059/65817691-57a8c100-e202-11e9-8b88-3be4fdf2538f.png)
+
 _H-IIB_
+
+![image](https://user-images.githubusercontent.com/12999059/65817750-e0bff800-e202-11e9-929c-0f561a685ae8.png)
+
+_H-IIA 204_ Credit to Zorg for pic.
