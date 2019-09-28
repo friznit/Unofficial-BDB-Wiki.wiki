@@ -23,7 +23,7 @@ Tags: Sarnus
 |Saturn MLV-V-3    |Sarnus MS-IC-1            |           |MS-II-2 (5x HG-3)|MS-IVB-2 (1x HG-3)||
 |Saturn V ELV      |Sarnus MS-IC-4(S)B (5x F1)| 4x UA1207 |MS-II-1A (7x J2) |MS-IVB-1A (1x J2)||
 |Saturn V-C        |Sarnus S-ID (4+1x F1)     |           |S-IVB            |S-V (Centaur)||
-|Saturn V-D        |Sarnus S-ID               | 4x UA1207 |S-II             |S-IVB|S-V (Centaur)|
+|Saturn V-D        |Sarnus S-ID               | 4x UA1207 |S-II             |MS-IVB-1|S-V (Centaur)|
 |Saturn V/4-260)   |Sarnus S-IC               | 4x AJ-260X|MS-II-2          |||
 |Saturn V-24(L)    |Sarnus MS-IC-1            | 4x MS-LRB-24(L) (2x F1A)|S-II|MS-IVB-1A|||
 
@@ -33,12 +33,15 @@ From top to bottom
 
 ### Upper Stages
 * S-V (Centaur D)
-* S-IVB with Sarnus HG-3 Cryogenic engine
+* S-IVB
+* MS-IVB-1 (same size as S-IVB; J-2 Engine)
+* MS-IVB-1A (add S-IVC-6240 Liquid fuel tank; J-2 Engine)
+* MS-IVB-2 (add S-IVC-6240 Liquid fuel tank; HG-3 Engine)
 
-+ MS-II
-   + Sarnus MS-IIA Stretched cryogenic fuel tank
-   + Sarnus KSII-2300-7X Engine mount
-   + Sarnus HG-3 Cryogenic engines
++ MS-II (same size as S-II; 5x J-2 Engines)
++ MS-II-1 (0.625m stretch; 5x J-2 or J-2T Engines)
++ MS-II-1A (MSIIA Liquid fuel tank; 7x J-2 Engines)
++ MS-II-2 (MSIIA Liquid fuel tank; 5x HG-3 Engines)
 
 ### First Stage & Boosters
 + MS-IC
