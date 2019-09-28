@@ -38,17 +38,20 @@ From top to bottom
 * MS-IVB-1A (add S-IVC-6240 Liquid fuel tank; J-2 Engine)
 * MS-IVB-2 (add S-IVC-6240 Liquid fuel tank; HG-3 Engine)
 
-+ MS-II (same size as S-II; 5x J-2 Engines)
-+ MS-II-1 (0.625m stretch; 5x J-2 or J-2T Engines)
-+ MS-II-1A (MSIIA Liquid fuel tank; 7x J-2 Engines)
-+ MS-II-2 (MSIIA Liquid fuel tank; 5x HG-3 Engines)
+### Second Stages
+* MS-II (same size as S-II; 5x J-2 Engines)
+* MS-II-1 (0.625m stretch; 5x J-2 or J-2T Engines)
+* MS-II-1A (MSIIA Liquid fuel tank; 7x J-2 Engines)
+* MS-II-2 (MSIIA Liquid fuel tank; 5x HG-3 Engines)
 
-### First Stage & Boosters
-+ MS-IC
-   + Sarnus MS-IC Stretched or S-IC-FB Flat Bulkhead Liquid fuel tank
-   + Sarnus S-IC Engine mount
-   + 3-5x Sarnus-LE1FA-2214 Liquid engine
-   + 0-4x Prometheus-1205 or 1207 SRB
+### First Stages
+* MS-IC-1 (MS1C-25 Liquid fuel tank; 5x F-1A Engines)
+* MS-IC-1A (MS1C-25 Liquid fuel tank; 6x F-1 Engines)
+* MS-IC-4(S)B (5m stretch; 5x F1 Engines)
+
+### Boosters
+* Prometheus SRB1207
+* Sarnus BR-375-XA "Kilauea" SRB with S-IVC-6240 and a liquid fuel nose cone tank (recommend the NR-T-A from NFLV)
 
 ![image](https://user-images.githubusercontent.com/12999059/58336461-abae2e00-7e3b-11e9-93d1-6f7852b9c940.png)
 ![image](https://user-images.githubusercontent.com/12999059/58336477-b36dd280-7e3b-11e9-8c57-40d3285ec222.png)
