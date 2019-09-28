@@ -14,7 +14,7 @@ Mods: BDB, Cryo Engines, ReStock, NFLV, Procedural Tanks
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
 |---|---|---|---|
-|H-II |1x LE-7; 2.5m dia|2x |1x LE-5A|
+|H-II |1x LE-7; 2.5m dia|2x H-2-0 |1x LE-5A|
 |H-IIA|1x LE-7A; 2.5m dia|2-4x SRB-A + 2-4x Castor 4A-XL|1x LE-5B|
 |H-IIB|2x LE-7A; 3.25m dia|4x SRB-A|1x LE-5B|
 
