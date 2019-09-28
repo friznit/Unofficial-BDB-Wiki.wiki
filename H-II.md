@@ -45,6 +45,14 @@ ReStock Skipper with CryoTanks LH2 Patch (LE-7A Analogue)
 2-4x BDB Castor-4 SRB
 
 *Alternatively use 1m height Procedural Tank with the Green Interstage texture from Basic Procedural Textures.  A similar Proc Tank can also serve as the 1m high adaptor tank for the H-IIB
+\
+\
+\
+\
+\
+\
+\
 
-![image](https://user-images.githubusercontent.com/12999059/65817670-1c0df700-e202-11e9-9668-3855dddbefdc.png)
+
+![image](https://user-images.githubusercontent.com/12999059/65817691-57a8c100-e202-11e9-8b88-3be4fdf2538f.png)
 _H-IIB_
