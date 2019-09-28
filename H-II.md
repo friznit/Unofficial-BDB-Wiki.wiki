@@ -23,8 +23,6 @@ From top to bottom
 
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/65817661-0567a000-e202-11e9-9e24-212a9ef76e7d.png" align="right" />
-
-_H-IIA 2022_
 </p>
 
 ### Upper Stage
