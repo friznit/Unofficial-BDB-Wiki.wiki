@@ -1,5 +1,5 @@
 ## Background
-The H-II family is a two-stage liquid-fueled expendable launch system operated by Mitsubishi Heavy Industries (MHI) for the Japan Aerospace Exploration Agency.
+The H-II family is a two-stage liquid-fueled expendable launch system operated by Mitsubishi Heavy Industries (MHI) for the Japan Aerospace Exploration Agency.  MHI also used H-II tooling to build the LH2 tank for the Delta 3 DCSS upper stage, so it's not inconceivable to see DCSS used on this rocket.
 
 H-II is suffixed by up to 4 numbers (wxyz):
 
