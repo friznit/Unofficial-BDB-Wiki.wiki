@@ -57,6 +57,7 @@ While there are many modded engines available, as a general rule the ones listed
 |RS-68|Delta IV; Ares V|CE CR-68 "Etna"|
 |RD-107/8|R-7 (USSR)|Kodiak|
 |RD-0120|Energia (USSR/Ukraine)|CE CR-0120 "Erebus"|
+|RD-0124|Soyuz-2-1b & 1v Block-I|Restock "Poodle"|
 |RD-180|Atlas III & V|BDB Muo-V-DR180 "Czar"|
 |S-3D|Jupiter/Juno II, Juno IV, Thor|BDB Chryslus-3DS "Polaris"|
 |Vulcain|Ariane 5|CE CR-2 "Vesuvius"|
