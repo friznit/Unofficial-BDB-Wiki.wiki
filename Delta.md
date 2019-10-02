@@ -29,7 +29,7 @@ Delta III modifies the Delta II by shortening and widening the upper half of the
 ### Upper Stages
 * Delta E/P/F - essentially the same AJ10-118 powered Alpha or Alphastar upper stage as used on Thor
 * Delta-K - for ease of build, the distinctively shaped parts are named Delta-K-1 through Delta-K-5
-* DCSS - Not yet available in BDB but a reasonable mockup can be built with stock parts
+* DCSS - Available in BDB Dev Branch
 
 ### First Stage
 * Daleth-K Interstage decoupler for Daleth II or 2.5m Fairing for Daleth III
