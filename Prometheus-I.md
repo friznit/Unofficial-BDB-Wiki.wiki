@@ -1,4 +1,4 @@
-Though the real Titan I never orbited anything, this version is quite overpowered and will put payloads in to orbit (stock solar system). It comes with a 1.5m fairing base or a "warhead" probe core with a materials bay experiment built in.
+Though the real Titan I never orbited anything, this version is quite overpowered and will put payloads into orbit.  The hollow nosecone has a toggleable end cap for mounting small experiments.
 
 ### Upper Stage
 * Prometheus 1.5 Nose Cone (toggle end cap to mount experiments)
@@ -15,7 +15,7 @@ Though the real Titan I never orbited anything, this version is quite overpowere
 \
 \
 \
-
+\
 ![image](https://user-images.githubusercontent.com/12999059/60458394-6cdb7700-9c36-11e9-9442-ad0da55a33e5.png)
 
 _Kerbal Koncepts: [Titan Vanguard](http://www.astronautix.com/t/titan-vanguard.html)_
