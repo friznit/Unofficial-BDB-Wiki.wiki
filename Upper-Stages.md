@@ -10,7 +10,7 @@
 * [Payload Assist Module (PAM)](#PAM)
 * [Inertial Upper Stage (IUS)](#IUS)
 * [Transfer Orbit Stage (TOS)](#TOS)
-* [_Delta Cryogenic Second Stage (DCSS)*_](#DCSS)
+* [Delta Cryogenic Second Stage (DCSS)](#DCSS)
 * [_Exploration Upper Stage (EUS)*_](#EUS)
 * [_Earth Departure Stage (EDS)*_](#EDS)
 * [_Advanced Cryogenic Evolved Stage (ACES)*_](#ACES)
@@ -174,7 +174,7 @@ Transfer Orbit Stage is a three axis stabilised Orbus-21.  Basically it's the 1s
 * Space Shuttle
 
 ### DCSS
-DCSS comes in two sizes (4m & 5m diameter / 2.5m & 3.125m KSP Scale), both powered by a single RL10B-2 engine.  Interim Cryogenic Propulsion Stage (ICPS) is a modified 5m DCSS for use on the SLS Block 1.  (ICPS model available in reDirect mod).
+DCSS comes in two sizes (4m & 5m diameter / 2.5m & 3.125m KSP Scale), both powered by a single RL10B-2 engine.  Interim Cryogenic Propulsion Stage (ICPS) is a modified 5m DCSS for use on the SLS Block 1.
 
 * Delta III, IV-M (4m)
 * Delta IV-M+, IV-H (5m)
