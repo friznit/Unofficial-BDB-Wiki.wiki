@@ -174,13 +174,13 @@ Transfer Orbit Stage is a three axis stabilised Orbus-21.  Basically it's the 1s
 * Space Shuttle
 
 ### DCSS
-DCSS comes in two sizes (4m & 5m diameter / 2.5m & 3.125m KSP Scale), both powered by a single RL10B-2 engine.  Interim Cryogenic Propulsion Stage (ICPS) is a modified 5m DCSS for use on the SLS Block 1.
+DCSS comes in two sizes (4m & 5m diameter / 2.5m & 3.125m KSP Scale), both powered by a single RL10B-2 engine.  Interim Cryogenic Propulsion Stage (ICPS) is a modified 5m DCSS for use on the SLS Block 1 (model pictured on the right available in reDirect mod).
 
 * Delta III, IV-M (4m)
 * Delta IV-M+, IV-H (5m)
 * SLS Blk 1 (5m)
 
-![image](https://user-images.githubusercontent.com/12999059/59868727-8bfe1d00-9389-11e9-91eb-37302d1a20ad.png)
+![DCSS ICPS](https://user-images.githubusercontent.com/12999059/66346562-5128f080-e94a-11e9-90d5-a0b2a31400a0.png)
 
 ### EUS
 Exploration Upper Stage is in development for the Space Launch System Block 1B, succeeding the Block 1's ICPS.  Similar to the Saturn S-IV, EUS uses a cluster of four RL10C engines on a 8m diameter tank (5m KSP scale) to complete the ascent phase then reignites to send payloads beyond orbit.
