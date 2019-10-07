@@ -6,26 +6,27 @@ The Gemini Reentry Module has an accompanying Service Adapter Module which inclu
 
 ![image](https://user-images.githubusercontent.com/12999059/66348625-e29a6180-e94e-11e9-82cf-d0e63a3627d7.png)
 
-Gemini-Agena Target Vehicle was deployed to practice orbital space rendezvous and docking in preparation for the Apollo missions.
+Gemini-Agena Target Vehicle was launch atop an Atlas-Agena LV-3A to practice orbital space rendezvous and docking in preparation for the Apollo missions.
 
-[G-ATV] + LV
+![image](https://user-images.githubusercontent.com/12999059/66348741-27be9380-e94f-11e9-9718-11bf29432dd3.png)
 
-Advanced Gemini proposed a number of extensions to the programme including manned orbital, cislunar and lunar landing missions as a cheaper and quicker alternative to Apollo.
+Advanced Gemini proposed a number of extensions to the programme including manned orbital, cislunar and lunar landing missions as a cheaper and quicker alternative to Apollo.  A number of approaches were considered, including a Earth Orbital Rendezvous with a stacked Agena and Centaur.
 
-[Gemini Centaur] or [Gemini Agena Centaur]
+![image](https://user-images.githubusercontent.com/12999059/66348888-7cfaa500-e94f-11e9-8aa7-6c9bf13ddebc.png)
 
 [Gemini Lander] on Saturn C-3
 
 Gemini Ferry was designed to transport crew and cargo to NASA and USAF space stations.
 
-[Ferry & Adv Ferry]
+![image](https://user-images.githubusercontent.com/12999059/66349122-0f02ad80-e950-11e9-94f1-18834a9c1344.png)
 
 The United States Air Force planned to use a modified Gemini for the Manned Orbital Laboratory (MOL) programme.
 
-[MOL]
+![image](https://user-images.githubusercontent.com/12999059/66349181-322d5d00-e950-11e9-84ce-119ebf3b380f.png)
 
 A 1969 proposal aimed to shuttle crew and cargo to space stations planned by the Apollo Applications Project (AAP) using  a "Big Gemini". Two baseline Big G spacecraft were outlined: a nine-man minimum modification version of the Gemini B called Min-Mod Big G and a 12-man Advanced Big G.  Three potential launch vehicles were studied: Saturn IB, Titan IIIM, Saturn INT-20.
 
-[Adv Big G on Titan IIIM or INT-20]
+![image](https://user-images.githubusercontent.com/12999059/66349235-50935880-e950-11e9-9621-2bc9677a23f0.png)
 
-_Kerbal Koncepts_: [MOL Modular Orbital Blueprint]
+![image](https://user-images.githubusercontent.com/12999059/66349601-2726fc80-e951-11e9-9133-795499dd8e5c.png)
+_Titan IIID Gemini Ferry; Titan IIIM Advanced Big G; Titan IIIM MOL_
