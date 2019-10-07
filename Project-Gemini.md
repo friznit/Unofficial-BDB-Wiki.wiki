@@ -1,5 +1,3 @@
-![image](https://user-images.githubusercontent.com/12999059/66350966-8a665e00-e954-11e9-9bca-1cfe7dce8e8f.png)
-
 Bridging the gap between Hermes (Mercury) and Kane (Apollo), the Leo (Gemini) Command Pod introduces a number of innovations including a docking port and a service module that also serves as an adapter for the Titan II Gemini Launch Vehicle.
 
 ![image](https://user-images.githubusercontent.com/12999059/66350008-1460f780-e952-11e9-8203-8a32e4efc9a4.png)
@@ -23,10 +21,6 @@ Another proposal involved a Lunar Orbit Rendezvous with a lightweight lander lau
 Gemini Ferry was designed to transport crew and cargo to NASA and USAF space stations.
 
 ![image](https://user-images.githubusercontent.com/12999059/66350211-a537d300-e952-11e9-8178-2518d7976f52.png)
-
-The United States Air Force planned to use a modified Gemini for the Manned Orbital Laboratory (MOL) programme.
-
-![image](https://user-images.githubusercontent.com/12999059/66349181-322d5d00-e950-11e9-84ce-119ebf3b380f.png)
 
 A 1969 proposal aimed to shuttle crew and cargo to space stations planned by the Apollo Applications Project (AAP) using  a "Big Gemini". Two baseline Big G spacecraft were outlined: a nine-man minimum modification version of the Gemini B called Min-Mod Big G and a 12-man Advanced Big G.  Three potential launch vehicles were studied: Saturn IB, Titan IIIM, Saturn INT-20.
 
