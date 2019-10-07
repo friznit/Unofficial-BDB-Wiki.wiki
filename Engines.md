@@ -31,12 +31,12 @@ While there are many modded engines available, as a general rule the ones listed
 |LR-87-3|Titan I|Bobcat; BDB Prometheus-I LR87-3 “Perses"|
 |LR-87-5|Titan II|BDB Prometheus-II LR87-548 “Pallas”|
 |LR-87-11|Titan III & IV|BDB Prometheus-IV LR87-605 “Astreous”|
-|LR-89|Atlas|BDB MUO-89 "Buzzard"|
+|LR-89|Atlas|BDB Bossart-IE-89 "Buzzard"|
 |LR-101|Atlas|Cub Vernier|
 |LR-91-3|Titan I|Cheetah; BDB Prometheus-I LR91-3 “Letto”|
 |LR-91-5|Titan II|BDB Prometheus-II LR91-167 “Lelantos”|
 |LR-91-11|Titan III, Titan IV|BDB Prometheus-IV LR91-177 "Asteria"|
-|LR-105|Atlas|Swivel; BDB MUO-105 "Vulture"|
+|LR-105|Atlas|Swivel; BDB Bossart-IE-105 "Vulture"|
 |NK-33|N-1; Soyuz|Restock "Mainsail"|
 |Raptor|SpaceX Super Heavy|NFLV R1-D "Kite"|
 |Raptor Vac|SpaceX Starship|NFLV S6-V "Osprey"|
