@@ -18,7 +18,7 @@ Advanced Gemini proposed a number of extensions to the programme including manne
 
 Gemini Ferry was designed to transport crew and cargo to NASA and USAF space stations.
 
-![image](https://user-images.githubusercontent.com/12999059/66349122-0f02ad80-e950-11e9-94f1-18834a9c1344.png)
+![image](https://user-images.githubusercontent.com/12999059/66350211-a537d300-e952-11e9-8178-2518d7976f52.png)
 
 The United States Air Force planned to use a modified Gemini for the Manned Orbital Laboratory (MOL) programme.
 
