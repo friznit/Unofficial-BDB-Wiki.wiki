@@ -2,9 +2,12 @@ Bridging the gap between Hermes (Mercury) and Kane (Apollo), the Leo (Gemini) Co
 
 [Gemini Reentry Module with accompanying Adapter Module including Retro Module, Equipment Module & OAMS]
 
-Titan II GLV
+Titan II Gemini Launch Vehicle
 [Titan II GLV or Gemini-Titan II]
 
+Gemini-Agena Target Vehicle was deployed to practice orbital space rendezvous and docking in preparation for the Apollo missions.
+
+[G-ATV] + LV
 
 Advanced Gemini proposed a number of extensions to the programme including manned orbital, cislunar and lunar landing missions as a cheaper and quicker alternative to Apollo.
 
@@ -23,3 +26,5 @@ The United States Air Force planned to use a modified Gemini for the Manned Orbi
 A 1969 proposal aimed to shuttle crew and cargo to space stations planned by the Apollo Applications Project (AAP) using  a "Big Gemini". Two baseline Big G spacecraft were outlined: a nine-man minimum modification version of the Gemini B called Min-Mod Big G and a 12-man Advanced Big G.  Three potential launch vehicles were studied: Saturn IB, Titan IIIM, Saturn INT-20.
 
 [Adv Big G on Titan IIIM or INT-20]
+
+_Kerbal Koncepts_: [MOL Modular Orbital Blueprint]
