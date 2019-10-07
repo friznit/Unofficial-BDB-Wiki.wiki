@@ -20,10 +20,10 @@ Tags: MX, Minotaur, Athena
 |Athena Ic|Castor 120|Castor 30||Minerva Orbit Adjust Module||
 |Athena IIc|Castor 120|Castor 120|Castor 30|Minerva Orbit Adjust Module||
 
-Athena's Castor 120 first stage is derived from the Peacekeeper SR-118 first stage so the same part is used for both engines.  The first Athena I and II designs features an Orbus 21D upper stage but this was later changed to the Castor 30 (technically Athena Ic & IIc)
+The first Athena I and II designs featured an Orbus 21D upper stage but this was later changed to the Castor 30 (technically Athena Ic & IIc)
 
 ## Basic Build Guide
-There are 4 primary engines that are combined to make the two core stacks plus alternates. They are the dual role SR-118/Castor 120, SR-119, SR-120 and Castor 30. There is also a Castor 30XL, a related motor that is not used in the canon build for any of these rockets.
+There are 4 primary engines that are combined to make the core stacks. They are the SR-118/Castor 120 (selectable via part variant switch), SR-119, SR-120 and Castor 30. There is also a related Castor 30XL that is not used in the canon build for any of these rockets, though it features on Antares.  The Castor 120 also has variant switches for a slightly higher performance Castor 120XL and an air lit version for use on the ETS Carrack.
 
 ### Paxus (Peacekeeper)
 Peacekeeper, Minotaur and Athena each have a unique control unit that mounts below the payload fairing and provides vehicle roll control and a small engine for insertion manoeuvres or a littl extra dV. Probe cores and antennae are not included.
