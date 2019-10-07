@@ -39,7 +39,7 @@ All stage and a half designs are built from a common set of parts. The large fue
 
 ![image](https://user-images.githubusercontent.com/12999059/57979955-292d0500-7a1c-11e9-8a4a-42ef85e603b4.png)
 
-The MUO-105 "Vulture" main engine (LR-105) is optimised for vacuum and is supported by two MUO-89 "Buzzard" booster engines (LR-89).  The booster engines have two upgrades representing the LR79-5, LR79-7 and RS56-OBA.  Starting with Atlas III the stage and a half section is replaced by the single part RD-180 engine. The model of the RD-180 can be switched to fit either Atlas III or Atlas V.
+The Bossart-IE-105 "Vulture" main engine (LR-105) is optimised for vacuum and is supported by two Bossart-IE-89 "Buzzard" booster engines (LR-89).  The booster engines have two upgrades representing the LR89-5, LR89-7 and RS56-OBA.  Starting with Atlas III the stage and a half section is replaced by the single part RD-180 engine. The model of the RD-180 can be switched to fit either Atlas III or Atlas V.
 
 ## First Generation
 The first generation launch vehicles were derived from the Atlas D ICBM and used LR89-5 booster engines with a single LR105-5 sustainer.  LV-3C is the original Atlas Centaur featuring the first ever liquid hydrogen upper stage.  The tapered fuel tank has a variant switch to fit the Able upper stage.
