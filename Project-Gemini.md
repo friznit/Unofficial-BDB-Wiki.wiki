@@ -1,6 +1,6 @@
 Bridging the gap between Hermes (Mercury) and Kane (Apollo), the Leo (Gemini) Command Pod introduces a number of innovations including a docking port and a service module that also serves as an adapter for the Titan II Gemini Launch Vehicle.
 
-![image](https://user-images.githubusercontent.com/12999059/66349814-a4527180-e951-11e9-925f-9032f19dbbb9.png)
+![image](https://user-images.githubusercontent.com/12999059/66350008-1460f780-e952-11e9-8203-8a32e4efc9a4.png)
 
 The Gemini Reentry Module has an accompanying Service Adapter Module which includes an Equipment Module and an Orbital Attitude Manoeuvre System.  The Gemini Launch Vehicle is a modified Titan II missile.
 
