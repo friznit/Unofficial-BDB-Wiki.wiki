@@ -14,7 +14,9 @@ Advanced Gemini proposed a number of extensions to the programme including manne
 
 ![image](https://user-images.githubusercontent.com/12999059/66348888-7cfaa500-e94f-11e9-8aa7-6c9bf13ddebc.png)
 
-[Gemini Lander] on Saturn C-3
+Another proposal involved a Lunar Orbit Rendezvous with a lightweight lander launched previously on a Saturn C-3.  The BDB "Dona" lander is a representation of the Gemini Lander concept.
+
+![image](https://user-images.githubusercontent.com/12999059/66350709-e8df0c80-e953-11e9-8814-b63408e1c761.png)
 
 Gemini Ferry was designed to transport crew and cargo to NASA and USAF space stations.
 
