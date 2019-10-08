@@ -18,7 +18,7 @@ Another proposal involved a Lunar Orbit Rendezvous with a lightweight lander lau
 
 ![image](https://user-images.githubusercontent.com/12999059/66350709-e8df0c80-e953-11e9-8814-b63408e1c761.png)
 
-Gemini Ferry was designed to transport crew and cargo to NASA and USAF space stations.
+Gemini Ferry was a conceptual design to transport crew and cargo to NASA and USAF space stations.
 
 ![image](https://user-images.githubusercontent.com/12999059/66350211-a537d300-e952-11e9-8178-2518d7976f52.png)
 
@@ -26,5 +26,5 @@ A 1969 proposal aimed to shuttle crew and cargo to space stations planned by the
 
 ![image](https://user-images.githubusercontent.com/12999059/66349235-50935880-e950-11e9-9621-2bc9677a23f0.png)
 
-![image](https://user-images.githubusercontent.com/12999059/66349601-2726fc80-e951-11e9-9133-795499dd8e5c.png)
-_Titan IIID Gemini Ferry; Titan IIIM Advanced Big G; Titan IIIM MOL_
+![Titan IIIM Adv Big G 69 and Ferry](https://user-images.githubusercontent.com/12999059/66421714-4af54b80-ea00-11e9-8df8-b85cc6891fde.png)
+_Titan IIID Gemini Ferry & Titan IIIM Advanced Big G_
