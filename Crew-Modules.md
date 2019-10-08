@@ -39,7 +39,7 @@ Block III was conceptualised for the Apollo Applications Project as a cut down C
 ![Apollo Blk III](https://user-images.githubusercontent.com/12999059/66425052-b215fe80-ea06-11e9-87dd-af55315d0534.png)
 
 ### Block III+ & Block IV
-[Eyes Turned Skyward](https://www.alternatehistory.com/wiki/doku.php?id=timelines:eyes_turned_skyward_spacecraft_and_launch_vehicle_technical_data#apollo) alternate history envisions a more efficiently designed interior and the addition of an Orbital Mission Module to expand total crew capacity to 7 or provide additional living space for deep space missions.  Block IV is built to use the additional payload capacity of the Saturn Multibody and features a larger Mission Module.
+[Eyes Turned Skyward](https://www.alternatehistory.com/wiki/doku.php?id=timelines:eyes_turned_skyward_spacecraft_and_launch_vehicle_technical_data#apollo) alternate history envisions a more efficiently designed interior and the addition of an Orbital Mission Module to expand total crew capacity to 5 or provide additional living space for deep space missions.  Block IV is built to use the additional payload capacity of the Saturn Multibody and features a larger Mission Module.
 ![Apollo Blk III+   IV](https://user-images.githubusercontent.com/12999059/66425082-bcd09380-ea06-11e9-9f11-2a45da7196c5.png)
 
 ### Block V
