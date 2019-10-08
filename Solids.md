@@ -23,7 +23,9 @@ Tags: MX, Minotaur, Athena
 The first Athena I and II designs featured an Orbus 21D upper stage but this was later changed to the Castor 30 (technically Athena Ic & IIc)
 
 ## Basic Build Guide
-There are 4 primary engines that are combined to make the core stacks. They are the SR-118/Castor 120 (selectable via part variant switch), SR-119, SR-120 and Castor 30. There is also a related Castor 30XL that is not used in the canon build for any of these rockets, though it features on Antares.  The Castor 120 also has variant switches for a slightly higher performance Castor 120XL and an air lit version for use on the ETS Carrack.
+There are 4 primary engines that are combined to make the core stacks. They are the SR-118/Castor 120 (selectable via part variant switch), SR-119, SR-120 and Castor 30. There is also a related Castor 30XL that is not used in the canon build for any of these rockets, though it features on Antares. 
+
+Note that the SR118/Castor 120 has a total of four variant switches. The Peacekeeper SR118, the standard Castor 120, an altitude optimized Castor 120 (suitable for ETS Carrack second stage) and the Castor 120XL. The SR118 is slightly shorter and has slightly less solid fuel than the Castor 120, while the XL is a stretched model with slightly more fuel. The XL has not been used in any rockets to date. 
 
 ### Paxus (Peacekeeper)
 Peacekeeper, Minotaur and Athena each have a unique control unit that mounts below the payload fairing and provides vehicle roll control and a small engine for insertion manoeuvres or a littl extra dV. Probe cores and antennae are not included.
