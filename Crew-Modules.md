@@ -32,7 +32,6 @@ Block 1 was abandoned during testing and replaced with the safer and more capabl
 Tags: Kane
 
 ### Block II
-![image](https://user-images.githubusercontent.com/12999059/57966272-73908200-7947-11e9-99fb-19126931c482.png)
 ![image](https://user-images.githubusercontent.com/12999059/66423221-2a7ac080-ea03-11e9-8364-b094a9e19097.png)
 
 ### Block III
