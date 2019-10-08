@@ -10,7 +10,7 @@ Tags: Hermes
 ![Hermes](https://user-images.githubusercontent.com/12999059/57970694-60e47000-797c-11e9-8c59-f97e25938dcf.png)
 
 ## Gemini
-Bridging the gap between Hermes (Mercury) and Kane (Apollo), the two man Leo (Gemini) Command Pod introduces a number of innovations including a docking port and a service module that also serves as an adaptor for the Titan II Gemini Launch Vehicle.
+Bridging the gap between Hermes (Mercury) and Kane (Apollo), the two man Leo (Gemini) Command Pod introduces a number of innovations including a docking port and a service module that also serves as an adaptor for the Titan II Gemini Launch Vehicle.  Gemini was sufficiently robust that it was considered for a [variety of applications](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Gemini-Applications).
 
 Tags: Leo
 
