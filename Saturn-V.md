@@ -22,7 +22,7 @@ From top to bottom
 
 ### Crew Module & Lander
 
-![image](https://user-images.githubusercontent.com/12999059/57966272-73908200-7947-11e9-99fb-19126931c482.png)
+![Apollo Blk II](https://user-images.githubusercontent.com/12999059/66425235-0f11b480-ea07-11e9-8990-a563ca56c535.png)
 ![image](https://user-images.githubusercontent.com/12999059/58368666-ff765100-7ee7-11e9-9b7c-038b854e321c.png)
 
 ### S-IVB Upper Stage
