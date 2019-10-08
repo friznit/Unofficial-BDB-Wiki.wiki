@@ -14,7 +14,7 @@ Bridging the gap between Hermes (Mercury) and Kane (Apollo), the two man Leo (Ge
 
 Tags: Leo
 
-![Leo](https://user-images.githubusercontent.com/12999059/57970790-9047ac80-797d-11e9-831c-c4848bb4ac32.png)
+![front_Gemini Mun_1](https://user-images.githubusercontent.com/12999059/66421255-70358a00-e9ff-11e9-82f4-b398d476caaf.png)
 
 The Advanced Gemini programme proposed a range of applications for the spacecraft.  Gemini B, developed for the Titan IIIC MOL, is externally similar but has a shorter service module and does away with the Orbital Attitude Manoeuvre Systems.  
 
