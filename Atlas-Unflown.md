@@ -21,8 +21,10 @@ _Vega Upper Stage_
 
 The SLV-3X designation is reused often to refer to experimental designs.  The 1970 SLV-3X is a "fat" Atlas SLV-3C with expanded 2.5m diameter (KSP Scale) first stage tanks and an H-1D sustainer engine in place of the LR89-7.  A roll control system on the interstage is used in place of verniers.
 
-![image](https://user-images.githubusercontent.com/12999059/63214517-e957e580-c110-11e9-8c6f-29f539d4eb86.png)
+![front_Atlas SLV-3X_1](https://user-images.githubusercontent.com/12999059/66708713-e19d7180-ed4c-11e9-9141-8fa9c701997d.png)
 
 SLV-3K is an even fatter Atlas with 3m diameter tanks boosted by 4x H-1D engines and a single H-1D sustainer topped by a Centaur D-1 and a widened fairing.
 
 Atlas II Centaur G Prime (not to be confused with the later Atlas II that actually flew) was proposed for the USAF Complementary Expendable Launch Vehicle (CELV) competition in 1984.  It features a 3.125m diameter first stage powered by 5x H-1D engines and 4x SRB's not dissimilar to the AJ-60A's used on Atlas V.
+
+![front_Atlas CELV_1](https://user-images.githubusercontent.com/12999059/66708717-fe39a980-ed4c-11e9-93c9-032f41a81dc4.png)
