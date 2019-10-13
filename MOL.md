@@ -13,7 +13,6 @@ Tags: MOS
    + 4x MOL RCS Control Block
 * MOL Laboratory Segment
 * KH-10 Dorian Recon System
-
 * Prometheus IIIM Launch Vehicle
    + Prometheus-II 1.875m Stack Decoupler
    + Prometheus Avionics Unit
@@ -23,7 +22,7 @@ Tags: MOS
    + Prometheus-III-3080 Liquid Fuel Tank
    + Prometheus-II-1960 Liquid Fuel Tank
    + Prometheus-IV LR87-605 "Astreous" Liquid Engine
-* Prometheus SRB1207 "Helios" (x2)
+   + Prometheus SRB1207 "Helios" (x2)
 
 ![image](https://user-images.githubusercontent.com/12999059/66709234-db60c280-ed57-11e9-92f2-92c1e5a4db3b.png)
 
