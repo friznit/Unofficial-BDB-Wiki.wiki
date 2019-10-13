@@ -27,3 +27,7 @@ Tags: MOS
 ![image](https://user-images.githubusercontent.com/12999059/66709234-db60c280-ed57-11e9-92f2-92c1e5a4db3b.png)
 
 _Titan IIIM MOL_
+
+![Cobalt X](https://user-images.githubusercontent.com/12999059/66709249-34c8f180-ed58-11e9-9144-6ccff00a6089.png)
+
+_Kerbal Koncepts: BDB features a number of conceptual parts for making modular MOL stations_
