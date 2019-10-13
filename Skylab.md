@@ -1,3 +1,5 @@
+![Skylab Full](https://user-images.githubusercontent.com/12999059/58372951-90b3ea80-7f1d-11e9-95c4-aa81702ca72d.png)
+
 Skylab is a large orbital lab supporting up to 6 scientists. Two wet lab variants and parts to build Spacelab (from the [Eyes Turned Skyward](https://www.alternatehistory.com/wiki/doku.php?id=timelines:eyes_turned_skyward_spacecraft_and_launch_vehicle_technical_data) alternate history timeline, not to be confused with the the Space Shuttle Spacelab), and the Venus Flyby craft are available.
 
 Tags: Hokulani
