@@ -2,7 +2,7 @@ The Manned Orbital Laboratory (MOL) is a successor to the X-20 Dyna-Soar space p
 
 The Gemini B is externally similar to the Gemini spacecraft but with a truncated service module and no reaction control thrusters or solar panels fitted.  Both MOL and Gemini B crew recovery capsule are launched together on a Titan IIIM, featuring an extended fuel tank and UA1207 SRBs.
 
-Tags: MOS
+Tags: MOL
 
 ## Basic Build Guide
 
