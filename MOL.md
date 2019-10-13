@@ -6,23 +6,17 @@ Tags: MOS
 
 ## Basic Build Guide
 
-![image](https://user-images.githubusercontent.com/12999059/58323808-fa000480-7e1c-11e9-9a28-0cf56f43096a.png)
+![image](https://user-images.githubusercontent.com/12999059/66709206-54134f00-ed57-11e9-87b7-225bd3fa0240.png)
 
 * Gemini B Service Module
-* MOS Docking Port
-* MOS Control Block Segment
-* MOS-HS Dorian Orbital Habitation Segment
-   + 4x MOS-CB RCS Control Block
-* MOS-UCS Cargo Segment (Pressurised or Unpressurised as preferred)
-   + 2x MOS-PVP-2 Solar Array (in radial symmetry on sides of cargo segment)
-   + 2x MOS-PS-80 Monoprop Storage Packs (in mirror symmetry on back of cargo segment)
-* MOS-LS Mossy Orbital Lab Segment
-   + MOS-MCL Communications Dish
-   + MSC Dome Antenna
-   + A66 Communication Dish
-* Prometheus-T Transtage (_Optional_)
+* MOL & Ferry Equipment Module
+   + 4x MOL RCS Control Block
+* MOL Laboratory Segment
+* KH-10 Dorian Recon System
+
 * Prometheus IIIM Launch Vehicle
    + Prometheus-II 1.875m Stack Decoupler
+   + Prometheus Avionics Unit
    + Prometheus-II-1160 Liquid Fuel Tank (Tweakable set to Titan 3 Height)
    + Prometheus-IV LR91-177 "Asteria" Liquid Engine
    + Prometheus-II 1.875m Stack Decoupler
@@ -31,6 +25,6 @@ Tags: MOS
    + Prometheus-IV LR87-605 "Astreous" Liquid Engine
 * Prometheus SRB1207 "Helios" (x2)
 
-![image](https://user-images.githubusercontent.com/12999059/59122534-ea230d00-8952-11e9-97ac-f14d8f415c10.png)
+![image](https://user-images.githubusercontent.com/12999059/66709234-db60c280-ed57-11e9-92f2-92c1e5a4db3b.png)
 
 _Titan IIIM MOL_
