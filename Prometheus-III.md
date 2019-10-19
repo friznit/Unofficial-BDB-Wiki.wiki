@@ -40,8 +40,8 @@ Titan IIIB is the collective name for four derivatives using the Agena D (Belle)
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fairing|
 |---|---|---|---|---|
-|Titan 23B      | Titan II tanks; LR-87-11 | LR-91-11     | Agena D | 0.9375m |
-|Titan 33B      | Titan II tanks; LR-87-11 | LR-91-11     | Agena D | 1.875m |
+|Titan 23B      | Titan II tanks; LR-87-5 | LR-91-11     | Agena D | 0.9375m |
+|Titan 33B      | Titan II tanks; LR-87-5 | LR-91-11     | Agena D | 1.875m |
 |Titan 24B	| Titan III-M tanks; LR-87-11 | LR-91-11 | Agena D | 0.9375m |
 |Titan 34B	| Titan III-M tanks; LR-87-11 | LR-91-11 | Agena D | 1.875m |
 
