@@ -73,15 +73,15 @@ Titan IIIE features a distinctive 2.6m widened fairing enclosing a bare metal va
 
 Titan III-M was the proposed launch vehicle for the MOL military space station, either with a Transtage or with no upper stage, in which case an Avionics Truss should be placed on top of the second stage.  It was cancelled before seeing production although its extended core tanks are used on Titan IIIB and the boosters on Titan IV.
 
-Titan 34D features stretched first and second stage tanks with a pair of UA1206 boosters.  It uses a variety of upper stages including the Inertial Upper Stage, the Transfer Orbit Stage and the Transtage topped by a 1.875m fairing.  Variants without the Transtage feature an Avionics Truss on the second stage.
+Titan 34D features stretched first and second stage tanks with a pair of UA1206 boosters.  It uses an Inertial Upper Stage, the or the Transtage topped by a 1.875m fairing or no upper stage for low orbit payloads.  Variants without the Transtage feature an Avionics Truss on the second stage.
 
-Titan 34D forms the basis of Commercial Titan III (aka CT-3), which has its own 2.5m CT-3 fairing base.
+Titan 34D forms the basis of Commercial Titan III (aka CT-3), which has its own 2.5m CT-3 fairing base. It used either no upper stage, the Transfer Orbit Stage or Orbus 6.
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
 |Titan IIIE | Titan II tanks; LR-87-11    | 2x UA1205 | LR-91-11 | Centaur D-1 _+ Star 37_ |
 |Titan III-M | Titan III-M tanks; LR-87-11 | 2x UA1207 | LR-91-11 | _Transtage_ |
-|Titan 34D   | Titan III-M tanks; LR-87-11 | 2x UA1206 | LR-91-11 | IUS/Transtage |
+|Titan 34D   | Titan III-M tanks; LR-87-11 | 2x UA1206 | LR-91-11 | _IUS/Transtage_ |
 |Titan CT-3   | Titan III-M tanks; LR-87-11 | 2x UA1206 | Titan IV-1400 Tank; LR-91-11 | _TOS/Orbus6_ |
 
 _Titan 34D_
