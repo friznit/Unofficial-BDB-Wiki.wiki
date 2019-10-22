@@ -60,7 +60,7 @@ As the primary use case for Titan IIID is to send large payloads into low orbit,
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
-|Titan IIIC | Titan II tanks; LR-87-5 | 2x UA1205 | LR-91-11 | Transtage |
+|Titan IIIC | Titan II tanks; LR-87-5(9) | 2x UA1205 | LR-91-11 | Transtage |
 |Titan 23C | Titan II tanks; LR-87-11 | 2x UA1205 | LR-91-11 | Transtage |
 |Titan IIID | Titan II tanks; LR-87-11 | 2x UA1205 | LR-91-11 | None |
 
