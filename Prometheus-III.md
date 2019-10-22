@@ -17,7 +17,7 @@ The first variant was in fact the Titan IIIC, combining a Titan II core with a p
 
 ![image](https://user-images.githubusercontent.com/12999059/60349357-5674b780-99b9-11e9-81f4-45db1af09aa4.png)
 
-* Titan III used various generations of LR87 and LR91 engines (AJ7, AJ9 and AJ11) but since BDB simplifies engine variants to only the AJ5 and AJ11, the build guides recommend the closest available analogue. 
+* Titan III used various generations of LR87 and LR91 engines (AJ7, AJ9 and AJ11) but since BDB simplifies engine variants to only the AJ5 and AJ11, the build guides recommend the closest available analogue. The AJ9 is available as an optional config in BDB_Extras where it is added as a b9 subtype to the AJ5 and will be marked in brackets where it should be used if running that patch.
 
 * The first stage engines have multiple part switches.  Use the Titan II fairing for single core versions and the Titan III fairing when using solid rocket boosters.
 
@@ -31,7 +31,7 @@ Titan IIIA was developed as a test vehicle for the Titan-T Transtage, which then
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|
 |---|---|---|---|
-|Titan IIIA           | Titan II tanks; LR-87-5 | LR-91-11 | Transtage |
+|Titan IIIA           | Titan II tanks; LR-87-5(9) | LR-91-11 | Transtage |
 
 ![image](https://user-images.githubusercontent.com/12999059/60350942-95f0d300-99bc-11e9-8ccd-c957f6048dfe.png)
 
@@ -40,8 +40,8 @@ Titan IIIB is the collective name for four derivatives using the Agena D (Belle)
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fairing|
 |---|---|---|---|---|
-|Titan 23B      | Titan II tanks; LR-87-5 | LR-91-11     | Agena D | 0.9375m |
-|Titan 33B      | Titan II tanks; LR-87-5 | LR-91-11     | Agena D | 1.875m |
+|Titan 23B      | Titan II tanks; LR-87-5(9) | LR-91-11     | Agena D | 0.9375m |
+|Titan 33B      | Titan II tanks; LR-87-5(9) | LR-91-11     | Agena D | 1.875m |
 |Titan 24B	| Titan III-M tanks; LR-87-11 | LR-91-11 | Agena D | 0.9375m |
 |Titan 34B	| Titan III-M tanks; LR-87-11 | LR-91-11 | Agena D | 1.875m |
 
