@@ -62,7 +62,7 @@ As the primary use case for Titan IIID is to send large payloads into low orbit,
 |---|---|---|---|---|
 |Titan IIIC | Titan II tanks; LR-87-5 | 2x UA1205 | LR-91-11 | Transtage |
 |Titan 23C | Titan II tanks; LR-87-11 | 2x UA1205 | LR-91-11 | Transtage |
-|Titan IIID | Titan II tanks; LR-87-5 | 2x UA1205 | LR-91-11 | None |
+|Titan IIID | Titan II tanks; LR-87-11 | 2x UA1205 | LR-91-11 | None |
 
 ![image](https://user-images.githubusercontent.com/12999059/60296662-8458ee00-991e-11e9-9dbe-1fdd412ea228.png)
 
@@ -81,8 +81,8 @@ Titan 34D forms the basis of Commercial Titan III (aka CT-3), which has its own 
 |---|---|---|---|---|
 |Titan IIIE | Titan II tanks; LR-87-11    | 2x UA1205 | LR-91-11 | Centaur D-1 _+ Star 37_ |
 |Titan III-M | Titan III-M tanks; LR-87-11 | 2x UA1207 | LR-91-11 | _Transtage_ |
-|Titan 34D   | Titan III-M tanks; LR-87-11 | 2x UA1206 | LR-91-11 | IUS/TOS/Transtage |
-|Titan CT-3   | Titan III-M tanks; LR-87-11 | 2x UA1206 | Titan IV-1400 Tank; LR-91-11 | _TOS_ |
+|Titan 34D   | Titan III-M tanks; LR-87-11 | 2x UA1206 | LR-91-11 | IUS/Transtage |
+|Titan CT-3   | Titan III-M tanks; LR-87-11 | 2x UA1206 | Titan IV-1400 Tank; LR-91-11 | _TOS/Orbus6_ |
 
 _Titan 34D_
 ![image](https://user-images.githubusercontent.com/12999059/59499739-eb42c580-8e8f-11e9-9fc5-e0aae3fd7ed2.png)
