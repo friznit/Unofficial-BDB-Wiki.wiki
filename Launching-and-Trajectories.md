@@ -75,7 +75,7 @@ Upgrades will of course improve performance but I want to demonstrate it can be 
 - ``Booster pitch rate`` set to 0.3
 Make sure to jettison the escape tower as soon as the second stage ignites
 
-With these settings the rocket makes it into orbit comfortably with 250 m/s to spare.
+With these settings the rocket makes it into orbit comfortably with 250 m/s to spare. This may not necessarily be the most optimal, feel free to play around and improve on it!
 
 Note the shallow pitch at the start. 80 degrees 40 seconds into the flight and at 270m/s
 ![](https://i.imgur.com/4Dy4xLG.png)
