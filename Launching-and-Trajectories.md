@@ -75,60 +75,12 @@ Upgrades will of course improve performance but I want to demonstrate it can be 
 - ``Booster pitch rate`` set to 0.3
 Make sure to jettison the escape tower as soon as the second stage ignites
 
-With these settings the rocket makes it into orbit comfortably with 250 m/s to spare. This may not necessarily be the most optimal, feel free to play around and improve on it!
-
-Note the shallow pitch at the start. 80 degrees 40 seconds into the flight and at 270m/s
-![](https://i.imgur.com/4Dy4xLG.png)
-
-At 45 degrees by 15km
-![](https://i.imgur.com/5N0j8CX.png)
-
-Staging at 32km but pitch is still at around 45 degrees and apoapsis is 1m20s away.
-![](https://i.imgur.com/mq3M8CI.png)
-
-We've not established out target of 130km even as we reach space
-![](https://i.imgur.com/s6EzoZ4.png)
-
-Finally raised apoapsis to 130km (PVG's Periapsis)
-![](https://i.imgur.com/cNzieDF.png)
-
-Reaching the apoapsis and continuing to burn until new Ap of 300 is established
-![](https://i.imgur.com/qzzRWra.png)
-
-End of the ascent.
-
-![](https://i.imgur.com/YUoQknN.png)
-
-If you are data driven these graphs from mechjebs flight recorder may be interesting:
-The Y axis is unmakarked but the ascent ended at 6m 05 seconds and 510km downrange
-
-Altitude vs time and downrange
-
-![](https://i.imgur.com/WR2PrGJ.png)
-![](https://i.imgur.com/hDAhiTX.png)
-
-Pitch vs time and downrange
-
-![](https://i.imgur.com/o8yXEAs.png)
-![](https://i.imgur.com/ZN89zTv.png)
-
-AoA vs time and downrange (the somewhat aggresive pitch down at 1 minute or so kind of proves PVG is clever but not all knowing)
-
-![](https://i.imgur.com/2UoseRi.png)
-![](https://i.imgur.com/d1jrRHi.png)
 
 **Manual Ascent**
 
 If you have trouble, studying a mechjeb PVG ascent with the above settings might be helpful. However the below principles should be enough:
 - Start pitching over gently once the rocket has reached 100 m/s. Normally most players set the rocket to hold prograde at this point but it may be better to control manually. Alternatively you can hold prograde for a minute or so and then take control.
 - Use the readout of your choice (kerbal engineer, mechjeb etc) to see how far your apoapsis is. The idea is to control your pitch and try to get your apoapsis to around 90s away before first stage is depleted. You will most likely be maintaining a positive AoA (angle of attack). ie your rocket will be aiming higher than your prograde marker.
-- Stage and ditch the escape tower. This should happen at around 40km, maitain a positive AoA and keep your apoapsis at least around 80-100s away until it has been raised to the target of 120-130 km.
+- Stage and ditch the escape tower. 
 - Once that is achieved start gradually pitching down. You should be pointing towards prograde by the time you reach your apoapsis. You should circularise some time after reaching apoapsis. You may need to pitch up a bit after passing the Apoapsis to keep the Ap from not shooting too far behind you before the periapsis rises above the atmosphere.
 
-I tried a more aggressive approach in with a manual descent in the below example. I aimed for a 115km initial Apoapsis and circularised after reaching it by raising periapsis to 90km. The altitude of the craft at circulirisation was 100km and final orbit was 115x90km. 411m/s spare.
-
-Combined AoA, Pitch and Altitude vs Time
-![](https://i.imgur.com/ZM1uoml.png)
-
-Combined AoA, Pitch and Altitude vs distance downrange
-![](https://i.imgur.com/EuV7qXY.png)
