@@ -67,7 +67,7 @@ Conditions
 - The SIVB second stage is configured with a single J2, original model rather than an upgrade.
 Upgrades will of course improve performance but I want to demonstrate it can be done without.
 
-Mechjeb PVG Ascent
+**Mechjeb PVG Ascent8**
 - ``Target Periapsis`` set to 130km (120 might be enough too but as you can see we are aiming higher than the usual 90-100km)
 - ``Target Apoapsis`` set to 0 for circular but we are aiming for 100x300km in this example so I set to 300
 - ``Booster pitch start`` set to 100
@@ -76,7 +76,7 @@ Make sure to jettison the escape tower as soon as the second stage ignites
 
 With these settings the rocket makes it into orbit comfortably with 300m/s to spare.
 
-Manual Ascent
+**Manual Ascent**
 If you have trouble, studying a mechjeb PVG ascent with the above settings might be helpful. However the below principles should be enough:
 - Start pitching over gently once the rocket has reached 100 m/s. Normally most players set the rocket to hold prograde at this point but it may be better to control manually. Alternatively you can hold prograde for a minute or so and then take control.
 - Use the readout of your choice (kerbal engineer, mechjeb etc) to see how far your apoapsis is. The idea is to control your pitch and try to get your apoapsis to around 90s away before first stage is depleted. You will most likely be maintaining a positive AoA (angle of attack). ie your rocket will be aiming higher than your prograde marker.
