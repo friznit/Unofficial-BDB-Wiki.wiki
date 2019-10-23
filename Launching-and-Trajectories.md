@@ -118,8 +118,17 @@ AoA vs time and downrange (the somewhat aggresive pitch down at 1 minute or so k
 ![](https://i.imgur.com/d1jrRHi.png)
 
 **Manual Ascent**
+
 If you have trouble, studying a mechjeb PVG ascent with the above settings might be helpful. However the below principles should be enough:
 - Start pitching over gently once the rocket has reached 100 m/s. Normally most players set the rocket to hold prograde at this point but it may be better to control manually. Alternatively you can hold prograde for a minute or so and then take control.
 - Use the readout of your choice (kerbal engineer, mechjeb etc) to see how far your apoapsis is. The idea is to control your pitch and try to get your apoapsis to around 90s away before first stage is depleted. You will most likely be maintaining a positive AoA (angle of attack). ie your rocket will be aiming higher than your prograde marker.
 - Stage and ditch the escape tower. This should happen at around 40km, maitain a positive AoA and keep your apoapsis at least around 80-100s away until it has been raised to the target of 120-130 km.
-- Once that is achieved start gradually pitching down. You should be pointing towards prograde by the time you reach your apoapsis. You should circularise some time after reaching apoapsis. You may need to pitch up a bit if you are aiming for an elliptical orbit or if you had pitched down too quickly.
+- Once that is achieved start gradually pitching down. You should be pointing towards prograde by the time you reach your apoapsis. You should circularise some time after reaching apoapsis. You may need to pitch up a bit after passing the Apoapsis to keep the Ap from not shooting too far behind you before the periapsis rises above the atmosphere.
+
+I tried a more aggressive approach in with a manual descent in the below example. I aimed for a 115km initial Apoapsis and circularised after reaching it by raising periapsis to 90km. The altitude of the craft at circulirisation was 100km and final orbit was 115x90km. 411m/s spare.
+
+Combined AoA, Pitch and Altitude vs Time
+![](https://i.imgur.com/ZM1uoml.png)
+
+Combined AoA, Pitch and Altitude vs distance downrange
+![](https://i.imgur.com/EuV7qXY.png)
