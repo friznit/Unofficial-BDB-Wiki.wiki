@@ -55,7 +55,7 @@
 * [Shuttle Derived LV](Shuttle-Derived-Launchers)
 
 ### Reference
-* [Launching-and-Trajectories](Launching and Trajectories)
+* [Launching and Trajectories](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Launching-and-Trajectories)
 * [Payload Performance](Payload-Performance)
 * [BDB Kerbalised Names](BDB-Names)
 * [Rocket Engine Analogues](Engines)
