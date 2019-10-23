@@ -55,7 +55,7 @@
 * [Shuttle Derived LV](Shuttle-Derived-Launchers)
 
 ### Reference
-* [Staging Principles](Staging)
+* [Launching-and-Trajectories](Launching and Trajectories)
 * [Payload Performance](Payload-Performance)
 * [BDB Kerbalised Names](BDB-Names)
 * [Rocket Engine Analogues](Engines)
