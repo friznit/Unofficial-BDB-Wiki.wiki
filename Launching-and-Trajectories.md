@@ -18,16 +18,22 @@ Mechjebs launch settings have an additional option called PVG, which was derived
 
 Compared to the standard mechjeb ascent mode, which aims to follow a fixed trajectory, PVG dynamically adjusts the trajectory based on the TWR (thrust to weight ratio) of the stages. However it is not an AI and still needs some set up.
 
-### 1. Set desired altitude
+### 1. Set desired altitude and inclination
  - Somewhat counter intuitively, the first thing you need to set up is the ``Target Periapsis``. Normally you think of the altitude you are aiming for as an Apoapsis but this field is the periapsis of your final orbit. So for instance if you want to enter into a 90km orbit, set 90 in the Ap field. This will send you into a 90km circular orbit
  - For the Ap leave it at 0 if you want to enter a circular orbit. As long as the Ap field is smaller than the Per field, PVG will aim for a circular orbit equal to the Per field.
  - If you want to launch directly into a high orbit, the ``Target Apoapsis`` field becomes quite useful. Rather than setting the Periapsis field high, you leave it at a low figure such as 90km and then enter your desired Ap such as 300km. PVG will then initially raise your altitude to 90km and then when circularising it will contiue to burn until your apoapsis is raised to 300km. So your final orbit at the end of launch guidance will be 90km x 300km. You can then use a relatively small burn to circularise at 300km.
+ - ``inclination`` is pretty self explanatory 
 
 This method can be used to launch directly into GTO. Set 90km for Per and GEO altitude as Ap and you will launch into an elliptical transfer orbit.
 
 ## 2. Pitch settings
-- ``Booster pitch start`` sets the velocity at which the gravity turn begins (when the rocket begins pitching over). The default value of 50 m/s works well for most craft but you can increase to 100 m/s to be safer. Increasing is safer for lower TWR craft as it will start the turn later and decreasing is more efficient for rockets with very high TWR (over 2) at lift off.
+- ``Booster pitch start`` sets the velocity at which the gravity turn begins (when the rocket begins pitching over). The default value of ``50 m/s`` works well for most craft but you can increase to ``100 m/s`` to be safer. Increasing is safer for lower TWR craft as it will start the turn later and decreasing is more efficient for rockets with very high TWR (over 2) at lift off.
 - ``Booster pitch rate`` controls the maximum rate at which the turn is executed. The default value of ``0.5`` degrees per second generally works well. Special cases are discussed below.
 
 ### 3. Coast
-If you leave ``Omit Coast`` unchecked, PVG will usually burn until the Per is established and then circularise on a second burn. If you check Omit Coast it will do the ascent in a single continuous burn. This is closer to most real world rocket launches. However ``Omit Coast`` can be very inefficient if your upper stage TWR is too high. If you see the upper stage burning radially downwards towards the planet by a large angle, then either uncheck omit coast or use a lower thrust engine.
+- If you leave ``Omit Coast`` unchecked, PVG will usually burn until the Per is established and then circularise on a second burn. If you check Omit Coast it will do the ascent in a single continuous burn. This is closer to most real world rocket launches. However ``Omit Coast`` can be very inefficient if your upper stage TWR is too high. If you see the upper stage burning radially downwards towards the planet by a large angle at the end of the ascent, then either uncheck omit coast or use a lower TWR upper stage.
+
+### 4. Other settings
+- The rest of the settings are the same as normal mechjeb ascent. Usually there is no need to limit Q (basically makes MJ throttle down to limit Q or dynamic pressure to the set limit). If you have a very high TWR craft and you feel the need to limit Q, make sure to set ``keep limited throttle over`` to something reasonable like 70% or higher. I find it uneccesary usually although players using FAR might find more use for it.
+
+## Lofted trajectories
