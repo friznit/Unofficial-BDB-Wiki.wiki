@@ -69,11 +69,11 @@ As the primary use case for Titan IIID is to send large payloads into low orbit,
 _Titan IIIC_
 
 ### Titan IIIE, III-M, 34D & CT-3
-Titan IIIE features a distinctive 2.6m widened fairing enclosing a bare metal variant of the Centaur, designated as the D-1T, and an optional Star 37 apogee kick motor (use the standard Centaur D-1).  An Avionics Truss goes on top of the second stage and below the fairing base.  The IIIE performed a number of high profile scientific missions for NASA including the Voyager and Viking probes.
+Titan IIIE features a distinctive 2.6m widened fairing enclosing a bare metal variant of the Centaur, designated as the D-1T (use the standard Centaur D-1) and an optional Star 37 apogee kick motor.  An Avionics Truss goes on top of the second stage and below the fairing base.  The IIIE performed a number of high profile scientific missions for NASA including the Voyager and Viking probes.
 
-Titan III-M was the proposed launch vehicle for the MOL military space station, either with a Transtage or with no upper stage, in which case an Avionics Truss should be placed on top of the second stage.  It was cancelled before seeing production although its extended core tanks are used on Titan IIIB and the boosters on Titan IV.
+Titan III-M was the proposed launch vehicle for the MOL military space station, either with a Transtage or with no upper stage in which case an Avionics Truss should be placed on top of the second stage.  It was cancelled before seeing production although its extended core tanks are used on Titan IIIB and the boosters on Titan IV.
 
-Titan 34D features stretched first and second stage tanks with a pair of UA1206 boosters.  It uses an Inertial Upper Stage, the or the Transtage topped by a 1.875m fairing or no upper stage for low orbit payloads.  Variants without the Transtage feature an Avionics Truss on the second stage.
+Titan 34D features stretched first and second stage tanks with a pair of UA1206 boosters.  It uses an Inertial Upper Stage, the Transtage topped by a 1.875m fairing or no upper stage for low orbit payloads.  Variants without the Transtage feature an Avionics Truss on the second stage.
 
 Titan 34D forms the basis of Commercial Titan III (aka CT-3), which has its own 2.5m CT-3 fairing base. It used either no upper stage, the Transfer Orbit Stage or Orbus 6.
 
