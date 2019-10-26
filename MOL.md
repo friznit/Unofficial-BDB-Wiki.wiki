@@ -30,4 +30,4 @@ _Titan IIIM MOL_
 
 ![Cobalt X](https://user-images.githubusercontent.com/12999059/66709249-34c8f180-ed58-11e9-9144-6ccff00a6089.png)
 
-_Kerbal Koncepts: BDB features a number of conceptual parts for making modular MOL stations_
+_Kerbal Koncepts: BDB features a number of conceptual parts for making the LMSS Leo Modular Space Station_
