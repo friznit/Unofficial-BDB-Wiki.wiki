@@ -10,13 +10,14 @@ The famous Gemini Launch Vehicle was manufactured specifically for the manned sp
 ### Upper Stages
 * Staara-37 _optional_ (Titan 23G)
 * Leo (Gemini) Command Pod (Titan II GLV)
+
 ### Second Stage
-* Prometheus-II fairing base (or -875 low profile stack decoupler for the GLV)
+* Prometheus-II fairing base (23G) or -875 low profile stack decoupler (GLV)
+* Prometheus-III Avionics Truss (23G)
 * Prometheus-II-1160 Liquid fuel tank
+* 4x Titan IIG Control Pack in symmetry below the mid point of the second stage (23G)
 * Prometheus-II LR91-167 “Lelantos” liquid engine
 * 2x Titan II Velocity Adjustment Motor tucked under the engine mount (Used on the original ICBM, removed for GLV and 23G)
-* 4x Titan IIG Control Pack in symmetry below the mid point of the second stage (23G)
-* Prometheus-III Avionics Truss (23G)
 
 ### First Stage
 * Prometheus-II-875 stack decoupler
