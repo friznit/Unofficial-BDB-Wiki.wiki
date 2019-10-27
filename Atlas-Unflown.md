@@ -26,6 +26,8 @@ The SLV-3X designation is reused often to refer to experimental designs.  The 19
 
 SLV-3K is an even fatter Atlas with 3m diameter tanks boosted by 4x H-1D engines and a single H-1D sustainer topped by a Centaur D-1 and a widened fairing.
 
+![Atlas SLV-3K](https://user-images.githubusercontent.com/12999059/67642803-771d3180-f907-11e9-91b1-e737fa365899.png)
+
 Atlas II Centaur G Prime (not to be confused with the later Atlas II that actually flew) was proposed for the USAF Complementary Expendable Launch Vehicle (CELV) competition in 1984.  It features a 3.125m diameter first stage powered by 5x H-1D engines and 4x SRB's not dissimilar to the AJ-60A's used on Atlas V.
 
 ![front_Atlas CELV_1](https://user-images.githubusercontent.com/12999059/66708717-fe39a980-ed4c-11e9-93c9-032f41a81dc4.png)
