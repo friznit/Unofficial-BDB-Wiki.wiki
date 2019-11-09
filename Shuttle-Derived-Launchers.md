@@ -39,9 +39,9 @@ SLS is an evolution of the Ares I and V combined into a single heavy launch vehi
 |Block 1B | SLS Core            | 2x STS Typhoon      | EUS  |
 |Block 2  | SLS Core            | 2x Pyrios LFB (TBD) | EDS  |
 
-![SLS Block I (Artemis 1)](https://user-images.githubusercontent.com/12999059/59549635-64a5eb00-8f58-11e9-9df8-18eede3d1714.png)
+![SLS Blk I (Artemis 1) NEW](https://user-images.githubusercontent.com/12999059/68518947-3cf84c00-0286-11ea-9ce6-1b462ae8ea32.png)
 
-![image](https://user-images.githubusercontent.com/12999059/59956566-ffd31f00-9488-11e9-92be-f69ccdfbd91b.png)
+![SLS Blk 1B Crew   Blk 2 Cargo](https://user-images.githubusercontent.com/12999059/68518955-42ee2d00-0286-11ea-88e6-3b0ea581d40e.png)
 
 _SLS Block 1 (Artemis 1) and Block 1B Crew_
 
