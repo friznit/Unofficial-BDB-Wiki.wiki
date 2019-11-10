@@ -13,6 +13,8 @@ Mods: BDB, Restock, Tweakscale
 ## Basic Build Guide
 From top to bottom
 
+The Castor 30 upper stage is from BDB.  Use 3x white Restock FL-TX1800 liquid fuel tanks tweakscaled to 2.5m diameter for the core.  An upside down Proc Fairing can be used as an engine fairing.  Cygnus can be cobbled together from BDB parts.
+
 Variants are designated by a three digit number denoting the first stage (Block 1 or 2), second stage SRB type and third stage OAM. A + signifies optimisations to the Block 2 and Castor XL upper stage.
 
 ### Third Stage
@@ -29,8 +31,6 @@ Variants are designated by a three digit number denoting the first stage (Block 
 ### First Stage
 1. 2x AJ26 Liquid Fuel Engines (NK-33 derived = Restock Mainsail)
 2. 2x RD-181 (RD-191 derived = SSTU or Real Engines RD-191 or BDB RD-180)
-
-The Castor 30 upper stage is from BDB.  Use 3x white Restock FL-TX1800 liquid fuel tanks tweakscaled to 2.5m diameter for the core.  An upside down Proc Fairing can be used as an engine fairing.  Cygnus can be cobbled together from BDB parts.
 
 ![front_Untitled Space Craft_1](https://user-images.githubusercontent.com/12999059/68520103-11c52b00-028d-11ea-98f8-bc068b210cc2.png)
 
