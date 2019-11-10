@@ -1,6 +1,3 @@
-1. -force-d3d11
-1. [Textures Unlimited (Fix DX11 things)](https://github.com/shadowmage45/TexturesUnlimited/releases)
-1. KSP-Fixes (more DX11 things)
 1. KS3P
 1. KS3P Custom Config
 1. Kopernicus
@@ -13,4 +10,5 @@
 1. Engine Light Relit
 1. Real Plumes / Smokescreen
 1. Plumeparty/Realplumes integration
+1. Sun Light Boost
 1. Hi Res Screenshot Setting
