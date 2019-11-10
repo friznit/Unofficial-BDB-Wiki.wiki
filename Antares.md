@@ -1,6 +1,8 @@
 ## Background
 Originally known as Taurus II, Antares combines elements of Orbital ATK's Pegasus, Taurus and Minotaur launchers and was developed to carry the Cygnus spacecraft for the Commercial Resupply Services contract to ISS.  The 3.9m diameter core (2.5m KSP Scale) Block 1 is boosted by 2x AJ26 engines derived from the Russian NK-33 liquid fuel engine.  These are replaced by RD-181's (a modified RD-191) for the Block 2 series.  While both kerolox and methalox upper stages were considered, the current upper stage employs a Castor 30 nestled inside an interstage fairing.
 
+Mods: BDB, Restock, Tweakscale
+
 ## Variants
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|
@@ -26,7 +28,9 @@ Variants are designated by a three digit number denoting the first stage (Block 
 
 ### First Stage
 1. 2x AJ26 Liquid Fuel Engines (NK-33 derived = Restock Mainsail)
-2. 2x RD-181 (RD-191 derived = SSTU RD-191 or Real Engines)
+2. 2x RD-181 (RD-191 derived = SSTU or Real Engines RD-191 or BDB RD-180)
+
+The Castor 30 upper stage is from BDB.  Use 3x white Restock FL-TX1800 liquid fuel tanks tweakscaled to 2.5m diameter for the core.  An upside down Proc Fairing can be used as an engine fairing.  Cygnus can be cobbled together from BDB parts.
 
 ![front_Untitled Space Craft_1](https://user-images.githubusercontent.com/12999059/68520103-11c52b00-028d-11ea-98f8-bc068b210cc2.png)
 
