@@ -1,5 +1,5 @@
 ## Bluedog Design Bureau
-![BDB Sats](https://user-images.githubusercontent.com/12999059/64492070-bb754500-d267-11e9-97e5-d487285689dc.png)
+![image](https://user-images.githubusercontent.com/12999059/69828762-1722ef00-1215-11ea-80de-74bae30cf198.png)
 
 ![IDCSP_1](https://user-images.githubusercontent.com/12999059/69492157-78a23100-0e96-11ea-88ca-17bbd1b3eb45.png)
 
