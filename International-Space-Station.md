@@ -6,6 +6,8 @@ Mods: Habtech 2 (Benjee10) and Tantares for Roscosmos parts (Beale)
 Launchers: SOCK & reDirect and TantaresLV
 Optional: KAS, DMagic Orbital Science, Universal Storage 2
 
+## Build Guide
+
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
 |A|Zarya (FCB)||Proton-K|_Can safely skip Russian segments if you don't have Tantares_|
