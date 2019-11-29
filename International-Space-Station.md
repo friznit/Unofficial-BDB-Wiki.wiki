@@ -6,6 +6,7 @@
 |D|Z1 Truss, PMA-3|Zenith Control Block|Space Shuttle Discovery (STS-92)|Z1 to Unity top node, PMA-3 to bottom node|
 |E|P6 Truss & Solar Arrays||Space Shuttle Endeavour (STS-97)|Temp installed on top of Z1 _(optional: can skip this step as it gets moved later anyway)_|
 
+![1 ISS Build Phase 1 A-E](https://user-images.githubusercontent.com/12999059/69891077-bcab9080-12f1-11ea-9f69-47a7416b9337.png)
 
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
@@ -24,6 +25,7 @@
 |R|S3/S4 Truss & Solar Arrays||Space Shuttle Atlantis (STS-117)|Attaches to S1 Truss|
 |S|S5 Truss, ESP-3||Space Shuttle Endeavour (STS-118)|_Skip S5._  ESP-3 installed on P3 truss; later relocated to S3|
 
+![2 ISS Build Phase 2 F-M](https://user-images.githubusercontent.com/12999059/69891079-bcab9080-12f1-11ea-9494-ca8aaf62cd8e.png)
 
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
@@ -39,6 +41,8 @@
 |C1|Tranquility (Node 3) & Cupola|Harmony|Space Shuttle Endeavour (STS-130)|Docks to Unity port node; PMA-3 relocated to Tranquility port node|
 |D1|Rassvet (MRM-1)||Space Shuttle Atlantis (STS-132)|Docks to Zarya FCB bottom node|
 
+![3 ISS Build Phase 3 N-W](https://user-images.githubusercontent.com/12999059/69891080-bcab9080-12f1-11ea-94a1-0a7d0ac4e0bf.png)
+
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
 |E1|Leonardo (PMM), ELC-4||Space Shuttle Discovery (STS-133)|Docks to Unity bottom node|
@@ -46,3 +50,5 @@
 |G1|BEAM|Kerbalow Mod|Falcon 9 (SpaceX CRS-8)|_Optional: Installed on Harmony aft node_|
 |H1|IDA-2||Falcon 9 (SpaceX CRS-9)|_Skip (not in game) Attaches to PMA-2 on Harmony fore node_|
 |I1|IDA-3||Falcon 9 (SpaceX CRS-18)|_Skip (not in game) Attaches to PMA-3 on Harmony top node (relocated from Tranquility)_|
+
+![4 ISS Build Phase 4](https://user-images.githubusercontent.com/12999059/69891081-bcab9080-12f1-11ea-93a2-ff0c69f6c92d.png)
