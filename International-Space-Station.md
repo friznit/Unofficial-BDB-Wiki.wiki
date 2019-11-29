@@ -1,3 +1,11 @@
+![ISS ISO BP](https://user-images.githubusercontent.com/12999059/69891282-59226280-12f3-11ea-8175-e82541c5bd30.png)
+
+The International Space Station (ISS) is a habitable artificial satellite in low Earth orbit. The ISS programme is a joint project between NASA (United States), Roscosmos (Russia), JAXA (Japan), ESA (Europe) and CSA (Canada).  The station is divided into two sections: the Russian Orbital Segment (ROS) and the United States Orbital Segment (USOS). The station is expected to operate until 2030.
+
+Mods: Habtech 2 (Benjee10) and Tantares for Roscosmos parts (Beale)
+Launchers: SOCK & reDirect and TantaresLV
+Optional: KAS, DMagic Orbital Science, Universal Storage 2
+
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
 |A|Zarya (FCB)||Proton-K|_Can safely skip Russian segments if you don't have Tantares_|
