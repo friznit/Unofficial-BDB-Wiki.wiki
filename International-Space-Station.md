@@ -34,12 +34,12 @@
 |X|JEM-PM, JEMRMS||Space Shuttle Discovery (STS-124)|JEM-PM docks to Harmony port node; ELM relocated to JEM-PM top node|
 |Y|S6 Truss & Solar Arrays||Space Shuttle Discovery (STS-119)|Attaches to S4 Truss|
 |Z|Kibo Exposed Facility (JEM-EF)||Space Shuttle Endeavour (STS-127)|Installed on end of JEM-PM|
-|Z1|Poisk (MRM-2)||Soyuz-U (Progress M-MIM2)|Docks to Zarya FCB top node|
-|Z2|ELC-1, ELC-2||Space Shuttle Atlantis (STS-129)|_Skip: not in game_|
-|Z3|Tranquility (Node 3) & Cupola|Harmony|Space Shuttle Endeavour (STS-130)|Docks to Unity port node; PMA-3 relocated to Tranquility port node|
-|Z4|Rassvet (MRM-1)||Space Shuttle Atlantis (STS-132)|Docks to Zarya FCB bottom node|
-|Z5|Leonardo (PMM), ELC-4||Space Shuttle Discovery (STS-133)|Docks to Unity bottom node|
-|Z6|AMS-02, OBSS, ELC-3||Space Shuttle Endeavour (STS-134)|_Skip: not in game_|
-|Z7|BEAM|Kerbalow Mod|Falcon 9 (SpaceX CRS-8)|_Optional: Installed on Harmony aft node_|
-|Z8|IDA-2||Falcon 9 (SpaceX CRS-9)|_Skip (not in game) Attaches to PMA-2 on Harmony fore node_|
-|Z9|IDA-3||Falcon 9 (SpaceX CRS-18)|_Skip (not in game) Attaches to PMA-3 on Harmony top node (relocated from Tranquility)_|
+|A1|Poisk (MRM-2)||Soyuz-U (Progress M-MIM2)|Docks to Zarya FCB top node|
+|B2|ELC-1, ELC-2||Space Shuttle Atlantis (STS-129)|_Skip: not in game_|
+|C1|Tranquility (Node 3) & Cupola|Harmony|Space Shuttle Endeavour (STS-130)|Docks to Unity port node; PMA-3 relocated to Tranquility port node|
+|D1|Rassvet (MRM-1)||Space Shuttle Atlantis (STS-132)|Docks to Zarya FCB bottom node|
+|E1|Leonardo (PMM), ELC-4||Space Shuttle Discovery (STS-133)|Docks to Unity bottom node|
+|F1|AMS-02, OBSS, ELC-3||Space Shuttle Endeavour (STS-134)|_Skip: not in game_|
+|G1|BEAM|Kerbalow Mod|Falcon 9 (SpaceX CRS-8)|_Optional: Installed on Harmony aft node_|
+|H1|IDA-2||Falcon 9 (SpaceX CRS-9)|_Skip (not in game) Attaches to PMA-2 on Harmony fore node_|
+|I1|IDA-3||Falcon 9 (SpaceX CRS-18)|_Skip (not in game) Attaches to PMA-3 on Harmony top node (relocated from Tranquility)_|
