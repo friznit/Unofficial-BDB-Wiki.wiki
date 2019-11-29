@@ -38,6 +38,9 @@
 |B2|ELC-1, ELC-2||Space Shuttle Atlantis (STS-129)|_Skip: not in game_|
 |C1|Tranquility (Node 3) & Cupola|Harmony|Space Shuttle Endeavour (STS-130)|Docks to Unity port node; PMA-3 relocated to Tranquility port node|
 |D1|Rassvet (MRM-1)||Space Shuttle Atlantis (STS-132)|Docks to Zarya FCB bottom node|
+
+|#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
+|---|---|---|------|---------|
 |E1|Leonardo (PMM), ELC-4||Space Shuttle Discovery (STS-133)|Docks to Unity bottom node|
 |F1|AMS-02, OBSS, ELC-3||Space Shuttle Endeavour (STS-134)|_Skip: not in game_|
 |G1|BEAM|Kerbalow Mod|Falcon 9 (SpaceX CRS-8)|_Optional: Installed on Harmony aft node_|
