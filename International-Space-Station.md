@@ -7,6 +7,10 @@ Launchers: SOCK & reDirect and TantaresLV
 Optional: KAS, DMagic Orbital Science, Universal Storage 2
 
 ## Build Guide
+ISS is a modular space station with parts added over many years.  For simplicity, the build guide is divided into three phases and follows the historical order that modules were added.  Not all parts are included in the images.  Some parts are not available in game, such as the Mobile Base System, but are listed here for completeness.  Canadarm2, Dextre and other robotic manipulators can be crafted with Breaking Ground DLC or relevant mods.  ESP's can also be crafted with stock parts (or Restock). The Roscosmos segments can be safely skipped if you're not using Tantares.
+
+### Phase 1
+Starting with the Zarya Functional Control Block, Unity module and temporary installation of the P6 Truss and Solar Arrays on the Z1 Truss (Habtech2 Zenith Control Block).
 
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
@@ -17,6 +21,9 @@ Optional: KAS, DMagic Orbital Science, Universal Storage 2
 |E|P6 Truss & Solar Arrays||Space Shuttle Endeavour (STS-97)|Temp installed on top of Z1 _(optional: can skip this step as it gets moved later anyway)_|
 
 ![1 ISS Build Phase 1 A-E](https://user-images.githubusercontent.com/12999059/69891077-bcab9080-12f1-11ea-9f69-47a7416b9337.png)
+
+### Phase 2
+Covering installation of the Destiny lab and the main truss.
 
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
@@ -37,6 +44,9 @@ Optional: KAS, DMagic Orbital Science, Universal Storage 2
 
 ![2 ISS Build Phase 2 F-M](https://user-images.githubusercontent.com/12999059/69891079-bcab9080-12f1-11ea-9494-ca8aaf62cd8e.png)
 
+### Phase 3
+Adding the bulk of the habitable parts of the station and completing the solar arrays.
+
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
 |T|Harmony (Node 2)|Serenity|Space Shuttle Discovery (STS-120)|Docks to front of Destiny, PMA-2 relocated to front of Harmony (irl was docked to Union first)|
@@ -52,6 +62,9 @@ Optional: KAS, DMagic Orbital Science, Universal Storage 2
 |D1|Rassvet (MRM-1)||Space Shuttle Atlantis (STS-132)|Docks to Zarya FCB bottom node|
 
 ![3 ISS Build Phase 3 N-W](https://user-images.githubusercontent.com/12999059/69891080-bcab9080-12f1-11ea-94a1-0a7d0ac4e0bf.png)
+
+### Phase 4
+Adds the Leonardo Permanent Multipurpose Module (previously a logistics module but converted into permanent storage), future experimental modules (BEAM is available in the Kerbalow mod).
 
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
