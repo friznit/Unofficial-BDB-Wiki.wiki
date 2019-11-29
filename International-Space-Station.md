@@ -1,5 +1,5 @@
-|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
-|---|---|---|---|------|---------|
+|#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
+|---|---|---|------|---------|
 |A|Zarya (FCB)||Proton-K|_Can safely skip Russian segments if you don't have Tantares_|
 |B|Unity (Node 1), PMA-1, PMA-2|Union|Space Shuttle Endeavour (STS-88)|PMA-1 docks to front of Zarya|
 |C|Zvezda (Service Module)||Proton-K|Docks to rear of Zarya|
@@ -7,7 +7,7 @@
 |E|P6 Truss & Solar Arrays||Space Shuttle Endeavour (STS-97)|Temp installed on top of Z1 _(optional: can skip this step as it gets moved later anyway)_|
 
 
-|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
+|#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
 |F|Destiny (US Laboratory)||Space Shuttle Atlantis (STS-98)|Docks to front of Unity.  PMA-2 relocated to front of Lab.  Don't forget truss connector rear top of lab!|
 |G|ESP-1||Space Shuttle Discovery (STS-102)||
@@ -25,7 +25,7 @@
 |S|S5 Truss, ESP-3||Space Shuttle Endeavour (STS-118)|_Skip S5._  ESP-3 installed on P3 truss; later relocated to S3|
 
 
-|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
+|#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
 |T|Harmony (Node 2)|Serenity|Space Shuttle Discovery (STS-120)|Docks to front of Destiny, PMA-2 relocated to front of Harmony (irl was docked to Union first)|
 |U|P6 Truss & Solar Arrays|||Relocated from Z1 to P4 Truss (or newly installed if you skipped that step)|
