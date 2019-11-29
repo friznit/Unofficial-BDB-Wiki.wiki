@@ -1,5 +1,5 @@
 |ISS Module|Kerbal Module|Launch Vehicle|Remarks|
-|---|---|---|------|---------|
+|---|---|---|---|------|---------|
 |A|Zarya (FCB)||Proton-K|_Can safely skip Russian segments if you don't have Tantares_|
 |B|Unity (Node 1), PMA-1, PMA-2|Union|Space Shuttle Endeavour (STS-88)|PMA-1 docks to front of Zarya|
 |C|Zvezda (Service Module)||Proton-K|Docks to rear of Zarya|
