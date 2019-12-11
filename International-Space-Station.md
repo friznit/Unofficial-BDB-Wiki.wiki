@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/12999059/70666430-8281ad80-1c66-11ea-9dd2-99d6bbc43264.png)
+![image](https://user-images.githubusercontent.com/12999059/70666496-a80eb700-1c66-11ea-82ee-6a7aa2c50e1d.png)
 
 Work in Progress!
 
