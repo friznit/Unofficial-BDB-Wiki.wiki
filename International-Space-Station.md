@@ -16,9 +16,14 @@ Starting with the Zarya Functional Control Block, Unity module and temporary ins
 
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
-|A|Zarya (FCB)||Proton-K|_Can safely skip Russian segments if you don't have Tantares_|
+|A|Zarya (FCB)||Proton-K|_Can skip Russian segments if you don't have Tantares_|
 |B|Unity (Node 1), PMA-1, PMA-2|Union|Space Shuttle Endeavour (STS-88)|PMA-1 docks to front of Zarya|
 |C|Zvezda (Service Module)||Proton-K|Docks to rear of Zarya|
+
+![5D ISS Unity Z0](https://user-images.githubusercontent.com/12999059/70664285-06856680-1c62-11ea-9cc4-51f7e305bde3.png)
+
+|#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
+|---|---|---|------|---------|
 |D|Z1 Truss, PMA-3|Zenith Control Block|Space Shuttle Discovery (STS-92)|Z1 to Unity top node, PMA-3 to bottom node|
 |E|P6 Truss & Solar Arrays||Space Shuttle Endeavour (STS-97)|Temp installed on top of Z1 _(optional: can skip this step as it gets moved later anyway)_|
 
@@ -33,6 +38,11 @@ Covering installation of the Destiny lab and the main truss.
 |G|ESP-1||Space Shuttle Discovery (STS-102)||
 |H|Canadarm2 (SSRMS)||Space Shuttle Endeavour (STS-100)|Installed on port side of Destiny lab|
 |I|Quest (Joint Airlock)||Space Shuttle Atlantis (STS-104)|Docks to Unity starboard node, PMA-3 relocated to port side node|
+
+![5G ISS Quest](https://user-images.githubusercontent.com/12999059/70664382-3896c880-1c62-11ea-9260-5ebdda2a7072.png)
+
+|#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
+|---|---|---|------|---------|
 |J|Pirs (Docking Compartment)||Soyuz-U (Progress M-SO1)|Docks to bottom of Zarya Functional Control Block|
 |K|S0 Truss||Space Shuttle Atlantis (STS-110)|Installed on truss connector on top of Destiny lab|
 |L|Mobile Base System||Space Shuttle Endeavour (STS-111)|_Skip - not in game_|
