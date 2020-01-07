@@ -45,6 +45,10 @@ Titan IIIB is the collective name for four derivatives using the Agena D (Belle)
 |Titan 24B	| Titan III-M tanks; LR-87-11 | LR-91-11 | Agena D | 0.9375m |
 |Titan 34B	| Titan III-M tanks; LR-87-11 | LR-91-11 | Agena D | 1.875m |
 
+![front_Titan III(23)B_1](https://user-images.githubusercontent.com/12999059/71899849-8402a080-3154-11ea-842b-24135908d53a.png)
+
+_Titan 23B_
+
 ![image](https://user-images.githubusercontent.com/12999059/60351622-1401a980-99be-11e9-9006-8f302d297515.png)
 
 _Titan 34B_
