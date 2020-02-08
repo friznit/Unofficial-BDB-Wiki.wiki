@@ -1,7 +1,7 @@
  ## Background
 Juno II (BDB Chryslus) was derived from the USAF Jupiter missile and used as a launch vehicle in the 1950's and 60's for Pioneer and Explorer satellites.  Not to be confused with Juno I, which was derived from the US Army Redstone-Jupiter-C missile development programme, it did nevertheless use the same Sergeant (Vicenza) upper stage, though sometimes ommitting the fourth stage to allow for extra payload capacity.
 
-Juno IVA and IVB were concept designs that were never flown, having been made obsolete by the introduction of the more capable Atlas launch vehicle.  The fuel load of the first stage and upper stages need to be adjusted to the mission profile.  Neither rocket can reach orbit with a full load of fuel!
+The three-stage Juno IV was a concept design that was never flown, having been made obsolete by the introduction of the more capable Atlas launch vehicle.  The fuel load of each stage needs to be adjusted to the mission profile, with maximum upper stage loading for low orbit missions offset by lower first stage propellant load.
 
 Tags: Chryslus
 
