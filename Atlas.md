@@ -49,7 +49,7 @@ The first generation launch vehicles were derived from the Atlas D ICBM and used
 _LV-3A, LV-3B, and LV-3C_
 
 ## Second Generation
-SLV-3 is the first dedicated satellite launch vehicle and included uprated LR98-7 and LR105-7 engines.  Atlas G and it's similar cousin Atlas 1 flew until 1997.
+SLV-3 is the first dedicated satellite launch vehicle and included uprated LR89-7 and LR105-7 engines.  Atlas G and it's similar cousin Atlas 1 flew until 1997.
 
 ![image](https://user-images.githubusercontent.com/12999059/57979990-cbe58380-7a1c-11e9-82cf-cc2034ea0089.png)
 
