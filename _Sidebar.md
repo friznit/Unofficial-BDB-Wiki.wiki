@@ -59,6 +59,7 @@
 * [Launching and Trajectories](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Launching-and-Trajectories)
 * [Payload Performance](Payload-Performance)
 * [Atlas Payload Performance](https://github.com/CobaltWolf/Bluedog-Design-Bureau/wiki/Atlas-Payload-Performance)
+* [Procedural Fairings Settings] (Proc-Fairings)
 * [BDB Kerbalised Names](BDB-Names)
 * [Rocket Engine Analogues](Engines)
 * [Historical Launch Pads](Launch-Pads)
