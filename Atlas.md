@@ -21,7 +21,7 @@ Tags: Bossart
 | Atlas I              | BMMS LR89-7           | Inon D-1A    |                  |
 | Atlas II             | BMMM RS56-OBA         | Inon II      | Straight Fairing |
 | Atlas IIA            | BMMM RS56-OBA         | Inon II      | 2.5m Fairing     |
-| Atlas IIAS           | BMMM RS56-OBA         | Inon II      | 4x Dioscuri-4 Dziran SRB |
+| Atlas IIAS           | BMMM RS56-OBA         | Inon II      | 4x Dioscuri-4A Dziran SRB |
 | Atlas IIIA           | BMMMM RD-180          | Inon II      | Single Engine Centaur |
 | Atlas IIIB           | BMMMM RD-180          | Inon III     | Dual Engine Centaur   |
 
