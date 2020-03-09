@@ -10,7 +10,7 @@ Tags: MOL
 
 * Gemini B Service Module
 * MOL & Ferry Equipment Module
-   + 4x MOL RCS Control Block
+   + 4x MOL-CB RCS Control Block
 * MOL Laboratory Segment
 * KH-10 Dorian Recon System
 * Prometheus IIIM Launch Vehicle
