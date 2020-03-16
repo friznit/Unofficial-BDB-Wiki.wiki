@@ -20,7 +20,7 @@ Starting with the Zarya Functional Control Block, Unity module and temporary ins
 |B|Unity (Node 1), PMA-1, PMA-2|Union|Space Shuttle Endeavour (STS-88)|PMA-1 docks to front of Zarya|
 |C|Zvezda (Service Module)||Proton-K|Docks to rear of Zarya|
 
-![5D ISS Unity Z0](https://user-images.githubusercontent.com/12999059/70664285-06856680-1c62-11ea-9cc4-51f7e305bde3.png)
+![5D ISS Unity Z0](https://user-images.githubusercontent.com/12999059/76792112-30e34480-67ba-11ea-9e98-e055ae09a146.png)
 
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
