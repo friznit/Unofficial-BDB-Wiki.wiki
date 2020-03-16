@@ -27,7 +27,7 @@ Starting with the Zarya Functional Control Block, Unity module and temporary ins
 |D|Z1 Truss, PMA-3|Zenith Control Block|Space Shuttle Discovery (STS-92)|Z1 to Unity top node, PMA-3 to bottom node|
 |E|P6 Truss & Solar Arrays||Space Shuttle Endeavour (STS-97)|Temp installed on top of Z1 _(optional: can skip this step as it gets moved later anyway)_|
 
-![1 ISS Build Phase 1 A-E](https://user-images.githubusercontent.com/12999059/69891077-bcab9080-12f1-11ea-9f69-47a7416b9337.png)
+![1 ISS Build Phase 1 A-E](https://user-images.githubusercontent.com/12999059/76792872-de0a8c80-67bb-11ea-896d-4f5976c4f2de.png)
 
 ### Phase 2
 Covering installation of the Destiny lab and the main truss.
