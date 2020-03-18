@@ -19,7 +19,7 @@ Tags: Sarnus
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|
 |---|---|---|---|---|
-|Saturn C-2  | Sarnus S-I (8x H-1)      | S-II (4x J-2)  | S-IV (6x RL10) | S-V (Centaur D) |
+|Saturn C-2  | Sarnus S-I (8x H-1)      | S-II-C2 (4x J-2)  | S-IV (6x RL10) | S-V (Centaur D) |
 |Saturn C-3  | Sarnus S-IB-2 (2x F-1)   | S-II-C3        | S-IV           |                 |
 |Saturn C-3B | Sarnus S-IB-2 (3x F-1)   | S-II-C3        | S-IV           |                 |
 |Saturn C-3N | Sarnus S-IB-2            | S-II-C3        |S-IVN (1x NERVA)|                 |
@@ -33,19 +33,23 @@ From top to bottom
 <IMG SRC="https://user-images.githubusercontent.com/12999059/58907323-ccad3380-8705-11e9-9f4a-c847f1029493.png" align="right" />
 </p>
 
-### Upper Stage
+### Upper Stages
 * S-V (Centaur D)
 * S-IV
 * S-IVB
 * S-IVN
 
-### Second Stage
-* S-II
+### Second Stages
+* S-II-C2 (4m diameter)
+* S-II-C3 (5m diameter)
+* S-II-4 (5m diameter)
+* S-II-8 (6.25m diameter)
 
-### First Stage & Boosters
-* S-I
-* S-IB
-* S-IC
+### First Stages
+* S-I (4m diameter)
+* S-IB-2 (5m diameter for C3 / 6.25m for C3B)
+* S-IB-4 (5m diameter)
+* S-IC-8 (7.6m diameter)
 \
 \
 \
