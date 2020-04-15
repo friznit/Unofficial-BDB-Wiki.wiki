@@ -1,6 +1,4 @@
-![image](https://user-images.githubusercontent.com/12999059/70666496-a80eb700-1c66-11ea-82ee-6a7aa2c50e1d.png)
-
-Work in Progress!
+![ISS Sketch](https://user-images.githubusercontent.com/12999059/79385391-68cbdc00-7f60-11ea-85a1-a21992aaa617.png)
 
 The International Space Station (ISS) is a habitable artificial satellite in low Earth orbit. The ISS programme is a joint project between NASA (United States), Roscosmos (Russia), JAXA (Japan), ESA (Europe) and CSA (Canada).  The station is divided into two sections: the Russian Orbital Segment (ROS) and the United States Orbital Segment (USOS). The station is expected to operate until 2030.
 
