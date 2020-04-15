@@ -86,4 +86,4 @@ Adds the Leonardo Permanent Multipurpose Module (previously a logistics module b
 |H1|IDA-2||Falcon 9 (SpaceX CRS-9)|_Skip (not in game) Attaches to PMA-2 on Harmony fore node_|
 |I1|IDA-3||Falcon 9 (SpaceX CRS-18)|_Skip (not in game) Attaches to PMA-3 on Harmony top node (relocated from Tranquility)_|
 
-![4 ISS Build Phase 4](https://user-images.githubusercontent.com/12999059/69891081-bcab9080-12f1-11ea-93a2-ff0c69f6c92d.png)
+![front_ISS_1](https://user-images.githubusercontent.com/12999059/79324138-07c3ea00-7f07-11ea-95e0-3ff7a37b8854.png)
