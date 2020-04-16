@@ -27,7 +27,7 @@ The first variant was in fact the Titan IIIC, combining a Titan II core with a p
 
 ## Variants
 ### Titan IIIA
-Titan IIIA was developed as a test vehicle for the Titan-T Transtage, which then saw operational use on the Titan IIIC
+Titan IIIA was developed as a test vehicle for the Titan-T Transtage, which then saw operational use on the Titan IIIC.  To get an accurate colour scheme, use a slightly smaller decoupler under the Transtage and clip it into the second stage so the lines are unbroken.
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|
 |---|---|---|---|
