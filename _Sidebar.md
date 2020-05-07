@@ -63,4 +63,3 @@
 * [BDB Kerbalised Names](BDB-Names)
 * [Rocket Engine Analogues](Engines)
 * [Historical Launch Pads](Launch-Pads)
-* [Visual Mods Setup](Visuals)
