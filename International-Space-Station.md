@@ -47,9 +47,9 @@ Covering installation of the Destiny lab and the main truss.
 |M|S1 Truss||Space Shuttle Atlantis (STS-112)|Attaches to starboard end of S0|
 |N|P1 Truss||Space Shuttle Endeavour (STS-113)|Attaches to port end of S0|
 |O|ESP-2||Space Shuttle Discovery (STS-114)|Installed on side of Quest Airlock|
-|P|P3/P4 Truss & Solar Arrays||Space Shuttle Atlantis (STS-115)|Attaches to P1 Truss|
+|P|P3/P4 Truss & Solar Arrays||Space Shuttle Atlantis (STS-115)|Attaches to P1 Truss with offset node on truss docking adapter|
 |Q|P5 Truss||Space Shuttle Discovery (STS-116)|_Skip - integrated into solar array module_|
-|R|S3/S4 Truss & Solar Arrays||Space Shuttle Atlantis (STS-117)|Attaches to S1 Truss|
+|R|S3/S4 Truss & Solar Arrays||Space Shuttle Atlantis (STS-117)|Attaches to S1 Truss with offset node on truss docking adapter|
 |S|S5 Truss, ESP-3||Space Shuttle Endeavour (STS-118)|_Skip S5._  ESP-3 installed on P3 truss; later relocated to S3|
 
 ![2 ISS Build Phase 2 F-M](https://user-images.githubusercontent.com/12999059/69891079-bcab9080-12f1-11ea-9494-ca8aaf62cd8e.png)
@@ -74,14 +74,14 @@ Adding the bulk of the habitable parts of the station and completing the solar a
 ![3 ISS Build Phase 3 N-W](https://user-images.githubusercontent.com/12999059/69891080-bcab9080-12f1-11ea-94a1-0a7d0ac4e0bf.png)
 
 ### Phase 4
-Adds the Leonardo Permanent Multipurpose Module (previously a logistics module but converted into permanent storage), future experimental modules (BEAM is available in the Kerbalow mod).
+Adds the Leonardo Permanent Multipurpose Module (previously a logistics module but converted into permanent storage), future experimental modules (BEAM is available in the Kerbalow mod), and International Docking Adaptors (not available in HabTech but there are some in the CST Starliner mod).
 
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
 |E1|Leonardo (PMM), ELC-4||Space Shuttle Discovery (STS-133)|Docks to Unity bottom node|
 |F1|AMS-02, OBSS, ELC-3||Space Shuttle Endeavour (STS-134)|_Skip: not in game_|
 |G1|BEAM|Kerbalow Mod|Falcon 9 (SpaceX CRS-8)|_Optional: Installed on Harmony aft node_|
-|H1|IDA-2||Falcon 9 (SpaceX CRS-9)|_Skip (not in game) Attaches to PMA-2 on Harmony fore node_|
-|I1|IDA-3||Falcon 9 (SpaceX CRS-18)|_Skip (not in game) Attaches to PMA-3 on Harmony top node (relocated from Tranquility)_|
+|H1|IDA-2||Falcon 9 (SpaceX CRS-9)|Attaches to PMA-2 on Harmony fore node|
+|I1|IDA-3||Falcon 9 (SpaceX CRS-18)|Attaches to PMA-3 on Harmony top node (relocated from Tranquility)|
 
 ![front_ISS_1](https://user-images.githubusercontent.com/12999059/79324138-07c3ea00-7f07-11ea-95e0-3ff7a37b8854.png)
