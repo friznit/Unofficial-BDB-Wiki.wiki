@@ -3,6 +3,8 @@
 ![BDBLineUpBP](https://user-images.githubusercontent.com/12999059/66228263-de640f00-e6d6-11e9-89f1-f01258de4bf6.png)
 
 This is an UNOFFICIAL wiki for the Bluedog Design Bureau mod plus some other bits.  Any errors and omissions are strictly mine and nothing to do with the original mod authors.  If you spot anything wrong, stick it in an issue ticket and I'll amend.
+
+(Work In Progress build guides for BDB Dev Branch are in [Issues](https://github.com/friznit/Unofficial-BDB-Wiki/issues).)
 \
 \
 \
