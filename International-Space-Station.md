@@ -35,10 +35,10 @@ Covering installation of the Destiny lab and the main truss.
 
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
-|F|Destiny (US Laboratory)||Space Shuttle Atlantis (STS-98)|Docks to front of Unity.  PMA-2 relocated to front of Lab.  Don't forget truss connector rear top of lab!|
+|F|Destiny (US Laboratory)|Fortune|Space Shuttle Atlantis (STS-98)|Docks to front of Unity.  PMA-2 relocated to front of Lab.  Don't forget truss connector rear top of lab!|
 |G|ESP-1||Space Shuttle Discovery (STS-102)||
 |H|Canadarm2 (SSRMS)||Space Shuttle Endeavour (STS-100)|Installed on port side of Destiny lab|
-|I|Quest (Joint Airlock)||Space Shuttle Atlantis (STS-104)|Docks to Unity starboard node, PMA-3 relocated to port side node|
+|I|Quest (Joint Airlock)|Adventure|Space Shuttle Atlantis (STS-104)|Docks to Unity starboard node, PMA-3 relocated to port side node|
 
 ![5G ISS Quest](https://user-images.githubusercontent.com/12999059/70664382-3896c880-1c62-11ea-9260-5ebdda2a7072.png)
 
@@ -64,11 +64,11 @@ Adding the bulk of the habitable parts of the station and completing the solar a
 |---|---|---|------|---------|
 |T|Harmony (Node 2)|Serenity|Space Shuttle Discovery (STS-120)|Docks to front of Destiny, PMA-2 relocated to front of Harmony (irl was docked to Union first)|
 |U|P6 Truss & Solar Arrays|||Relocated from Z1 to P4 Truss (or newly installed if you skipped that step)|
-|V|Columbus (European Laboratory)||Space Shuttle Atlantis (STS-122)|Docks to starboard node of Harmony|
+|V|Columbus (European Laboratory)|Erikson|Space Shuttle Atlantis (STS-122)|Docks to starboard node of Harmony|
 |W|Dextre (SPDM), Experiment Log Module||Space Shuttle Endeavour (STS-123)|ELM docks to Harmony top node _(optionally swap next step to save effort)_|
-|X|JEM-PM, JEMRMS||Space Shuttle Discovery (STS-124)|JEM-PM docks to Harmony port node; ELM relocated to JEM-PM top node|
+|X|JEM-PM, JEMRMS|Tomodachi|Space Shuttle Discovery (STS-124)|JEM-PM docks to Harmony port node; ELM relocated to JEM-PM top node|
 |Y|S6 Truss & Solar Arrays||Space Shuttle Discovery (STS-119)|Attaches to S4 Truss|
-|Z|Kibo Exposed Facility (JEM-EF)||Space Shuttle Endeavour (STS-127)|Installed on end of JEM-PM|
+|Z|Kibo Exposed Facility (JEM-EF)|HT-S1J SEP|Space Shuttle Endeavour (STS-127)|Installed on end of JEM-PM|
 |A1|Poisk (MRM-2)||Soyuz-U (Progress M-MIM2)|Docks to Zarya FCB top node|
 |B2|ELC-1, ELC-2||Space Shuttle Atlantis (STS-129)|_Skip: not in game_|
 |C1|Tranquility (Node 3) & Cupola|Harmony|Space Shuttle Endeavour (STS-130)|Docks to Unity port node; PMA-3 relocated to Tranquility port node|
@@ -81,7 +81,7 @@ Adds the Leonardo Permanent Multipurpose Module (previously a logistics module b
 
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
-|E1|Leonardo (PMM), ELC-4||Space Shuttle Discovery (STS-133)|Docks to Unity bottom node|
+|E1|Leonardo (PMM), ELC-4|Michaelangelo|Space Shuttle Discovery (STS-133)|Docks to Unity bottom node|
 |F1|AMS-02, OBSS, ELC-3||Space Shuttle Endeavour (STS-134)|_Skip: not in game_|
 |G1|BEAM|Kerbalow Mod|Falcon 9 (SpaceX CRS-8)|_Optional: Installed on Harmony aft node_|
 |H1|IDA-2||Falcon 9 (SpaceX CRS-9)|Attaches to PMA-2 on Harmony fore node|
