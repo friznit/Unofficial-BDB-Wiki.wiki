@@ -17,18 +17,20 @@ Mods: Restock, Cryoengines, reDirect, Proc Fairings, Tweakscale.  Credit to Zorg
 ## Basic Build Guide
 From top to bottom
 
-### Upper Stage
-* BDB DCSS 4m with RL10-B2
-* reDirect ICPS 5m 
-* Procedural Fairings mod for interstage fairing
+### Upper Stage Options
+* BDB DCSS with RL10-B2
+* reDirect ICPS 
+* BDB DCSS Interstage
 
-### First Stage
-* Stock fuel tanks (tweakscaled and fuel switched to LH2)
-* CryoEngines RS-68
+### First Stage Options
+* Restock fuel tanks (tweakscaled and fuel switched to LH2)
+* BDB LDC fuel tanks (SOFI colour variant)
+* CryoEngines CR-68 'Etna' Cryogenic Rocket Engine
 
 ![Delta IV Heavy](https://user-images.githubusercontent.com/12999059/57988889-51078180-7a8b-11e9-908e-9101f73f94df.png)
 
+![BDB Delta IV M](https://user-images.githubusercontent.com/12999059/88919170-906e5800-d262-11ea-9ec9-f2aa04b4746e.png)
 ![Delta IV M](https://user-images.githubusercontent.com/12999059/58039900-f7a35f00-7b2b-11e9-817e-0d340c5914c4.png)
 ![Delta IV M+ (5,4)](https://user-images.githubusercontent.com/12999059/58039423-a34baf80-7b2a-11e9-9735-99fa84fd9339.png)
 
-_Delta IV M & Delta IV M+ (5,4)_
+_BDB & Restock Delta IV M & Delta IV M+ (5,4)_
