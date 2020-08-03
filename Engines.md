@@ -7,14 +7,17 @@ While there are many modded engines available, as a general rule the ones listed
 |AJ10-104|Ablestar|BDB Fenris-18 "Alphastar"|
 |AJ10-118|Able; Delta Upper Stage|BDB Viklun-12 "Alpha" (& upgrades)|
 |AJ10-118K|Delta-K|BDB Daleth-K-5-75 "Bahdal"|
-|AJ10-137|Apollo SPS|Wolfhound; BDB Kane-11-SE60|
+|AJ10-137|Apollo SPS|Wolfhound; Restock+ Schnauzer; BDB Kane-11-SE60|
 |AJ10-138|Titan III Transtage|BDB Prometheus-T Transtage|
 |AJ10-190|Space Shuttle OMS; Orion CEV|reDirect KJ-10 "Viking"|
+|AR1||NFLV AR-1|
 |BE-3|New Shepard||
 |BE-3U|New Glenn Upper Stage|PA BE-3U|
 |BE-4|New Glenn; Vulcan|NFLV RE-4 "Buzzard"; PA Hephaistos KE-4 "Amun"|
 |E-1|Titan I; Saturn I (Unused)|BDB Prometheus RB-1E471 "Cordele"|
 |F-1|Saturn V S-IC|Mastadon; BDB Sarnus-LE1F-2214 "Regor"|
+|F-1B|SLS Block 2|Restock+ Boar|
+|Fregat|Soyuz-FG, Zenit-3F|Pug|
 |H-1C|Saturn I, IB|Restock+ Torch; BDB Sarnus HC1-280 "Grivan"|
 |H-1D|Saturn I, IB|BDB Sarnus-HD1-260 "Navi"|
 |M-1|Saturn V (Unused)|Restock Rhino|
@@ -31,13 +34,14 @@ While there are many modded engines available, as a general rule the ones listed
 |LR-87-3|Titan I|Bobcat; BDB Prometheus-I LR87-3 “Perses"|
 |LR-87-5|Titan II|BDB Prometheus-II LR87-548 “Pallas”|
 |LR-87-11|Titan III & IV|BDB Prometheus-IV LR87-605 “Astreous”|
-|LR-89|Atlas|BDB Bossart-IE-89 "Buzzard"|
+|LR-89|Atlas|Restock Reliant; BDB Bossart-IE-89 "Buzzard"|
 |LR-101|Atlas|Cub Vernier|
 |LR-91-3|Titan I|Cheetah; BDB Prometheus-I LR91-3 “Letto”|
 |LR-91-5|Titan II|BDB Prometheus-II LR91-167 “Lelantos”|
 |LR-91-11|Titan III, Titan IV|BDB Prometheus-IV LR91-177 "Asteria"|
-|LR-105|Atlas|Swivel; BDB Bossart-IE-105 "Vulture"|
-|NK-33|N-1; Soyuz|Restock "Mainsail"|
+|LR-105|Atlas|Restock Swivel; BDB Bossart-IE-105 "Vulture"|
+|NK-33|N-1; Soyuz|Restock Mainsail|
+|Pyrios|SLS Block 2|Restock Twin-Boar|
 |Raptor|SpaceX Super Heavy|NFLV R1-D "Kite"|
 |Raptor Vac|SpaceX Starship|NFLV S6-V "Osprey"|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
@@ -45,8 +49,8 @@ While there are many modded engines available, as a general rule the ones listed
 |RL-10A-4-1N|Centaur II, III|BDB Inon-R-10A41 "Sorau"|
 |RL-10A-5|DC-X|CE CR-10A "Stromboli"|
 |RL-10B-2|ICPS/DCSS|BDB Inon-R-10B2 "Eisorau"; reDirect KL-10B "Caesar"|
-|RL-10C|DCSS, Centaur V, EUS, OmegA|CE CE-10 "Hecate"|
-|RL-10C2 Cluster|EUS, ACES|Restock+ "Corgi" Cluster|
+|RL-10-C|DCSS, Centaur V, EUS, OmegA|CE CE-10 "Hecate"|
+|RL-10-C2 Cluster|EUS, ACES|Restock+ "Corgi" Cluster|
 |RL-60||CE CE-60 "Pavonis"|
 |RL-60 Cluster|Constellation|CE CE-602 "Tharsis"|
 |RS-18|Constellation Altair Lander|NFLV S1-V "Eaglet"|
@@ -55,12 +59,15 @@ While there are many modded engines available, as a general rule the ones listed
 |RS-27|Delta 2K, 3K, 5K, 7K|BDB Daleth-SSR-27a "Darkah"|
 |RS-56|Atlas II|BDB MUO-89 "Buzzard" (Upgraded)|
 |RS-68|Delta IV; Ares V|CE CR-68 "Etna"|
-|RD-107/8|R-7 (USSR)|Kodiak|
+|RD-107/8|R-7 (USSR)|Kodiak; Restock+ Ursa|
+|RD-107 Vernier|R-7|Restock+ Panda|
 |RD-0120|Energia (USSR/Ukraine)|CE CR-0120 "Erebus"|
 |RD-0124|Soyuz-2-1b & 1v Block-I|Restock "Poodle"|
 |RD-0410| |Restock LV-N410 "Cherenkov"|
 |RD-180|Atlas III & V|BDB Muo-V-DR180 "Czar"|
-|S-3D|Jupiter/Juno II, Juno IV, Thor|BDB Chryslus-3DS "Polaris"|
+|S-3D|Jupiter/Juno II, Juno IV, Thor|Restock+ Valiant; BDB Chryslus-3DS "Polaris"|
+|STBE||NFLV STBE|
+|TR-107||NFLV Porpoise|
 |Vulcain|Ariane 5|CE CR-2 "Vesuvius"|
 |X-405H|Vega|BDB Vejur-E78 "Decker"|
 |XLR50|Vanguard|BDB Viklun-50 "Viking"|
