@@ -2,6 +2,8 @@ Titan II(23)G (or Titan 23G) re-purposed parts harvested from decommissioned Tit
 
 The famous Gemini Launch Vehicle was manufactured specifically for the manned space programme and were near copies of the Titan ICBM, albeit with a number of innovations to improve safety and reliability for manned space flight.
 
+For an historically accurate Gemini-Titan, build the Gemini spacecraft and then rotate it 90 degrees so the top is on the VAB door side. Then build the Titan GLV normally under it. During the launch phase use the "Launch" control point and on reaching orbit switch to the "Flight" control point and roll to heads up or whatever attitude you desire.
+
 |Launch Vehicle|First Stage|Boosters|Second Stage|Third Stage|
 |---|---|---|---|---|
 |Titan II(23)G        | LR-87-5        |                     | LR-91-5      | _Staara 37 / 37S_|
