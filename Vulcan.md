@@ -25,6 +25,7 @@ From top to bottom
 * Hephaistos-ACES-2 Fuel Tank
 * Hephaistos-ACES-1 Fuel Tank
 * Hephaistos-ACES Engine Mount (ACES or Centaur V config)
+* ACES/Centaur V Fuel Cell (in x2 symmetry)
 * RL-10C x2 (Centaur V) or x4 (ACES)
 
 ### First Stage
