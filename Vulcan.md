@@ -5,7 +5,7 @@ Vulcan is derived from a mix of Delta IV and Atlas technology.  The first stage 
 
 The numbering convention for Vulcan is the same as Atlas V, with the first number referring to the fairing diameter, second being the number of boosters and third the number of engines on the upper stage.
 
-Mod: BDB, Tweakscale, Near Future Launch Vehicles, [Vulcan Parts Pack](https://forum.kerbalspaceprogram.com/index.php?/topic/164340-13x-ula-vulcan-rocket-parts-pack/) by Superpenguin160
+Mod: [Hephaistos](https://forum.kerbalspaceprogram.com/index.php?/topic/196738-110x-hephaistos-stockalike-ula-vulcan-official-stand-alone-bdb-expansion/) by Superpenguin160, designed to work alongside BDB
 
 ## Variants
 
@@ -14,7 +14,6 @@ Mod: BDB, Tweakscale, Near Future Launch Vehicles, [Vulcan Parts Pack](https://f
 | Vulcan 441     | 2x BE4 | 4x GEM 63XL   | Centaur III SEC |
 | Vulcan 562     | 2x BE4 | 6x GEM 63XL   | Centaur V DEC |
 | Vulcan ACES    | 2x BE4 | 0-6x GEM 63XL | ACES          |
-| Vulcan Heavy   | Tri-Core|              | Centaur V DEC |
 
 ## Basic Build Guide
 From top to bottom
@@ -25,15 +24,3 @@ From top to bottom
 
 ### First Stage
 * Tweakscale BDB fuel tanks to 3.125m
-* Use Decoupler Shroud, Procedural Fairings or an Interstage Adapter from Vulcan Parts Pack
-* BE4 Engines from Near Future Launch Vehicles with Methalox patch
-
-![Vulcan Centaur 562 Explo](https://user-images.githubusercontent.com/12999059/63597669-ebf58780-c5b5-11e9-9aca-c2f9c72d5b21.png)
-
-![image](https://user-images.githubusercontent.com/12999059/63213476-c7f0fc80-c104-11e9-9bdb-1dba4c664998.png)
-
-_Vulcan Centaur 461 and Vulcan Centaur 552_
-
-![image](https://user-images.githubusercontent.com/12999059/63210517-3aeb7a80-c0e7-11e9-936f-0822fb80a07a.png)
-
-_Vulcan ACES 564 featuring Vulcan Parts Pack_
