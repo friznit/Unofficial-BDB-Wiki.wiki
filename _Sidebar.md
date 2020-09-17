@@ -22,6 +22,7 @@
    * [Atlas V](Atlas-V)
 * 3.125m
    * [LDC Titan](LDC)
+   * [Vulcan](Vulcan)
 * 3.75m
    * [Saturn C Series](Saturn-C)
    * [Saturn I](Saturn-I)
@@ -49,7 +50,6 @@
 ### Other (Non BDB)
 - - - -
 * [Delta IV](Delta-IV)
-* [Vulcan](Vulcan)
 * [Antares](Antares)
 * [H-II](H-II)
 * [Shuttle Derived LV](Shuttle-Derived-Launchers)
