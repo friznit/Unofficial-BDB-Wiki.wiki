@@ -3,7 +3,7 @@ Vulcan is derived from a mix of Delta IV and Atlas technology.  The first stage 
 
 The numbering convention for Vulcan is the same as Atlas V, with the first number referring to the fairing diameter, second being the number of boosters and third the number of engines on the upper stage.
 
-Mod: [Hephaistos](https://forum.kerbalspaceprogram.com/index.php?/topic/196738-110x-hephaistos-stockalike-ula-vulcan-official-stand-alone-bdb-expansion/) by Superpenguin160, designed to work alongside BDB
+Mod: [Hephaistos](https://forum.kerbalspaceprogram.com/index.php?/topic/196738-110x-hephaistos-stockalike-ula-vulcan-official-stand-alone-bdb-expansion/) by Superpenguin160 is a standalone expansion to BDB, designed to work either on its own or augmented with BDB parts.
 
 ## Variants
 
