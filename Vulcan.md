@@ -37,3 +37,5 @@ From top to bottom
 * Heat Shield 7.5m (place on top of RGU)
 * Mk4-R Radial-Mount Parafoil (place on bottom of RGU)
 * Hephaistos KE-4 "Amun" Liquid Engine (x2; fairings enabled)
+
+![front_Vulcan ACES 564 (BDB)_1](https://user-images.githubusercontent.com/12999059/93534094-4d646300-f93c-11ea-8d9f-737600eae3a7.png)
