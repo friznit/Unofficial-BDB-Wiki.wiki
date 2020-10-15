@@ -16,9 +16,7 @@ Tags: Bossart, SLV3X, CELV
 ## Basic Build Guide
 Atlas-Vega is a variant of Atlas LV3-C with a Vega (Vejur) second stage powered by a Vanguard (Viklun) first stage engine. In the three stage variant, a JPL 6K stage taken from Juno IV (Chryslus) can be added.  Vega is a drop in replacement for Centaur and uses the same interstage and fairing base under the avionics Unit. The 6K stage has an angled tank, engine and 4x Micro RCS booms.
 
-![image](https://user-images.githubusercontent.com/12999059/57979964-3ea22f00-7a1c-11e9-9280-ae553b02c8ee.png)
-
-![front_Atlas Vega_1](https://user-images.githubusercontent.com/12999059/66708729-2aedc100-ed4d-11e9-887f-9ca5bd80d8dd.png)
+![Atlas-Vega](https://user-images.githubusercontent.com/12999059/91436099-5a22f900-e85f-11ea-99b2-bcb2992dee29.png)
 
 The SLV-3X designation is reused often to refer to experimental designs.  The 1970 SLV-3X is a "fat" Atlas SLV-3C with expanded 2.5m diameter (KSP Scale) first stage tanks and an H-1D sustainer engine in place of the LR89-7.  A roll control system on the interstage is used in place of verniers.
 
