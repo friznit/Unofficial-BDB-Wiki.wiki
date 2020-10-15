@@ -6,3 +6,5 @@ The Keyhole (BDB Spyglass) family of optical reconnaissance satellites uses the 
 - The SRV is built as a stack from the top down.  It is recommended to put the Capsule pod's "Collect All" action in an Action Group.
 
 ![Spyglass](https://user-images.githubusercontent.com/12999059/88410362-325af400-cdce-11ea-9d6a-ddfd4c8492a0.png)
+
+![image](https://user-images.githubusercontent.com/12999059/75635036-c1425680-5c0a-11ea-8cc2-f3400a562350.png)
