@@ -9,7 +9,7 @@
    * [Jupiter/Juno II-IV](Jupiter)
    * [MX/Minotaur/Athena](Solids)
    * [Thor](Thor)
-   * [Delta](Delta II & III)
+   * [Delta II & III](Delta)
 * 1.875m
    * [Atlas](Atlas)
    * [Atlas (Unflown)](Atlas-Unflown)
