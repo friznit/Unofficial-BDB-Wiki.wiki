@@ -42,8 +42,16 @@
 - - - -
 * [Crew Modules](Crew-Modules)
 * [AORVs](AORV)
-* [Satellites](Satellites)
 * [GATV](GATV)
+* [Satellites](Satellites)
+   * [Explorer](Explorer)
+   * [Pioneer](Pioneer)
+   * [Ranger](Ranger)
+   * [OAO](OAO)
+   * [Nimbus](Nimbus)
+   * [Keyhole](Keyhole)
+   * [Communications](Communications)
+   * [Science & Exploration](Science)
 
 ### Stations
 - - - -
