@@ -18,7 +18,9 @@ Long Tank Thor uses Fenris tank parts but stretched using the config switches in
 - Daleth F Upper Stage uses the Daleth-E-210 Fuel Tank and a JA10-118-F10 "Hebel" Engine
 - CUSS (HOSS) Upper Stage uses the CUSS-1300 Fuel Tank and an Inon-R-10A "Isor" Engine (Inon-R-10A Config)
 
-![Agena D   HOSS Adapters](https://user-images.githubusercontent.com/12999059/70659623-6119c500-1c58-11ea-8f60-11f65c29c12f.png)
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/70659623-6119c500-1c58-11ea-8f60-11f65c29c12f.png" align="right" />
+</p>
 
 - Fairing Base
 - Upper Stage
