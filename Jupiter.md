@@ -11,7 +11,7 @@ Tags: Chryslus
 |---|---|---|---|---|
 |Juno II|Chryslus-3DS Polaris|Vincenza|||
 |Juno IVA|Chryslus-3DS Polaris|Chryslus-6K Seeker|Vicenza||
-|Juno IVB|Chryslus-3DS Polaris|Chryslus-45K Hunter|Chryslus-6K Seeker|_Vicenza_|
+|Juno IVB|Fenris-RL79-218 Odin|Chryslus-45K Hunter|Chryslus-6K Seeker|_Vicenza_|
 
 ## Basic Build Guide
 The Jupiter first stage tank and 6K third stage tank are under-fuelled by default.  Propellant loading should be adjusted depend on the mission profile with reduced upper stage loading offset by increased first stage propellant and vice-versa.
