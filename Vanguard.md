@@ -15,6 +15,4 @@ Tags: Viklun
 ## Basic Build Guide
 From top to bottom
 
-<p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/81665288-729a0f80-9438-11ea-8e8b-5b9ade8d7d71.png" align="right" />
-</p>
+![Vanguard SLV-7](https://user-images.githubusercontent.com/12999059/81665288-729a0f80-9438-11ea-8e8b-5b9ade8d7d71.png)
