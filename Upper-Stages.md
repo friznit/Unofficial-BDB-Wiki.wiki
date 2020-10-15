@@ -2,7 +2,7 @@
 * [Alpha (Able)](#Able)
 * [Alphastar (Ablestar)](#Ablestar)
 * [Belle (Agena)](#Agena)
-* [Belle SOT (Agena SOT)(#Agena-SOT)
+* [Belle SOT (Agena SOT)](#Agena-SOT)
 * [Daleth E/F (Delta E/F)](#Delta-E/F)
 * [Daleth K (Delta K)](#Delta-K)
 * [Vejur (Vega)](#Vega)
