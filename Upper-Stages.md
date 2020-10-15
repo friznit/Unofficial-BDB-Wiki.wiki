@@ -5,6 +5,7 @@
 * [Belle SOT (Agena SOT)](#Agena-SOT)
 * [Daleth E/F (Delta E/F)](#Delta-E/F)
 * [Daleth K (Delta K)](#Delta-K)
+* [CUSS (HOSS)](#HOSS)
 * [Vejur (Vega)](#Vega)
 * [Inon (Centaur)](#Centaur)
 * [Prometheus-T (Titan Transtage)](#Transtage)
@@ -69,26 +70,29 @@ Shuttle/Agena Upper Stage (Agena SOT) was a concept study for a re-usable space 
 
 ![Delta P-K Upper Stage](https://user-images.githubusercontent.com/12999059/68544864-2b668f80-03bf-11ea-84d4-c605d92daf05.png)
 
+## HOSS
+Hydrogen Oxygen Second Stage considered for Delta M upgrade with combinations of different SRBs (3x Castor 1 or Algol II plus 3/6x Castor 2);   0.938m or 1.875m fairing (from Titan 23C).
+
+![HOSS Upper Stage](https://user-images.githubusercontent.com/12999059/68545198-9b2a4980-03c2-11ea-8f36-52f4440069c0.png)
+
 ## Vega
 * Atlas-Vega
 
-![image](https://user-images.githubusercontent.com/12999059/57922003-a464ae80-7896-11e9-960e-4de486a6639a.png)
+![front_Vega_1](https://user-images.githubusercontent.com/12999059/91480916-8b211f00-e89b-11ea-9517-781f58b23dba.png)
 
 ## Centaur
 ### Centaur D
-Atlas Centaur D is the first operational Centaur upper stage featuring two RL10A-3 engines.
+Atlas Centaur D is the first operational Centaur upper stage featuring two RL10-A-3 engines.  Centaur D-1T, D-1A and D-1AR  include various improvements to avionics, launch vehicle and payload interfaces but for BDB purposes they are essentially the same.  Uniquely, Centaur D has jettisonable insulation to absorb heat and mitigate LH2 boil off during the launch phase.  It should be treated like a fairing and dumped in the upper atmosphere to save weight before the upper stage burn.
+
 * Atlas Centaur LV-3C, SLV-3C, G
-
-![image](https://user-images.githubusercontent.com/12999059/57922016-ae86ad00-7896-11e9-9139-2f4191bf16f1.png)
-
-### Centaur D-1A
-The improved Centaur D-1A uses an extended Inon-D3-1800 fuel tank powered by two RL10A-3 engines and is designed for use on both Atlas and Titan.
 * Atlas SLV-3D, G (Centaur D-1A / D-1AR)
 * Atlas I (Centaur I)
 * Titan IIIE Third Stage (Centaur D-1T)
 * Saturn IB-CE (as S-V Third Stage)
 * Titan 3L2 (Third Stage)
 * Saturn H03 (Third Stage)
+
+![Centaur D](https://user-images.githubusercontent.com/12999059/90961588-e1f4b600-e4a1-11ea-8461-c9cdfb0e7dfa.png)
 
 ### Centaur II
 Centaur II extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas IIIB) RL10A-4 engines, which can be upgraded to the RL10-A4-1N with extending nozzles for better efficiency.
@@ -110,13 +114,13 @@ Not to be confused with Atlas V Centaur, Centaur V is in development for the Vul
 Shuttle-Centaur (STS-Centaur) features a widened upper tank to fit the shuttle cargo bay.
 * Space Shuttle
 
-![image](https://user-images.githubusercontent.com/12999059/57922040-be05f600-7896-11e9-936a-141b6f7363b8.png)
+![front_Centaur G_1](https://user-images.githubusercontent.com/12999059/92396180-81f64480-f11c-11ea-8348-0e21a83c66c1.png)
 
 ### Centaur G' / T
 Centaur G Prime features a stretched tank.  Centaur T is a modified version for use on Titan IV.  Both use the RL-10A-3 engine. Later versions of the Centaur T are upgraded with RL10-A4 engines.
 * Titan IV
 
-![image](https://user-images.githubusercontent.com/12999059/57922630-14bfff80-7898-11e9-975c-1b50a15fa986.png)
+![front_Centaur G_2](https://user-images.githubusercontent.com/12999059/92396190-86226200-f11c-11ea-9596-7ffe2b7021fe.png)
 
 
 ## Transtage
