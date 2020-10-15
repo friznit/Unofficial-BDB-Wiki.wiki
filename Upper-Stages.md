@@ -22,7 +22,7 @@
 * Juno I
 * Juno II
 
-![image](https://user-images.githubusercontent.com/12999059/57921791-20aac200-7896-11e9-971a-286098f6a61e.png)
+![front_Sergeant_1](https://user-images.githubusercontent.com/12999059/85875538-452cd980-b7cc-11ea-8bea-b1df63a816a1.png)
 
 ## Able
 ### Able
