@@ -22,6 +22,7 @@ Long Tank Thor uses Fenris tank parts but stretched using the config switches in
 <IMG SRC="https://user-images.githubusercontent.com/12999059/70659623-6119c500-1c58-11ea-8f60-11f65c29c12f.png" align="right" />
 </p>
 
+From Top to Bottom:
 - Fairing Base
 - Upper Stage
 - Interstage
@@ -52,6 +53,7 @@ Delta 5000 series | RS-27 | Dioscuri 4A | DalethK |
 - Daleth P Upper Stage uses the Daleth-P-180 Fuel Tank and a RW-ATR2201 "Lysenko" Engine
 - Daleth K Upper Stage uses the Daleth-K-240 Fuel Tank and a JA10-118-K11 "Noshem" Engine
 
+From Top to Bottom:
 - Fairing Base
 - Upper Stage
 - Daleth-K Interstage
