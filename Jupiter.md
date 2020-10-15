@@ -14,30 +14,39 @@ Tags: Chryslus
 |Juno IVB|Chryslus-3DS Polaris|Chryslus-45K Hunter|Chryslus-6K Seeker|_Vicenza_|
 
 ## Basic Build Guide
-From top to bottom
+The Jupiter first stage tank and 6K third stage tank are under-fuelled by default.  Propellant loading should be adjusted depend on the mission profile with reduced upper stage loading offset by increased first stage propellant and vice-versa.
 
-<p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/60352183-38aa5100-99bf-11e9-9096-982bae2f9baf.png" align="right" />
-</p>
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/96153801-026f4880-0f06-11eb-95a0-c5d5375d5d18.png
 " align="right" />
 </p>
 
-### Upper Stages
-* Vicenza
-+ Chryslus-320 fuel tank
-+ Chryslus-6K Seeker liquid engine
-- Fenris-125 stacker decoupler
-- Chryslus-700 long fuel tank
-- Chryslus-45K Hunter liquid engine
+### Fourth Stage
+- "Vicenza" SRM cluster & payload
+
+### Third Stage
+- BD-SPD-05 Decoupler
+- Chryslus-IVA-160 Liquid Fuel Tank
+- Chryslus-IV-K6 "Seeker" Liquid Engine
+- Chryslus-IVB-SIA 1.25m Structural Interstage (Short part switch)
+
+### Second Stage
+- Chryslus-IVB-440 Liquid Fuel Tank
+- Chryslus-IVB-EMS 1.25m Engine Mount
+- Chryslus-IV-K45 "Hunter" Liquid Engine
+- Chryslus-IVB-SIA 1.25m Structural Interstage (Long part switch)
 
 ### First Stage
-* Fenris-125 stacker decoupler
-* Chryslus-5SA structual adapter
-* Chryslus-700 short fuel tank
-* Chryslus-1200 fuel tank
-* Chryslus engine fairing
-* 1x Chryslus-EE5 Rhesus Vernier Engine side attached
-* Chryslus-3DS Polaris engine
-* _Optional:_ 2/4x Dioscuri-1 Solid Rocket Boosters
+- Chryslus-IIAGC Guidance Unit
+- Chryslus-2000 Liquid Fuel Tank
+- Chryslus-EF Engine Fairing
+- RL79 Liquid Engine (Chryslus-3DS "Polaris" & Jupiter Exhaust part switch)
+- Chryslus-EE5 "Rhesus" Vernier Exhaust Engine (placed on engine fairing and lined up with the exhaust on the Polaris)
+
+### Boosters
+- Dioscuri-ESMR Radial Decoupler (in 4x Symmetry)
+- Dioscuri Solid Rocket Booster (Dioscuri-1 part switch)
+
+![image](https://user-images.githubusercontent.com/12999059/96154441-b7096a00-0f06-11eb-8434-0556e36894ce.png)
+
+_Juno II_
