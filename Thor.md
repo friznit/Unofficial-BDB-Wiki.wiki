@@ -10,6 +10,8 @@ The fuel volume of the Fenris-Alpha fuel tank should be set to "Able" or "Delta"
 
 Tags: Fenris
 
+## Variants
+
 Variants | First Stage | Boosters | Second Stage | Third Stage |
 -- | -- | -- | -- | --
 Thor Able       | LR79-NA11 (with 4x fins) | | Fenris-LCE Structural Adapter + Fenris-SIF Interstage (Able Config); Alpha Upper Stage |  |
@@ -31,6 +33,8 @@ _Thor-Able_ rocket.  _Thor-Delta_ (which came to be known as simply Delta) is a 
 Originally called Thor-Delta (BDB Daleth) because the upper stage was the fourth iteration after Able, Able-Star and Agena, the rocket soon became known simply as Delta to distinguish it from the USAF programme that continued to develop Thor.
 
 Tags: Daleth
+
+##  Variants
 
 Variants | First Stage | Boosters | Second Stage | Third Stage |
 -- | -- | -- | -- | --
