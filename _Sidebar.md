@@ -9,7 +9,7 @@
    * [Jupiter/Juno II-IV](Jupiter)
    * [MX/Minotaur/Athena](Solids)
    * [Thor](Thor)
-   * [Long Tank Thor](LTT)
+   * [Long Tank Thor](Long-Tank-Thor)
    * [Delta II & III](Delta)
 * 1.875m
    * [Atlas](Atlas)
