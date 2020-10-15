@@ -10,9 +10,9 @@ Tags: Viklun
 |Vanguard TV-3| |Staara-20-II-A SRM (33-KS-2800 Config)|
 |Vanguard TV-4| |Staara-20|
 |Vanguard SLV-4| |Staara-20|
-|Vanguard TV-7| |Staara-20 (X-248 Config)|
+|Vanguard SLV-7| |Staara-20 (X-248 Config)|
 
 ## Basic Build Guide
-From top to bottom
+SLV-7 with Vanguard 3 satellite
 
 ![Vanguard SLV-7](https://user-images.githubusercontent.com/12999059/81665288-729a0f80-9438-11ea-8e8b-5b9ade8d7d71.png)
