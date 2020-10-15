@@ -2,6 +2,7 @@
 * [Alpha (Able)](#Able)
 * [Alphastar (Ablestar)](#Ablestar)
 * [Belle (Agena)](#Agena)
+* [Belle SOT (Agena SOT)(#Agena-SOT)
 * [Daleth E/F (Delta E/F)](#Delta-E/F)
 * [Daleth K (Delta K)](#Delta-K)
 * [Vejur (Vega)](#Vega)
@@ -43,33 +44,30 @@ _Able/Delta & Delta B_
 ![Ablestar Upper Stage](https://user-images.githubusercontent.com/12999059/68544850-1db10a00-03bf-11ea-806a-9833f4116564.png)
 
 ## Agena
-### Agena-A
-* Atlas LV-3A
-* Thor
+* Atlas LV-3A, Thor (Agena A & B)
+* Atlas SLV-3A/B (Agena D)
+* Thorad-Agena (Agena D)
+* Titan IIIB (Agena D)
 
-![image](https://user-images.githubusercontent.com/12999059/57924101-14296800-789c-11e9-8de0-24aec423367e.png)
+![Agena Upper Stages](https://user-images.githubusercontent.com/12999059/70659629-6414b580-1c58-11ea-9692-e9de4e72e067.png)
 
-### Agena-B
-* Atlas LV-3A
-* Thor
+## Agena-SOT
+Shuttle/Agena Upper Stage (Agena SOT) was a concept study for a re-usable space tug on the Shuttle.  Take an Agena D, add 6 to 8 strap-on drop tanks (SOT), a modified engine and a helical antenna for long range comms.
 
-![Belle B](https://user-images.githubusercontent.com/12999059/57924061-f6f49980-789b-11e9-8c2f-e97aca8b6048.png)
+![front_Agena SOTS Upper Stage_1](https://user-images.githubusercontent.com/12999059/88390209-d4b7af00-cdaf-11ea-8ad9-561b1f7c35d4.png)
 
-### Agena-D
-* Atlas SLV-3A/B
-* Thorad-Agena
-* Titan IIIB
+## Delta-E/F
+* Delta E-N (Delta E)
+* Delta 300, Delta 900 (Delta F)
 
-![image](https://user-images.githubusercontent.com/12999059/57921923-6c5d6b80-7896-11e9-800f-1c93e5d6da90.png)
-
-### Delta-E/F
 ![Delta E-F Upper Stage](https://user-images.githubusercontent.com/12999059/68544857-24d81800-03bf-11ea-8ed4-90102c6a581d.png)
 
 ## Delta-K
-* Delta 2000
-* Delta II-6K, 7K, 7K Heavy
+* Delta 1000, 2000 (Delta P)
+* Delta 3000, 4000, 5000 (Delta K)
+* Delta II-6000, 7000 (Delta K)
 
-![image](https://user-images.githubusercontent.com/12999059/57921986-931ba200-7896-11e9-8611-6b3a69286f55.png)
+![Delta P-K Upper Stage](https://user-images.githubusercontent.com/12999059/68544864-2b668f80-03bf-11ea-84d4-c605d92daf05.png)
 
 ## Vega
 * Atlas-Vega
