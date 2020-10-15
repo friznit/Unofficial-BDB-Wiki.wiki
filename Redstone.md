@@ -1,6 +1,9 @@
  ## Background
 The Restone (BDB Etoh) family of rockets were derived from the PGM-11 ballistic missile.  Jupiter-A and -C were sounding rockets use to test components and early re-entry vehicles.  Juno 1, a derivative of Jupiter-C, launched Explorer 1, the first US orbital satellite in 1958.  Sparta launched from the Woomera Test Range in Australia as part of a joint US-UK-AUS research programme in 1966.  Mercury-Redstone Launch Vehicle (MRLV) carried the first US astronauts into space in 1961.
 
+![front_Jupiter-A_Sketch](https://user-images.githubusercontent.com/12999059/70802868-90d8e200-1daa-11ea-84b9-91bf03a0d8a5.png)
+_Jupiter A_
+
 Tags: Etoh
 
 ## Variants
@@ -13,38 +16,10 @@ Tags: Etoh
 |Mercury-Redstone|Etoh-1400+Etoh-400||Hermes Crew Capsule| 
 
 ## Basic Build Guide
-From top to bottom
+Attach the fins individually and then match up the paint scheme with the engine mount.  Juno I's spin table functionality requires the Dock Rotate mod.
 
-<p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/72464236-c79c8080-37cc-11ea-9d52-11ff0f5c5f33.png" align="right" />
-</p>
+![front_Jupiter-C_2](https://user-images.githubusercontent.com/12999059/85875528-3e05cb80-b7cc-11ea-9dc4-f06c17470b7f.png)
+_Juno I (Jupiter-C derived) & Mercury Redstone Launch Vehicle_
 
-### Fourth Stage
-- "Vicenza" SRM cluster & payload
-
-### Third Stage
-- BD-SPD-05 Decoupler
-- Chryslus-IVA-160 Liquid Fuel Tank
-- Chryslus-IV-K6 "Seeker" Liquid Engine
-- Chryslus-IVB-SIA 1.25m Structural Interstage (Short part switch)
-
-### Second Stage
-- Chryslus-IVB-440 Liquid Fuel Tank
-- Chryslus-IVB-EMS 1.25m Engine Mount
-- Chryslus-IV-K45 "Hunter" Liquid Engine
-- Chryslus-IVB-SIA 1.25m Structural Interstage (Long part switch)
-
-### First Stage
-- Chryslus-IIAGC Guidance Unit
-- Chryslus-2000 Liquid Fuel Tank
-- Chryslus-EF Engine Fairing
-- RL79 Liquid Engine (Chryslus-3DS "Polaris" & Jupiter Exhaust part switch)
-- Chryslus-EE5 "Rhesus" Vernier Exhaust Engine (placed on engine fairing and lined up with the exhaust on the Polaris)
-
-### Boosters
-- Dioscuri-ESMR Radial Decoupler (in 4x Symmetry)
-- Dioscuri Solid Rocket Booster (Dioscuri-1 part switch)
-
-![image](https://user-images.githubusercontent.com/12999059/57970459-62f8ff80-7979-11e9-9c78-cfae4373467c.png)
-
-_Jupiter-A & Jupiter-C MRLV (Mercury-Redstone)_
+![front_SPARTA WRESAT_2](https://user-images.githubusercontent.com/12999059/70802920-b36afb00-1daa-11ea-8a9f-763cd14cc8d0.png)
+SPARTA WRESAT
