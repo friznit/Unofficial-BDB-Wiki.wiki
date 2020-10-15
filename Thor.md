@@ -26,3 +26,25 @@ Thor-Agena B/D (TAT) | LR79-NA13 | 3x Dioscuri 1 | Fenris-MCA Structural Adapter
 ![Thor Able Build Guide](https://user-images.githubusercontent.com/12999059/95677157-87cbc380-0bbb-11eb-8d88-2dcf891af5ac.png)
 
 _Thor-Able_ rocket.  _Thor-Delta_ (which came to be known as simply Delta) is a similar build except the upper stage uses the longer Fenris Alpha II 120 Liquid Fuel Tank and Fenris Alpha Interstage with the part switch set to 'Delta'.
+
+## Delta
+Originally called Thor-Delta because the upper stage was the fourth iteration after Able, Able-Star and Agena, the rocket soon became known simply as Delta to distinguish it from the USAF programme that continued to develop Thor.
+
+Tags: Daleth
+
+Variants | First Stage | Boosters | Second Stage | Third Stage |
+-- | -- | -- | -- | --
+Thor-Delta | LR79-NA11 with fins | |  Fenris-LCE Structural Adapter + Fenris-SIF Interstage (Delta Config); Alpha Upper Stage | Staara-20-IIA SRM (Optional) |
+Delta A    | LR79-NA11 | | Fenris-MCA Structural Adapter + Fenris-SIF Interstage (Delta Config); Alpha Upper Stage | Staara-20-IIA SRM (Optional) |
+Delta B/C/C1 | LR79-NA11 | | Same as Delta A but with Daleth B Upper Stage | Staara-20-IIA SRM (Optional) |
+Delta D (TAD) | LR79-NA13 | 3x Dioscuri 1 | Same as Delta B | Staara-20-IIA SRM (Optional) |
+Delta E (TAID) | LR79-NA13 | 3x Dioscuri 1 | Fenris-MCA Structural Adapter + Fenris-SSI Interstage; Daleth E Upper Stage | Staara-20-IIA SRM |
+Delta G (TAID) | LR79-NA13 | 3x Dioscuri 1 | No upper stage | |
+Delta J (TAID) | LR79-NA13 | 3x Dioscuri 1 | Same as Delta E | Staara-37DV |
+
+## Basic Build Guide
+The Delta series uses the same tankage as Thor with variants to the upper stages and structural adapters.
+* Daleth B Upper Stage uses the Daleth-B-85 Fuel Tank with a JA10 "Alpha" Engine (Daleth-12-118D Config)
+* Daleth E Upper Stage uses the Daleth-E-210 Fuel Tank with a JA10 "Alphastar" Engine (Fenris-18-118E Config)
+
+![Delta B E Adapters](https://user-images.githubusercontent.com/12999059/70659602-54956c80-1c58-11ea-8bc7-6bdb5079c871.png)
