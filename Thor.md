@@ -1,46 +1,28 @@
  ## Background
-Derived from the PGM-17 Thor intermediate-range ballistic missile, the Thor (BDB Fenris) rocket was the first in a family of space launch vehicles that evolved through four major iterations.  Thor-Delta featured the Delta upper stage, which was an upgraded AJ10-118 engine on the original Vanguard Able, and eventually the whole rocket came to be known as just Delta.  The last derivative of Thor was finally retired in 2018.
+Derived from the PGM-17 Thor intermediate-range ballistic missile, the Thor (BDB Fenris) rocket was the first in a family of space launch vehicles that evolved through four major iterations. Thor-Delta (BDB Daleth) was so-named because it was the fourth Thor-based space launch vehicle after Thor Able, Thor Able-Star, and Thor Agena and eventually the whole rocket came to be known as just Delta. The last derivative of Thor was finally retired in 2018.
 
-Tags: Fenris, Daleth
+There are a huge number of variants as the rocket is continuously upgraded over time with stretched fuel tanks, new engines, upper stages and solid rocket boosters. Most parts have Variant Part Switches in the Part Action Window and the correct variant to select is indicated in parentheses in the build guides.
 
-## Variants
+## Thor
+The fuel volume of the Fenris-Alpha fuel tank should be set to "Able" or "Delta" respectively.  The optional "Stock" setting matches standard stock fuel levels for this size of tank but may imbalance rocket performance.
 
-|Launch Vehicle|First Stage|Second Stage|Third Stage|
-|---|---|---|---|
-|Thor-Able|Fenris|Alpha||
-|Thor-Ablestar|Fenris|Alphastar||
-|Thor-Burner|Fenris|Staara-37BV||
-|Thor-Agena|Fenris|Belle A/B/D||
-|Thor-Delta|Fenris|Daleth|Staara-20-IIA|
-|Thrust Augmented Thor (TAT)|Fenris|3x Dioscuri SRB|Belle A/B/D|
-|Long Tank Thor (LTT)|Fenris Long Tank|Belle A/B/D||
-|Thorad-Agena SLV-2G/H (LTTAT)|Fenris Long Tank|3x Dioscuri 1/2 SRB|Belle D|
+![image](https://user-images.githubusercontent.com/12999059/75635001-893b1380-5c0a-11ea-8f12-36dd9ba292e4.png)
+
+Tags: Fenris
+
+Variants | First Stage | Boosters | Second Stage | Third Stage |
+-- | -- | -- | -- | --
+Thor Able       | LR79-NA11 (with 4x fins) | | Fenris-LCE Structural Adapter + Fenris-SIF Interstage (Able Config); Alpha Upper Stage |  |
+Thor Able-Star  | LR79-NA11 | | Fenris-MCA Structural Adapter + Fenris-SSI Interstage; Alphastar Upper Stage |  |
+Thor Burner 2   | LR79-NA11 | | Staara 37B + 3-Axis Control | Staara 26B (Burner 2A) |
+Thor Agena-A    |LR79-NA11 | | Belle-A Interstage; Belle-A Upper Stage | |
+Thor Agena-B/D  |LR79-NA11 | | Fenris-MCA Structural Adapter + Belle Interstage; Belle-B/D Upper Stage| |
+Thor-Agena B/D (TAT) | LR79-NA13 | 3x Dioscuri 1 | Fenris-MCA Structural Adapter + Belle Interstage; Belle-B/D Upper Stage | |
 
 ## Basic Build Guide
-From top to bottom
+* The Alpha Upper Stage uses the Fenris/Alpha-60 Fuel Tank and JA10 "Alpha" Engine (Easton-12-37 Config).
+* Alpha-Star uses the short Fenris/Alphastar-160 Fuel Tank and JA10 "Alphastar" Engine (Fenris-18-104 Config).
 
-### Upper Stages
-* Alpha
-* Alphastar
-* Staara-37BV PAM
-* Belle
-* Daleth
+![Thor Able Build Guide](https://user-images.githubusercontent.com/12999059/95677157-87cbc380-0bbb-11eb-8d88-2dcf891af5ac.png)
 
-### First Stage
-* Fenris-860 Adapter fuel tank
-* Fenris-880 Liquid fuel tank
-* Fenris-360 Liquid fuel Tank
-* Fenris-215 "Odin" Liquid engine
-* 4x Fenris-TF Aerodynamic fins placed at 45 degree angles around the base
-* 3x Dioscuri SRB for Thrust Augmented Thor (TAT)
-
-![Fenris Alpha](https://user-images.githubusercontent.com/12999059/58274719-587ca280-7d8b-11e9-9deb-d57dbbed116d.png)
-
-### Other Builds
-* Long Tank Thor swaps out the tapered adapter tank for a cylindrical tank and both main tanks are extended
-* Thorad-Agena or Long Tank Thrust Augmented Thor (LTTAT), adds 3x Dioscuri 1 (for the SLV-2G) or Dioscuri 2 (for the SLV-2H)
-
-![image](https://user-images.githubusercontent.com/12999059/58369269-fc7f5e80-7eef-11e9-93a9-447a1523e930.png)
-![image](https://user-images.githubusercontent.com/12999059/58369304-63047c80-7ef0-11e9-9e3f-9c9e702146e6.png)
-
-_Delta 1000 "Straight Eight" & Thorad-Agena_
+_Thor-Able_ rocket.  _Thor-Delta_ (which came to be known as simply Delta) is a similar build except the upper stage uses the longer Fenris Alpha II 120 Liquid Fuel Tank and Fenris Alpha Interstage with the part switch set to 'Delta'.
