@@ -14,7 +14,7 @@ Tags: Hermes
 _One man Mercury lab concept intended to be launched on an Atlas-Agena LV-3A_
 
 ## Gemini
-Bridging the gap between Hermes (Mercury) and Kane (Apollo), the two man Leo (Gemini) Command Pod introduces a number of innovations including a docking port and a service module that also serves as an adaptor for the Titan II Gemini Launch Vehicle.
+Bridging the gap between Hermes (Mercury) and Kane (Apollo), the two man Leo (Gemini) Command Pod introduces a number of innovations including a docking port and a service module that also serves as an adaptor for the Titan II Gemini Launch Vehicle.  A variety of extras are available, including a "Rumble Seat" crew extension, Lunar Flyby concept and the Shuguang and Arrow alternate history versions of Gemini.
 
 Tags: Leo
 
