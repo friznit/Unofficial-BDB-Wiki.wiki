@@ -42,6 +42,7 @@ _Delta 904_
 ## Extended Long Tank Thor
 Delta 1000 series combines an extended first stage tank with a new Delta P second stage and an 8-foot diameter payload fairing giving it the nickname "Straight-Eight."  Later variants of ELTT introduce the RS27 engine, Delta K second stage and upgraded Castor IV Solid Rocket Boosters.  Refer to the [Delta numbering scheme](https://en.wikipedia.org/wiki/Delta_(rocket_family)#Delta_numbering_system) for details of the naming convention.  The 2000 series onwards started to introduce the distinctive blue colour to the rocket.
 
+## Variants
 Variants | First Stage | Boosters | Second Stage | Third Stage |
 -- | -- | -- | -- | --
 Delta 1910 'Straight Eight' | LR79-NA13 | 9x Dioscuri 2 | Daleth P |
