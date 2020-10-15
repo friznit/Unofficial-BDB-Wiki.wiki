@@ -20,7 +20,9 @@ Tags: Etoh
 Attach the fins individually and then match up the paint scheme with the engine mount.  Juno I's spin table functionality requires the Dock Rotate mod.
 
 ![front_Jupiter-C_2](https://user-images.githubusercontent.com/12999059/85875528-3e05cb80-b7cc-11ea-9dc4-f06c17470b7f.png)
+
 _Juno I (Jupiter-C derived) & Mercury Redstone Launch Vehicle_
 
 ![front_SPARTA WRESAT_2](https://user-images.githubusercontent.com/12999059/70802920-b36afb00-1daa-11ea-8a9f-763cd14cc8d0.png)
+
 SPARTA WRESAT
