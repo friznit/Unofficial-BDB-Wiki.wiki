@@ -2,7 +2,8 @@
 * [Alpha (Able)](#Able)
 * [Alphastar (Ablestar)](#Ablestar)
 * [Belle (Agena)](#Agena)
-* [Daleth (Delta)](#Delta-K)
+* [Daleth E/F (Delta E/F)](#Delta-E/F)
+* [Daleth K (Delta K)](#Delta-K)
 * [Vejur (Vega)](#Vega)
 * [Inon (Centaur)](#Centaur)
 * [Prometheus-T (Titan Transtage)](#Transtage)
@@ -25,20 +26,21 @@
 ![front_Sergeant_1](https://user-images.githubusercontent.com/12999059/85875538-452cd980-b7cc-11ea-8bea-b1df63a816a1.png)
 
 ## Able
-### Able
 * Vanguard
 * Atlas-Able
 * Thor-Able
 * Delta B, C, D
 
-![image](https://user-images.githubusercontent.com/12999059/57921820-37e9af80-7896-11e9-8473-fea7fdb1cfae.png)
+![Able-Delta-Delta B Upper Stage](https://user-images.githubusercontent.com/12999059/68544825-ef332f00-03be-11ea-94d8-223bad83db58.png)
 
-### Ablestar
+_Able/Delta & Delta B_
+
+## Ablestar
 * Thor-Ablestar
 * Thor-Delta
 * Delta 0100, 1000, E, G, L, M, N
 
-![image](https://user-images.githubusercontent.com/12999059/57921858-4768f880-7896-11e9-905e-4872178e39a7.png)
+![Ablestar Upper Stage](https://user-images.githubusercontent.com/12999059/68544850-1db10a00-03bf-11ea-806a-9833f4116564.png)
 
 ## Agena
 ### Agena-A
@@ -59,6 +61,9 @@
 * Titan IIIB
 
 ![image](https://user-images.githubusercontent.com/12999059/57921923-6c5d6b80-7896-11e9-800f-1c93e5d6da90.png)
+
+### Delta-E/F
+![Delta E-F Upper Stage](https://user-images.githubusercontent.com/12999059/68544857-24d81800-03bf-11ea-8ed4-90102c6a581d.png)
 
 ## Delta-K
 * Delta 2000
