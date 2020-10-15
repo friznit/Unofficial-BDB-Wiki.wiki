@@ -1,5 +1,5 @@
  ## Background
-Derived from the PGM-17 Thor intermediate-range ballistic missile, the Thor (BDB Fenris) rocket was the first in a family of space launch vehicles that evolved through four major iterations. Thor-Delta (BDB Daleth) was so-named because it was the fourth Thor-based space launch vehicle after Thor Able, Thor Able-Star, and Thor Agena and eventually the whole rocket came to be known as just Delta. The last derivative of Thor was finally retired in 2018.
+Derived from the PGM-17 Thor intermediate-range ballistic missile, the Thor (BDB Fenris) rocket was the first in a family of space launch vehicles that evolved through four major iterations. Originally intended as an interim general purpose vehicle, Thor and its descendant saw over 300 launches with a 95% success rate.  The last derivative of Thor was finally retired in 2018.
 
 There are a huge number of variants as the rocket is continuously upgraded over time with stretched fuel tanks, new engines, upper stages and solid rocket boosters. Most parts have Variant Part Switches in the Part Action Window and the correct variant to select is indicated in parentheses in the build guides.
 
@@ -28,7 +28,7 @@ Thor-Agena B/D (TAT) | LR79-NA13 | 3x Dioscuri 1 | Fenris-MCA Structural Adapter
 _Thor-Able_ rocket.  _Thor-Delta_ (which came to be known as simply Delta) is a similar build except the upper stage uses the longer Fenris Alpha II 120 Liquid Fuel Tank and Fenris Alpha Interstage with the part switch set to 'Delta'.
 
 ## Delta
-Originally called Thor-Delta because the upper stage was the fourth iteration after Able, Able-Star and Agena, the rocket soon became known simply as Delta to distinguish it from the USAF programme that continued to develop Thor.
+Originally called Thor-Delta (BDB Daleth) because the upper stage was the fourth iteration after Able, Able-Star and Agena, the rocket soon became known simply as Delta to distinguish it from the USAF programme that continued to develop Thor.
 
 Tags: Daleth
 
