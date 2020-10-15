@@ -19,6 +19,10 @@ From top to bottom
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/60352183-38aa5100-99bf-11e9-9096-982bae2f9baf.png" align="right" />
 </p>
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/96153801-026f4880-0f06-11eb-95a0-c5d5375d5d18.png
+" align="right" />
+</p>
 
 ### Upper Stages
 * Vicenza
