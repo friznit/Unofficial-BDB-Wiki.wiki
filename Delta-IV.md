@@ -23,7 +23,7 @@ Place the radial decouplers in 2x symmetry then add the CBC's individually so th
 _Delta IV M, Delta IV M+ (5,2) & Delta IV H_
 
 ## Legacy Builds
-For posterity!
+Old kit bash builds for posterity.  Delta IV M using BDB LDC parts and an alternative build using Restock.
 
 ![BDB Delta IV M](https://user-images.githubusercontent.com/12999059/88919170-906e5800-d262-11ea-9ec9-f2aa04b4746e.png)
 ![Delta IV M](https://user-images.githubusercontent.com/12999059/58039900-f7a35f00-7b2b-11e9-817e-0d340c5914c4.png)
