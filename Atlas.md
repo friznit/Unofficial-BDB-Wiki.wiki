@@ -1,5 +1,15 @@
 ## Background
-Originally designed as an ICBM, the [iconic Atlas rocket](https://www.spacelaunchreport.com/atlasflew.html) (BDB Bossart) launched the first four American astronauts into orbit in Project Mercury.  Atlas D derived variants have a unique stage and a half design. As a rough guide, jettison the booster stage at 2.5 to 3Gs or with 30 seconds of fuel remaining.  Burn time will extend to about 2 minutes at around 1G.  Refer to [Atlas payload performance graphs](https://github.com/CobaltWolf/Bluedog-Design-Bureau/wiki/Atlas-Payload-Performance) for specifics.
+Originally designed as an ICBM, the [iconic Atlas rocket](https://www.spacelaunchreport.com/atlasflew.html) (BDB Bossart) launched the first four American astronauts into orbit in Project Mercury.  Atlas D derived variants have a unique stage and a half design, jettisoning the booster engines to save weight and using the sustainer engine alone to finalise orbit.  As a rough guide, jettison the booster stage at 2.5 to 3Gs or with 30 seconds of fuel remaining.  Burn time will extend to about 2 minutes at around 1G.
+
+For a more precise estimate of when to stage the booster skirt for a given payload:
+1. Build the rocket with payload in the VAB
+1. Remove the booster skirt with its engines
+1. Reduce fuel in first stage until TWR is just great than 1
+1. Re-attach the booster skirt and make a note of the time remaining in stage burn (e.g. 30s)
+1. Refuel the tanks
+1. Launch and stage at the noted time remaining
+
+Refer to [Atlas payload performance graphs](https://github.com/CobaltWolf/Bluedog-Design-Bureau/wiki/Atlas-Payload-Performance) for specifics.
 
 Tags: Bossart
 
