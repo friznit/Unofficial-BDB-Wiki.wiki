@@ -11,7 +11,7 @@ Variants | First Stage | Boosters | Second Stage | Third Stage |
 Delta IV M         | RS-68  |           | DCSS-4 RL10B-2 |
 Delta IV M+ (4,2)  | RS-68A | 2x GEM-60 | DCSS-4 RL10B-2 |
 Delta IV M+ (5,4)  | RS-68A | 4x GEM-60 | DCSS-5 RL10B-2 |
-Delta IV H         | RS-68A | 2x CBC    | DCSS-5 RL10B-2 |
+Delta IV H         | RS-68A | 2x CBC    | DCSS-5 RL10B-2 | Star 48 (optional)
 
 ## Basic Build Guide
 Place the radial decouplers in 2x symmetry then add the CBC's individually so the raceways and pipes all face the same way.  Switch on the side node on the Upper Liquid Fuel Tank to attach it to the decoupler.
