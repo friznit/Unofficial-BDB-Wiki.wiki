@@ -3,7 +3,7 @@
 * [Alphastar (Ablestar)](#Ablestar)
 * [Belle (Agena)](#Agena)
 * [Belle SOT (Agena SOT)](#Agena-SOT)
-* [Daleth E/F (Delta E/F)](#Delta-E/F)
+* [Daleth E/F (Delta E/F)](#Delta-EF)
 * [Daleth K (Delta K)](#Delta-K)
 * [CUSS (HOSS)](#HOSS)
 * [Vejur (Vega)](#Vega)
