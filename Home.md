@@ -52,6 +52,8 @@ BDB uses [Kerbalised names](BDB-Names) by default but there is an optional Real 
 ## Into the Modern Era
 [![Icon_Mx](https://user-images.githubusercontent.com/12999059/64899202-384a5980-d682-11e9-81c7-05b3fdb92189.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Solids "MX")
 [![Icon_AtlasV](https://user-images.githubusercontent.com/12999059/64911082-4d23fd00-d715-11e9-81a6-0070a1c8685d.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Atlas-V "Muo")
+[![Icon_DeltaIV](https://user-images.githubusercontent.com/12999059/96375220-85dfa280-116f-11eb-9067-6f8b813fdfa3.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Delta-IV)
+[![Icon_Vulcan](https://user-images.githubusercontent.com/12999059/96375221-88da9300-116f-11eb-9c5d-b09a2e724fe0.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Vulcan)
 
 ## Upper Stages & Crew Modules
 [![Icon_upper](https://user-images.githubusercontent.com/12999059/64911052-0e8e4280-d715-11e9-85a2-11e7051c38c9.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Upper-Stages)
