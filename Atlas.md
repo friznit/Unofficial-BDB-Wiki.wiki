@@ -9,7 +9,7 @@ For a more precise estimate of when to stage the booster skirt for a given paylo
 1. Refuel the tanks
 1. Launch and stage at the noted time remaining
 
-Refer to [Atlas payload performance graphs](https://github.com/CobaltWolf/Bluedog-Design-Bureau/wiki/Atlas-Payload-Performance) for specifics.
+[![Icon_Atlas_Payload](https://user-images.githubusercontent.com/12999059/96424799-21662700-11f3-11eb-906d-1e1976d8b050.png)](Atlas-Payload-Performance)
 
 Tags: Bossart
 
