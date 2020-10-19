@@ -10,6 +10,7 @@ For a more precise estimate of when to stage the booster skirt for a given paylo
 1. Launch and stage at the noted time remaining
 
 Refer to Marcelo Silveira's Atlas Payload Performance graphs for further details.
+
 [![Icon_Atlas_Payload](https://user-images.githubusercontent.com/12999059/96424799-21662700-11f3-11eb-906d-1e1976d8b050.png)](Atlas-Payload-Performance)
 
 Tags: Bossart
