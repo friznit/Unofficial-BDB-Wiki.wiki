@@ -67,7 +67,7 @@
 * [International Space Station](International-Space-Station)
 
 ### Reference
-* [Launching and Trajectories](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Launching-and-Trajectories)
+* [Launching and Trajectories](Launching-and-Trajectories)
 * [Payload Performance](Payload-Performance)
 * [Atlas Payload Performance](Atlas-Payload-Performance)
 * [Procedural Fairings Settings](Proc-Fairings)
