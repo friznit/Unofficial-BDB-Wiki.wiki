@@ -27,16 +27,13 @@ From top to bottom
 <IMG SRC="https://user-images.githubusercontent.com/12999059/57931934-8ce6ef00-78b1-11e9-8576-5718fc7b987f.png" align="right" />
 </p>
 
-### Upper Stage
 * Staara-10-LYC or Staara-20-IIA for the Scout B-1 and later variants
-* Viklun-3125 Fairing Base
-### Interstages
+* 0.625m Fairing Base
 * Staara-31-IIIA
-* Viklun 0.625m Decoupler
-* Discouri-4 SRM
-* Fenris 0.9375m Decoupler
-### First Stage
-* Dioscuri-MGU27 SRB
+* 0.625m Decoupler
+* Discouri-4 "Dzira" SRM
+* 0.9375m Decoupler
+* Dioscuri-MGU27 "Persei" SRB
 * 4x Dioscuri-AFD1 Control Surfaces
 
 \
