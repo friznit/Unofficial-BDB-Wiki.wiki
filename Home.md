@@ -1,3 +1,7 @@
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/64909808-8c981c80-d708-11e9-8c31-afa5d027484a.png" align="center" />
+</p>
+
 ![image](https://user-images.githubusercontent.com/12999059/64909808-8c981c80-d708-11e9-8c31-afa5d027484a.png)
 
 ![BDB Release](https://user-images.githubusercontent.com/12999059/97034660-28779700-155d-11eb-839c-0dba7ebad91c.png)
