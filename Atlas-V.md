@@ -11,8 +11,7 @@ Tags: Muo, Inon
 |---|---|---|---|---|
 | Atlas V 4x1 | |0-3x AJ-60A | Inon III SEC | 2.5m Interstage & Fairing on Centaur  |
 | Atlas V 5x1 | |0-5x AJ-60A | Inon III SEC | Single Engine Centaur inside 3.5m Fairing |
-| Atlas V 552 | |5x AJ-60A   | Inon III DEC | Dual Engine Centaur                   |
-| Atlas V Heavy| |2x CCB     | Inon III DEC | |
+| Atlas V Heavy| |2x CCB     | Inon III DEC | Dual Engine Centaur |
 
 ## Basic Build Guide
 From top to bottom
