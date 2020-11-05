@@ -1,6 +1,6 @@
 The Vanguard program was intended to launch the first artificial satellite into orbit, though it ultimately lost that race to Sputnik and ultimately Explorer-1 became the first US satellite to successfully reach orbit.  Meanwhile TIROS-1 was the first in a series of Television Infrared Observation Satellites that proved there was a practical scientific application for studying the Earth from space.  Since those early days there have been hundreds of science and exploration satellites launched.
 
-![Sci ExplorationGrp](https://user-images.githubusercontent.com/12999059/75275901-1fcb9700-57fd-11ea-96f2-c0ec046f4ced.png)
+![Sci ExplorationGrp](https://user-images.githubusercontent.com/12999059/98240453-5697a680-1f61-11eb-9801-eb139d8cd7c1.png)
 
 ![front_Lunar Orbiter_3](https://user-images.githubusercontent.com/12999059/74587976-96dc8080-4ff0-11ea-9b07-fd989dc8e404.png)
 
