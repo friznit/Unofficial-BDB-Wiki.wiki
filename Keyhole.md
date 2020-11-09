@@ -5,6 +5,6 @@ The Keyhole (BDB Spyglass) family of optical reconnaissance satellites uses the 
 - KH-4B and KH-8 have a second SRV housed in the dual return capsule adapter.
 - The SRV is built as a stack from the top down.  It is recommended to put the Capsule pod's "Collect All" action in an Action Group.
 
-![Spyglass](https://user-images.githubusercontent.com/12999059/98574832-5294bd00-22b0-11eb-8d29-05963b400987.png)
+![Spyglass](https://user-images.githubusercontent.com/12999059/98584041-39463d80-22bd-11eb-8af3-3a3f8dcc4e02.png)
 
 ![image](https://user-images.githubusercontent.com/12999059/75635036-c1425680-5c0a-11ea-8cc2-f3400a562350.png)
