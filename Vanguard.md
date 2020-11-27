@@ -13,6 +13,8 @@ Tags: Viklun
 |Vanguard SLV-7| |Staara-20 (X-248 Config)|
 
 ## Basic Build Guide
-SLV-7 with its Vanguard 3 satellite payload on top of a Star 20 Solid Rocket Motor (SRM).  BDB rocket engines typically do not have shrouds like stock parts but instead use separate interstages which double as a shroud and decoupler.  The Spin Motor Decoupler below the Star-20 "kick motor" is staged at the same time as the two retro motors, pushing the upper stage away and spin stabilising the payload before the SRM is fired.  A yo-yo despin device is then used to slow the spin again after kick motor burn out.
+SLV-7 with its Vanguard 3 satellite payload on top of a Star 20 Solid Rocket Motor (SRM).  BDB rocket engines typically do not have shrouds like stock parts but instead use separate interstages which double as a shroud and decoupler.  These interstages usually attach to a hidden node in the fuel tank or engine mounting plate, and are often configurable with part switches for size or colour scheme.
+
+The Spin Motor Decoupler below the Star-20 "kick motor" is staged at the same time as the two retro motors, pushing the upper stage away and spin stabilising the payload before the SRM is fired.  A yo-yo despin device is then used to slow the spin again after kick motor burn out.
 
 ![Vanguard SLV-7](https://user-images.githubusercontent.com/12999059/81665288-729a0f80-9438-11ea-8e8b-5b9ade8d7d71.png)
