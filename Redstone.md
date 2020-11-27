@@ -17,7 +17,7 @@ Tags: Etoh
 |Mercury-Redstone|Etoh-1400+Etoh-400||Hermes Crew Capsule| 
 
 ## Basic Build Guide
-Attach the fins individually and then match up the paint scheme with the engine mount.  Juno I's spin table functionality requires the Dock Rotate mod.
+Instructions for how to build the Mercury pod can be found in [Crew Modules](Crew-Modules#Mercury).  Attach the fins to the base of the rocket individually and then match up the paint scheme with the engine mount.  Juno I's spin table functionality requires the Dock Rotate mod.
 
 ![front_Jupiter-C_2](https://user-images.githubusercontent.com/12999059/85875528-3e05cb80-b7cc-11ea-9dc4-f06c17470b7f.png)
 
