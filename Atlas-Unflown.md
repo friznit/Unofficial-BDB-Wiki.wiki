@@ -18,7 +18,7 @@ Atlas-Vega is a variant of Atlas LV3-C with a Vega (Vejur) second stage powered 
 
 ![Atlas-Vega](https://user-images.githubusercontent.com/12999059/91436099-5a22f900-e85f-11ea-99b2-bcb2992dee29.png)
 
-The SLV-3X designation is reused often to refer to experimental designs.  The 1970 SLV-3X is a "fat" Atlas SLV-3C with expanded 2.5m diameter (KSP Scale) first stage tanks and an H-1D sustainer engine in place of the LR89-7.  A roll control system on the interstage is used in place of verniers.
+The SLV-3X designation is reused often to refer to experimental designs.  The 1970 SLV-3X is a "fat" Atlas SLV-3C with expanded 2.5m diameter (KSP Scale) first stage tanks and an H-1D sustainer engine in place of the LR105-7.  A roll control system on the interstage is used in place of verniers.
 
 ![front_Atlas SLV-3X_1](https://user-images.githubusercontent.com/12999059/76983294-15507900-6935-11ea-99a8-f93c9dbe1415.png)
 
