@@ -11,8 +11,6 @@ Mod: [reDIRECT](https://forum.kerbalspaceprogram.com/index.php?/topic/172187-16x
 ## Constellation
 The Constellation Programme included the Orion Crew Exploration Vehicle, Altair lander and Ares launch vehicles.  Ares I "The Stick" CLV features a Saturn-derived upper stage powered by a single J-2X engine and a five segment solid rocket booster acting as a first stage.  Ares IV is a combination of an Ares I upper stage on the Ares V body.
 
-![front_Orion_1](https://user-images.githubusercontent.com/12999059/105503242-3fde3180-5cbe-11eb-9b82-6cc205d3c2e5.png)
-
 The core of Ares V, originally known simply as the Cargo Launch Vehicle (CaLV), is derived from a Space Shuttle external tank widened to 10m (6.25m KSP Scale).  The final 2008 configuration features a first stage stretched from 64m (41m KSP Scale) of the previous versions to a massive 71m (44m KSP Scale) and is powered by five RS-68 cryogenic engines and augmented by two 5.5 segment SRB's.  The upper, or Earth Departure Stage, uses a single J-2X engine.
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
@@ -23,6 +21,8 @@ The core of Ares V, originally known simply as the Cargo Launch Vehicle (CaLV), 
 |Ares V (2006)| 6.25m Diam; 41m Core Tank; 5x RS-68 | 2x 5 Seg SRB   | 5m EDS (1x J-2X) |
 |Ares V (2007)| 6.25m Diam; 42m Core Tank; 5x RS-68 | 2x 5 Seg SRB   | 6.25m EDS (1x J-2X) |
 |Ares V (2008)| 6.25m Diam; 44m Core Tank; 6x RS-68 | 2x 5.5 Seg SRB | 6.25m EDS (1x J-2X) |
+
+![front_Orion_1](https://user-images.githubusercontent.com/12999059/105503242-3fde3180-5cbe-11eb-9b82-6cc205d3c2e5.png)
 
 ![image](https://user-images.githubusercontent.com/12999059/59144306-01531080-89ce-11e9-8710-e9b3af789b32.png)
 
