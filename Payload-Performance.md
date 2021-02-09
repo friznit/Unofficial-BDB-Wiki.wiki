@@ -56,3 +56,10 @@ We shall look at the example of the Titan IV-B first to see a clear example the 
 *** IUS consists of 2 solid stages, Orbus 21 and Orbus 6E. In this case we are showing the capability of the vehicle where the LR91 2nd stage burns to depletion during the initial launch establishing a highly eccentric parking orbit (something like 100x2000km) and then the Orbus 21 performs the final burn to put the payload into GTO. **Since the Orbus 6E cannot circularise a payload of this size it is excluded from these calculations. You may consider its mass part of the payload as something that helps circularise partly**
 
 **** The former case would not be very typical IRL. Usually The IUS would be placed in a fairly low parking orbit and it would perform the transfer. IUS can send 3tons (including the Orbus 6E mass) from low orbit to GTO using the Orbus 21 stage. However keep in mind The Orbus 6E can only fully circularise 1.4 tons of final payload at GEO.
+
+### Titan III
+
+|Launch Vehicle|LKO 100 X 100km|GTO 100 x 8968.1km|GEO 8968.1 x 8968.1km|TMI|
+|---|---|---|---|---|
+|Titan CT3 (No Upper)   | 13.4t |     |  | |
+|Titan CT3 (TOS)     | 13.5t    | 6.8t    | 4t |   |
