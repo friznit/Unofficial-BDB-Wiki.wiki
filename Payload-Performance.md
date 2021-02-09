@@ -45,9 +45,9 @@ We shall look at the example of the Titan IV-B first to see a clear example the 
 |Launch Vehicle|LKO 100 X 100km|GTO 100 x 8968.1km|GEO 8968.1 x 8968.1km|TMI|
 |---|---|---|---|---|
 |Titan IV-B No Upper*   | 18.1t | 8t     |  | |
-|Titan IV-B Centaur**      | 18.7t    | 11.7t    | 8t |   |
-|Titan IV-B IUS***     |     | 9.5t    |  |  |
-|IUS (from 100x100km start)	| n/a | 3t   | 1.4t |  |
+|Titan IV-B Centaur**      | 18.7t^    | 11.7t    | 8t |   |
+|Titan IV-B IUS***     |     | 9.5t  |  |  |
+|IUS (from 100x100km start)****	| n/a | 3t   | 1.4t |  |
 
 *Here we see something interesting straight away. A Titan IV-B with no upper stage (beyond the LR91 powered second stage), achieves roughly 18 tons to low kerbin orbit (LKO). However, despite adding the seemingly highly capable Centaur T final stage, in practice you can barely achieve more performance when going to 100x100 LKO. The added mass of the Centaur means you get less performance from the stages below and when it comes time for the Centaur to perform, it is of such low thrust you have to loft (losing performance) and burn radially up as well to try to keep the apoapsis up and avoid falling into the atmo. Thus the real world Titan IV also delivered large payloads to low earth orbit with no upper stage as further low thrust stages were not worthwhile.
 
@@ -57,9 +57,14 @@ We shall look at the example of the Titan IV-B first to see a clear example the 
 
 **** The former case would not be very typical IRL. Usually The IUS would be placed in a fairly low parking orbit and it would perform the transfer. IUS can send 3tons (including the Orbus 6E mass) from low orbit to GTO using the Orbus 21 stage. However keep in mind The Orbus 6E can only fully circularise 1.4 tons of final payload at GEO.
 
+^ Lofted trajectory. Not circular 100km x 100km.
+
 ### Titan III
 
 |Launch Vehicle|LKO 100 X 100km|GTO 100 x 8968.1km|GEO 8968.1 x 8968.1km|TMI|
 |---|---|---|---|---|
 |Titan CT3 (No Upper)   | 13.4t |     |  | |
 |Titan CT3 (TOS)     | 13.5t    | 6.8t    | 4t |   |
+|Titan 34D (no upper)     | 13.1t    | 4t   | |   |
+|Titan 34D Transtage   |    | 6.4t    | 4t |   |
+|Titan III-E Centaur  | 12t   | 7.2t    | 4.9t |   |
