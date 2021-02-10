@@ -14,7 +14,7 @@ Delta IV M+ (5,4)  | RS-68A | 4x GEM-60 | DCSS-5 RL10B-2 |
 Delta IV H         | RS-68A | 2x CBC    | DCSS-5 RL10B-2 | Star 48 (optional)
 
 ## Basic Build Guide
-Place the radial decouplers in 2x symmetry then add the CBC's individually so the raceways and pipes all face the same way.  Switch on the side node on the Upper Liquid Fuel Tank to attach it to the decoupler.  Delta IV M uses the 4m DCSS with the Delta IV config to give it slight tank extension.
+Place the radial decouplers in 2x symmetry then add the CBC's individually so the raceways and pipes all face the same way.  Switch on the side node on the Upper Liquid Fuel Tank to attach it to the decoupler.  Delta IV M uses the 4m DCSS with the Delta IV config to give it slight tank extension. A 3.125m to 2.5m interstage variant is available on the Delta III interstage part to connect the 4m DCSS to the booster core.
 
 ![front_Delta IV H_1](https://user-images.githubusercontent.com/12999059/93375088-85da4300-f84f-11ea-86ed-b9918da16d71.png)
 
