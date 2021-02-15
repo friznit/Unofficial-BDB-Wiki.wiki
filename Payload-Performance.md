@@ -68,4 +68,4 @@ We shall look at the example of the Titan IV-B first to see a clear example the 
 |Titan 34D (no upper)     | 13.1t    | 4t   | |   |
 |Titan 34D Transtage   |    | 6.4t    | 4t |   |
 |Titan III-E Centaur  | 12t   | 7.2t    | 4.9t |   |
-|Titan Titan 23D  | 11.8t   |     |  |   |
+|Titan Titan III (23D)  | 11.8t   |     |  |   |
