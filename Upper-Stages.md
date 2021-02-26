@@ -50,7 +50,7 @@ _Able/Delta & Delta B_
 * Thorad-Agena (Agena D)
 * Titan IIIB (Agena D)
 
-![Agena Upper Stages](https://user-images.githubusercontent.com/12999059/70659629-6414b580-1c58-11ea-9692-e9de4e72e067.png)
+![Agena Upper Stages](https://user-images.githubusercontent.com/12999059/109285453-021e7c80-7819-11eb-88e6-d165494f9b23.png)
 
 ## Agena-SOT
 Shuttle/Agena Upper Stage (Agena SOT) was a concept study for a re-usable space tug on the Shuttle.  Take an Agena D, add 6 to 8 strap-on drop tanks (SOT), a modified engine and a helical antenna for long range comms.
