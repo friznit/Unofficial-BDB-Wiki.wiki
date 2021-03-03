@@ -1,5 +1,5 @@
 ## Background
-While the USAF continued development on Thor Advanced (Thorad), NASA benefited by using the new technology in their parallel Delta programme.  Delta L, M & N all use the Delta E upper stage and either Star-20, Star-37B or no SRM respectively.  The thrust augmented Delta M6 and N6 dubbed "Super Six" adds six Castor 2 SRBs.  Although the naming convention changed from lettering to a numerical designation, the 100-series are essentially the same rocket with an upgraded Delta F upper stage.  Concept studies also looked at using a cryogenic Hydrogen Oxygen Secondary Stage (HOSS), a precursor to the Centaur.
+While the USAF continued development on Thor Advanced (Thorad), NASA benefited by using the new technology in their parallel Delta programme.  Delta L, M & N all use the Delta E upper stage and either Star-20, Star-37B or no SRM respectively.  The thrust augmented Delta M6 and N6 dubbed "Super Six" adds six Castor 2 SRBs.  Although the naming convention changed from lettering to a numerical designation, the 100-series are essentially the same rocket with an upgraded Delta F upper stage.  Concept studies also looked at using a cryogenic Hydrogen Oxygen Secondary Stage (HOSS), a precursor to the Centaur upper stage.
 
 Tags: Daleth
 
