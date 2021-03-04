@@ -98,7 +98,7 @@ Atlas Centaur D is the first operational Centaur upper stage featuring two RL10-
 Centaur II extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas IIIB) RL10A-4 engines, which can be upgraded to the RL10-A4-1N with extending nozzles for better efficiency.
 * Atlas II, III
 
-![Inon II](https://user-images.githubusercontent.com/12999059/57926486-50ac9200-78a3-11e9-9c17-f032b748d556.png)
+![image](https://user-images.githubusercontent.com/12999059/109959732-cdf70000-7cdf-11eb-9ede-91a4ef5c9fa6.png)
 
 ### Centaur III (Common Centaur)
 Like Centaur II, Centaur III can use either one (Single Engine Centaur) or two (Dual Engine Centaur) RL-10A-4-1N engines with the extendable nozzle.  Often referred to as Atlas V Centaur.  Use the regular Inon Engine Mounting Plate for DEC.
