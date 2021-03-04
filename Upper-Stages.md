@@ -104,7 +104,7 @@ Centaur II extends the fuel tank further and uses one (Atlas IIIA) or two (Atlas
 Like Centaur II, Centaur III can use either one (Single Engine Centaur) or two (Dual Engine Centaur) RL-10A-4-1N engines with the extendable nozzle.  Often referred to as Atlas V Centaur.  Use the regular Inon Engine Mounting Plate for DEC.
 * Atlas IIIB, V, V Heavy
 
-![Inon V](https://user-images.githubusercontent.com/12999059/57928814-9c623a00-78a9-11e9-8f0b-982372d5d206.png)
+![image](https://user-images.githubusercontent.com/12999059/109960401-a0f71d00-7ce0-11eb-9fd5-7fa727f2ba18.png)
 
 ### Centaur V
 Not to be confused with Atlas V Centaur, Centaur V is in development for the Vulcan rocket and integrates technology from the ACES project.  Centaur V features a widened 5.4m (3.375m KSP scale) tank to match the diameter of the Vulcan core and a cluster of four BE-3 or RL-10 engines.
