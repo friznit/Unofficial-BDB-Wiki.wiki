@@ -62,9 +62,10 @@ While there are many modded engines available, as a general rule the ones listed
 |RD-107/8|R-7 (USSR)|Kodiak; Restock+ Ursa|
 |RD-107 Vernier|R-7|Restock+ Panda|
 |RD-0120|Energia (USSR/Ukraine)|CE CR-0120 "Erebus"|
-|RD-0124|Soyuz-2-1b & 1v Block-I|Restock "Poodle"|
+|RD-0124|Soyuz-2-1b & 1v Block-I; Angara|Eisenhower AnR-0124;Restock "Poodle"|
 |RD-0410| |Restock LV-N410 "Cherenkov"|
 |RD-180|Atlas III & V|BDB Muo-V-DR180 "Czar"|
+|RD-191|Angara; Antares|Eisenhower AnR-191 "Bessemer"|
 |S-3D|Jupiter/Juno II, Juno IV, Thor|Restock+ Valiant; BDB Chryslus-3DS "Polaris"|
 |STBE||NFLV STBE|
 |TR-107||NFLV Porpoise|
