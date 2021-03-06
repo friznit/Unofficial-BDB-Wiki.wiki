@@ -42,6 +42,7 @@ While there are many modded engines available, as a general rule the ones listed
 |LR-105|Atlas|Restock Swivel; BDB Bossart-IE-105 "Vulture"|
 |M-10|Vega-E|CE MU-10 'Buzzard'|
 |NK-33|N-1; Soyuz|Restock Mainsail|
+|Prometheus|Ariane-Next|MR-1 'Compsognathus'|
 |Pyrios|SLS Block 2|Restock Twin-Boar|
 |Raptor|SpaceX Super Heavy|CE MR-420 'Deinonychus'|
 |Raptor Vac|SpaceX Starship|CE MU-421 'Eagle'|
@@ -54,7 +55,7 @@ While there are many modded engines available, as a general rule the ones listed
 |RL-10-C2 Cluster|EUS, ACES|Restock+ "Corgi" Cluster|
 |RL-60||CE CE-60 "Pavonis"|
 |RL-60 Cluster|Constellation|CE CE-602 "Tharsis"|
-|RS-18|Constellation Altair Lander|CE MR-1 'Compsognathus'|
+|RS-18|Constellation Altair Lander|CE MU-018 'Hawk'|
 |RS-25 (SSME)|STS; SLS|Restock Vector|
 |RS-25 Cluster|SLS|Mammoth|
 |RS-27|Delta 2K, 3K, 5K, 7K|BDB Daleth-SSR-27a "Darkah"|
@@ -67,11 +68,11 @@ While there are many modded engines available, as a general rule the ones listed
 |RD-0410| |Restock LV-N410 "Cherenkov"|
 |RD-180|Atlas III & V|BDB Muo-V-DR180 "Czar"|
 |RD-191|Angara; Antares|Eisenhower AnR-191 "Bessemer"|
-|RD-704| |KR-74 'Lynx'|
+|RD-704|MAKS|NFLV KR-74 'Lynx'|
 |S-3D|Jupiter/Juno II, Juno IV, Thor|Restock+ Valiant; BDB Chryslus-3DS "Polaris"|
 |STBE||NFLV KS-160 'Orca'; CE MR-8 'Allosaur'|
 |TR-107||NFLV KS-107 'Porpoise'|
-|TQ-11|Landspace Zhuque-2|MU-11 'Harrier'|
+|TQ-11/TQ-12|Landspace Zhuque-2|MU-11 'Harrier'|
 |Vulcain|Ariane 5|CE CR-2 "Vesuvius"|
 |X-405H|Vega|BDB Vejur-E78 "Decker"|
 |XLR50|Vanguard|BDB Viklun-50 "Viking"|
