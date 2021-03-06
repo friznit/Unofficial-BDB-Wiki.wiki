@@ -10,7 +10,7 @@ While there are many modded engines available, as a general rule the ones listed
 |AJ10-137|Apollo SPS|Wolfhound; Restock+ Schnauzer; BDB Kane-11-SE60|
 |AJ10-138|Titan III Transtage|BDB Prometheus-T Transtage|
 |AJ10-190|Space Shuttle OMS; Orion CEV|reDirect KJ-10 "Viking"|
-|AR1||NFLV AR-1|
+|AR1||NFLV KS-10AJ 'Walrus'|
 |BE-3|New Shepard||
 |BE-3U|New Glenn Upper Stage|PA BE-3U|
 |BE-4|New Glenn; Vulcan|NFLV RE-4 "Buzzard"; PA Hephaistos KE-4 "Amun"|
@@ -66,9 +66,10 @@ While there are many modded engines available, as a general rule the ones listed
 |RD-0410| |Restock LV-N410 "Cherenkov"|
 |RD-180|Atlas III & V|BDB Muo-V-DR180 "Czar"|
 |RD-191|Angara; Antares|Eisenhower AnR-191 "Bessemer"|
+|RD-704| |KR-74 'Lynx'|
 |S-3D|Jupiter/Juno II, Juno IV, Thor|Restock+ Valiant; BDB Chryslus-3DS "Polaris"|
-|STBE||NFLV STBE|
-|TR-107||NFLV Porpoise|
+|STBE||NFLV KS-160 'Orca';CyroEngines|
+|TR-107||NFLV KS-107 'Porpoise'|
 |Vulcain|Ariane 5|CE CR-2 "Vesuvius"|
 |X-405H|Vega|BDB Vejur-E78 "Decker"|
 |XLR50|Vanguard|BDB Viklun-50 "Viking"|
