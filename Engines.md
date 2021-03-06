@@ -40,6 +40,7 @@ While there are many modded engines available, as a general rule the ones listed
 |LR-91-5|Titan II|BDB Prometheus-II LR91-167 “Lelantos”|
 |LR-91-11|Titan III, Titan IV|BDB Prometheus-IV LR91-177 "Asteria"|
 |LR-105|Atlas|Restock Swivel; BDB Bossart-IE-105 "Vulture"|
+|M-10|Vega-E|CE MU-10 'Buzzard'|
 |NK-33|N-1; Soyuz|Restock Mainsail|
 |Pyrios|SLS Block 2|Restock Twin-Boar|
 |Raptor|SpaceX Super Heavy|CE MR-420 'Deinonychus'|
@@ -68,7 +69,7 @@ While there are many modded engines available, as a general rule the ones listed
 |RD-191|Angara; Antares|Eisenhower AnR-191 "Bessemer"|
 |RD-704| |KR-74 'Lynx'|
 |S-3D|Jupiter/Juno II, Juno IV, Thor|Restock+ Valiant; BDB Chryslus-3DS "Polaris"|
-|STBE||NFLV KS-160 'Orca';CyroEngines|
+|STBE||NFLV KS-160 'Orca'; CE MR-8 'Allosaur'|
 |TR-107||NFLV KS-107 'Porpoise'|
 |TQ-11|Landspace Zhuque-2|MU-11 'Harrier'|
 |Vulcain|Ariane 5|CE CR-2 "Vesuvius"|
