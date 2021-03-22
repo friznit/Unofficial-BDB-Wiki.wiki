@@ -51,6 +51,7 @@
    * [OAO](OAO)
    * [Nimbus](Nimbus)
    * [Keyhole](Keyhole)
+   * [Strawman](Strawman)
    * [Communications](Communications)
    * [Science & Exploration](Science)
 
