@@ -71,7 +71,7 @@ While there are many modded engines available, as a general rule the ones listed
 |RD-704|MAKS|NFLV KR-74 'Lynx'|
 |S-3D|Jupiter/Juno II, Juno IV, Thor|Restock+ Valiant; BDB Chryslus-3DS "Polaris"|
 |STBE||NFLV KS-160 'Orca'; CE MR-8 'Allosaur'|
-|STBE|National Launch System|RMM RM-122T 'Rainier'|
+|STME|National Launch System|RMM RM-122T 'Rainier'|
 |TR-107||NFLV KS-107 'Porpoise'|
 |TQ-11/TQ-12|Landspace Zhuque-2|MU-11 'Harrier'|
 |Vulcain|Ariane 5|CE CR-2 "Vesuvius"|
