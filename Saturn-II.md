@@ -1,7 +1,7 @@
 ## Background
 The Saturn II concept was intended to create a lower-cost heavy launch vehicle based on Saturn V hardware and phase out production of the Saturn IB.  Saturn II variants use the S-II as a first stage and S-IVB as the upper stage.  INT-17 uses seven HG-3 engines on the first stage and is a bit underwhelming, even after reducing the fuel load to compensate.  The J-2 engine modified to work at sea level and coupled with strap on boosters from Titan (INT-18) or Minuteman (INT-19) provide a better lift capability.
 
-The HG-3 is not included in BDB by default as it sees limited use and the J-2 and J-2SL are very similar.  An optional patch is available in BDB Extras to add an HG-3.
+The conceptual HG-3 is not included in BDB but the RL20-P3 can act as a drop in replacement.
 
 Tags: Sarnus
 
