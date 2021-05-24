@@ -31,7 +31,7 @@ Titan IIIA was developed as a test vehicle for the Titan-T Transtage, which then
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|
 |---|---|---|---|
-|Titan IIIA           | Titan II tanks; LR-87-5 | LR-91-11 | Transtage |
+|Titan IIIA           | Titan II tanks; LR-87-5 | LR-91-5 | Transtage |
 
 ![image](https://user-images.githubusercontent.com/12999059/60350942-95f0d300-99bc-11e9-8ccd-c957f6048dfe.png)
 
@@ -41,10 +41,10 @@ Titan IIIB is the collective name for Titan derivatives using the Agena D (Belle
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fairing|
 |---|---|---|---|---|
 |Titan IIIB     | Titan II tanks; LR-87-5(9) | LR-91-5      | Agena D | 0.9375m |
-|Titan 23B      | Titan II tanks; LR-87-5    | LR-91-11     | Agena D | 0.9375m |
-|Titan 33B      | Titan II tanks; LR-87-5    | LR-91-11     | Agena D | 1.875m  |
-|Titan 24B	| Titan IIIM tanks; LR-87-11| LR-91-11     | Agena D | 0.9375m |
-|Titan 34B	| Titan IIIM tanks; LR-87-11| LR-91-11     | Agena D | 1.875m  |
+|Titan 23B      | Titan II tanks; LR-87-11   | LR-91-11     | Agena D | 0.9375m |
+|Titan 33B      | Titan II tanks; LR-87-11   | LR-91-11     | Agena D | 1.875m  |
+|Titan 24B	| Titan IIIM tanks; LR-87-11 | LR-91-11     | Agena D | 0.9375m |
+|Titan 34B	| Titan IIIM tanks; LR-87-11 | LR-91-11     | Agena D | 1.875m  |
 
 ![front_Titan III(23)B_1](https://user-images.githubusercontent.com/12999059/71899849-8402a080-3154-11ea-842b-24135908d53a.png)
 
