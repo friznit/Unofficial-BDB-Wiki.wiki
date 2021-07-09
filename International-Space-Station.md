@@ -13,7 +13,7 @@ Suggested additional mods:
 ISS is a modular space station with parts added over many years.  For simplicity, the build guide is divided into three phases and follows the historical order that modules were added.  Not all parts are included in the images.  Some parts are not available in game, such as the Mobile Base System, but are listed here for completeness.  Canadarm2, Dextre and other robotic manipulators can be crafted with Breaking Ground DLC or suggested mods.  ESP's can also be crafted with stock parts (or Restock).
 
 ### Phase 1
-Starting with the Zarya Functional Control Block, Unity module and temporary installation of the P6 Truss and Solar Arrays on the Z1 Truss (Habtech2 Zenith Control Block).
+Starting with the Zarya Functional Control Block, Unity module and temporary installation of the P6 Truss and Solar Arrays on the Z1 Truss (Habtech2 Zenith Control Block).  Find a build guide for the Russian segment on the [Tantares Wiki](https://github.com/friznit/Unofficial-Tantares-Wiki/wiki/ISS)
 
 |#|ISS Module|Kerbal Module|Launch Vehicle|Remarks|
 |---|---|---|------|---------|
