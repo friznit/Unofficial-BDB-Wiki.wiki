@@ -5,12 +5,12 @@ Tags: Viklun
 
 ## Variants
 
-|Launch Vehicle|First Stage|Second Stage|
-|---|---|---|
-|Vanguard TV-3| |Staara-20-II-A SRM (33-KS-2800 Config)|
-|Vanguard TV-4| |Staara-20|
-|Vanguard SLV-4| |Staara-20|
-|Vanguard SLV-7| |Staara-20 (X-248 Config)|
+|Launch Vehicle|First Stage|Second Stage|Third Stage|
+|---|---|---|---|
+|Vanguard TV-3| Easton-50 | JA10 |Staara-20-II-A SRM (33-KS-2800 Config)|
+|Vanguard TV-4| Easton-50 | JA10 |Staara-20|
+|Vanguard SLV-4| Easton-50 | JA10 |Staara-20|
+|Vanguard SLV-7| Easton-50 | JA10 |Staara-20 (X-248 Config)|
 
 ## Basic Build Guide
 SLV-7 with its Vanguard 3 satellite payload on top of a Star 20 Solid Rocket Motor (SRM).  BDB rocket engines typically do not have shrouds like stock parts but instead use separate interstages which double as a shroud and decoupler.  These interstages usually attach to a hidden node in the fuel tank or engine mounting plate, and are often configurable with part switches for size or colour scheme.
