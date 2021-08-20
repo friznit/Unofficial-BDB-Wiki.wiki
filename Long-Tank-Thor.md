@@ -7,9 +7,9 @@ Tags: Daleth
 Variants | First Stage | Boosters | Second Stage | Third Stage |
 -- | -- | -- | -- | --
 Thorad-Agena SLV-2G | LR79-NA13 | 3x Dioscuri 2 | Belle Interstage; Belle-D Upper Stage |
-Delta L | LR79-NA13 | | Daleth E Upper Stage | Staara-20-IIA SRM 
-Delta M | LR79-NA13 | | Daleth E Upper Stage | Staara-37B (Burner 2)
-Delta N | LR79-NA13 | | Daleth E Upper Stage |
+Delta L | LR79-NA13 | 3x Dioscuri 2 | Daleth E Upper Stage | Staara-20-IIA SRM 
+Delta M | LR79-NA13 | 3x Dioscuri 2 | Daleth E Upper Stage | Staara-37B (Burner 2)
+Delta N | LR79-NA13 | 3x Dioscuri 2 | Daleth E Upper Stage |
 Delta M6, N6 "Super Six" | LR79-NA13 | 6x Dioscuri 2 | Daleth E Upper Stage |
 Delta 300/900 | LR79-NA13 | 3/9x Dioscuri 2 | Daleth F Upper Stage |
 Delta M HOSS | LR79-NA13 | 3x Dioscuri 1 or Algol II + 3/6x Dioscuri 2 | Daleth-K Interstage (Short); CUSS Upper Stage
