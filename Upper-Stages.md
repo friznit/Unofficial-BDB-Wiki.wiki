@@ -71,7 +71,7 @@ Shuttle/Agena Upper Stage (Agena SOT) was a concept study for a re-usable space 
 ![Delta P-K Upper Stage](https://user-images.githubusercontent.com/12999059/68544864-2b668f80-03bf-11ea-84d4-c605d92daf05.png)
 
 ## HOSS
-Hydrogen Oxygen Second Stage considered for Delta M upgrade with combinations of different SRBs (3x Castor 1 or Algol II plus 3/6x Castor 2);   0.938m or 1.875m fairing (from Titan 23C).
+Hydrogen Oxygen Second Stage considered for Delta M upgrade with combinations of different SRBs (3x Castor 1 or Algol II plus 3/6x Castor 2);   0.9375m or 1.875m fairing (from Titan 23C).
 
 ![HOSS Upper Stage](https://user-images.githubusercontent.com/12999059/68545198-9b2a4980-03c2-11ea-8f36-52f4440069c0.png)
 
