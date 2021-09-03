@@ -46,6 +46,7 @@
 * [GATV](GATV)
 * [Satellites](Satellites)
    * [Explorer](Explorer)
+   * [Transit](Transit)
    * [Pioneer](Pioneer)
    * [Ranger](Ranger)
    * [Mariner](Mariner)
