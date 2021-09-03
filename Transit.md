@@ -1,0 +1,3 @@
+Transit spacecraft were developed for updating the inertial navigation systems on board US Navy Polaris submarines.  Most Transit satellites were launched with two or more piggyback payloads, such as Injun or Grab/Solrad/Poppy.  Transit-O (Oscar) featured a SOOS dual payload adapter (Stacked Oscars On Scout) and remained operational until it was superseded by GPS.
+
+![image](https://user-images.githubusercontent.com/12999059/132039356-3203e309-e2a3-43c1-8fa6-1c8fdb501c48.png)
