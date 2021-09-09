@@ -69,7 +69,7 @@ Conditions
 Upgrades will of course improve performance but I want to demonstrate it can be done without.
 
 **Mechjeb PVG Ascent**
-- ``Target Periapsis`` set to 130km (120 might be enough too but as the important is that are aiming higher than the usual 90-100km)
+- ``Target Periapsis`` set to 130km (120 might be enough too but the important here is that are aiming higher than the usual 90-100km in order to have more time to circularise)
 - ``Target Apoapsis`` set to 0 for circular but we are aiming for 100x300km in this example so I set to 300
 - ``Booster pitch start`` set to 100
 - ``Booster pitch rate`` set to 0.3
