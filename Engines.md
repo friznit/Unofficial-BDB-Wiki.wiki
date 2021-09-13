@@ -20,7 +20,6 @@ While there are many modded engines available, as a general rule the ones listed
 |Fregat|Soyuz-FG, Zenit-3F|Pug|
 |H-1C|Saturn I, IB|Restock+ Torch; BDB Sarnus HC1-280 "Grivan"|
 |H-1D|Saturn I, IB|BDB Sarnus-HD1-260 "Navi"|
-|M-1|Saturn V (Unused)|Restock Rhino|
 |HG-3|Saturn IB-B; MLV; INT-17|Available via MM patch in BDB Extras|
 |J-2|Saturn V S-II, S-IVB|Skiff; Restock+ Caravel; BDB Sarnus HE2J-515 "Dnoces"|
 |J-2S|Saturn V S-II, S-IVB Upgrade, Ares V (2005)|BDB Sarnus HE2JS-428 "Dnoces"|
@@ -40,6 +39,7 @@ While there are many modded engines available, as a general rule the ones listed
 |LR-91-5|Titan II|BDB Prometheus-II LR91-167 “Lelantos”|
 |LR-91-11|Titan III, Titan IV|BDB Prometheus-IV LR91-177 "Asteria"|
 |LR-105|Atlas|Restock Swivel; BDB Bossart-IE-105 "Vulture"|
+|M-1|Saturn V, Nova|BDB MBC-1 "Megalodon"|
 |M-10|Vega-E|CE MU-10 'Buzzard'|
 |NK-33|N-1; Soyuz|Restock Mainsail|
 |Prometheus|Ariane-Next|MR-1 'Compsognathus'|
