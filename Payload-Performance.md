@@ -77,9 +77,11 @@ We shall look at the example of the Titan IV-B first to see a clear example the 
 
 |Launch Vehicle|LKO 100 X 100km|GTO 100 x 8968.1km|GEO 8968.1 x 8968.1km|TMI|
 |---|---|---|---|---|
-|Delta IV Heavy   | 21.5t* |     |  | |
+|Delta IV Heavy   | 21.5t* |  11.6t**   |  | |
 |Delta IV Heavy 2xUS **   | 24.7t |     |  | |
 
-*Delta IV Heavy due to its low TWR upper stage had to loft to a 140km target in PVG guidance. During the ascent it went all the way to 170km plus before sinking eventually to a 140x100km orbit during its 15 minute burn.
+*Delta IV Heavy due to its low TWR upper stage had to loft to a 140km target in PVG guidance for the LKO attempt. During the ascent it went all the way to 170km plus before sinking eventually to a 140x100km orbit during its 15 minute burn. 
 
-** One of many proposed upgrades to Delta IV, the twin RL10B2 upper stage despite the added dry mass achieves a notable increase in payload to LKO due to double the thrust and it does so relatively comfortably with only a minor loft to 120km. Final orbit 120x100km
+**Getting into LKO initially for the GTO attempt is easier but even at 2.7x scale it is only a quarter of the real world scale and with an 11 minute GTO burn required, cosine losses make this difficult and complicated to do optimally. (cosine losses are due to having to burn away from your desired vector which in this case caused by the small size of the planet and the long burn required). Starting your GTO burn from a higher initial parking orbit could be helpful to make it easier to manage but this is less efficient as well
+
+*** One of many proposed upgrades to Delta IV, the twin RL10B2 upper stage despite the added dry mass achieves a notable increase in payload to LKO due to double the thrust and it does so relatively comfortably with only a minor loft to 120km. Final orbit 120x100km
