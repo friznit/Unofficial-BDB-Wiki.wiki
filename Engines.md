@@ -53,13 +53,14 @@ While there are many modded engines available, as a general rule the ones listed
 |RL-10B-2|ICPS/DCSS|BDB Inon-R-10B2 "Eisorau"; reDirect KL-10B "Caesar"|
 |RL-10-C|DCSS, Centaur V, EUS, OmegA|CE CE-10 "Hecate"|
 |RL-10-C2 Cluster|EUS, ACES|Restock+ "Corgi" Cluster|
-|RL20-P3|Saturn II, Saturn INT|BDB PL20-X3 "Babylonia"|
+|RL20-P3|Saturn II, Saturn INT|BDB PL20-X3 "Babylonia", BDB PL20-X3 "Summeria"|
 |RL-60||CE CE-60 "Pavonis"|
 |RL-60 Cluster|Constellation|CE CE-602 "Tharsis"|
 |RS-18|Constellation Altair Lander|CE MU-018 'Hawk'|
 |RS-25 (SSME)|STS; SLS|Restock Vector|
 |RS-25 Cluster|SLS|Mammoth|
 |RS-27|Delta 2K, 3K, 5K, 7K|BDB Daleth-SSR-27a "Darkah"|
+|RS-30|IPP Space Tug|BDB RXD-30 "Zhar-Ptitsa"|
 |RS-56|Atlas II|BDB MUO-89 "Buzzard" (Upgraded)|
 |RS-68|Delta IV; Ares V|CE CR-68 "Etna"|
 |RD-107/8|R-7 (USSR)|Kodiak; Restock+ Ursa|
