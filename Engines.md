@@ -47,7 +47,9 @@ While there are many modded engines available, as a general rule the ones listed
 |LR-105|Atlas|Restock Swivel; BDB Bossart-IE-105 "Vulture"|
 |M-1|Saturn V, Nova|BDB MBC-1 "Megalodon"; Restock Rhino|
 |M-10|Vega-E|CE MU-10 'Buzzard'|
-|NK-33|N-1; Soyuz|Restock Mainsail|
+|NK-33|N-1; Soyuz|Restock Mainsail, Tantares NK-33 "Megakatt"|
+|NK-43|N-1|Tantares NK-43 "Stratosfærekatt"|
+|NK-39|N-1|Tantares NK-39 "Romkatt"|
 |Prometheus|Ariane-Next|MR-1 'Compsognathus'|
 |Pyrios|SLS Block 2|Restock Twin-Boar|
 |Raptor|SpaceX Super Heavy|CE MR-420 'Deinonychus'|
