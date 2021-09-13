@@ -73,7 +73,7 @@ We shall look at the example of the Titan IV-B first to see a clear example the 
 
 ## Delta
 
-### Titan III
+### Delta IV
 
 |Launch Vehicle|LKO 100 X 100km|GTO 100 x 8968.1km|GEO 8968.1 x 8968.1km|TMI|
 |---|---|---|---|---|
@@ -81,4 +81,4 @@ We shall look at the example of the Titan IV-B first to see a clear example the 
 |Delta IV Heavy 2xUS **   | 24.7t* |     |  | |
 
 * Delta IV Heavy due to its low TWR upper stage had to loft to a 140km target in PVG guidance. During the ascent it went all the way to 170km plus before sinking eventually to a 140x100km orbit during its 15 minute burn.
-** One of many proposed upgrades to Delta IV, the twin RL10B2 upper stage despite the added dry mass achieves a notable increase in payload to LKO due to double the thrust and it does so relatively comfortably with only a minor loft to 120km.
+** One of many proposed upgrades to Delta IV, the twin RL10B2 upper stage despite the added dry mass achieves a notable increase in payload to LKO due to double the thrust and it does so relatively comfortably with only a minor loft to 120km. Final orbit 120x100km
