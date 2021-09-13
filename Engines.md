@@ -70,6 +70,7 @@ While there are many modded engines available, as a general rule the ones listed
 |RD-0210|Proton (USSR, Russia)|Tantares RD-0210 "Regn"|
 |RD-0212|Proton (USSR, Russia)|Tantares RD-0212 "Duskregn"|
 |RD-0410| |Restock LV-N410 "Cherenkov"|
+|RD-170|Energia, Zenit (USSR, Russia)|Tantares RD-170 "Nordstjerne"|
 |RD-180|Atlas III & V|BDB Muo-V-DR180 "Czar"|
 |RD-191|Angara; Antares|Eisenhower AnR-191 "Bessemer"|
 |RD-704|MAKS|NFLV KR-74 'Lynx'|
