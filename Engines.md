@@ -64,6 +64,9 @@ While there are many modded engines available, as a general rule the ones listed
 |11D49/S5.23|Kosmos-3M (USSR)|Tantares DU-49 "Eremittkreps"|
 |S5.98|Briz (USSR, Russia)|Tantares S5-98M "Vindkast"|
 |RD-58|Blok-D, Blok-DM (USSR, Russia)|Tantares RD-58 "Snøstormvingen"|
+|RD-253 Cluster|Proton (USSR, Russia)|Tantares RD-253 Cluster "Tordenvær"|
+|RD-0210|Proton (USSR, Russia)|Tantares RD-0210 "Regn"|
+|RD-0212|Proton (USSR, Russia)|Tantares RD-0212 "Duskregn"|
 |RD-0410| |Restock LV-N410 "Cherenkov"|
 |RD-180|Atlas III & V|BDB Muo-V-DR180 "Czar"|
 |RD-191|Angara; Antares|Eisenhower AnR-191 "Bessemer"|
