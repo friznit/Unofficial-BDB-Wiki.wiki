@@ -52,11 +52,17 @@ While there are many modded engines available, as a general rule the ones listed
 |Pyrios|SLS Block 2|Restock Twin-Boar|
 |Raptor|SpaceX Super Heavy|CE MR-420 'Deinonychus'|
 |Raptor Vac|SpaceX Starship|CE MU-421 'Eagle'|
-|RD-0109|Vostok|Tantares RD-0109 "Branntemmet"|
-|RD-0110/A|Molniya, Soyuz|Tantares RD-0110 "Hageugle"; Tantares RD-0110A "Litenugle"|
-|RD-0109|Vostok, Semyorka|Tantares RD-0109 "Branntemmet"|
-|RD-0109|Vostok, Semyorka|Tantares RD-0109 "Branntemmet"|
-|RD-0109|Vostok, Semyorka|Tantares RD-0109 "Branntemmet"|
+|RD-0109|Vostok (USSR)|Tantares RD-0109 "Branntemmet"|
+|RD-0110/A|Molniya, Soyuz (USSR)|Tantares RD-0110 "Hageugle"; Tantares RD-0110A "Litenugle"|
+|RD-107/8|R-7 (USSR)|Kodiak; Restock+ Ursa; Tantares RD-107 "Hagehval"; Tantares RD-108 "Litensegl|
+|RD-107 Vernier|R-7|Restock+ Panda|
+|RD-0120|Energia (USSR/Ukraine)|CE CR-0120 "Erebus", Tantares RD-0120 "Snøstorm"|
+|RD-0122|Energia (USSR/Ukraine)|Tantares RD-0122 "Støvstorm"|
+|RD-0124|Soyuz-2-1b & 1v Block-I; Angara|Eisenhower AnR-0124;Restock "Poodle"|
+|RD-0410| |Restock LV-N410 "Cherenkov"|
+|RD-180|Atlas III & V|BDB Muo-V-DR180 "Czar"|
+|RD-191|Angara; Antares|Eisenhower AnR-191 "Bessemer"|
+|RD-704|MAKS|NFLV KR-74 'Lynx'|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
 |RL-10A-3|Centaur D, D1, G/T; S-IV|BDB Inon-R-10A "Isor" (& Upgrades)|
 |RL-10A-4-1N|Centaur II, III|BDB Inon-R-10A41 "Sorau"|
@@ -74,14 +80,6 @@ While there are many modded engines available, as a general rule the ones listed
 |RS-30|IPP Space Tug|BDB RXD-30 "Zhar-Ptitsa"|
 |RS-56|Atlas II|BDB MUO-89 "Buzzard" (Upgraded)|
 |RS-68|Delta IV; Ares V|CE CR-68 "Etna"|
-|RD-107/8|R-7 (USSR)|Kodiak; Restock+ Ursa|
-|RD-107 Vernier|R-7|Restock+ Panda|
-|RD-0120|Energia (USSR/Ukraine)|CE CR-0120 "Erebus"|
-|RD-0124|Soyuz-2-1b & 1v Block-I; Angara|Eisenhower AnR-0124;Restock "Poodle"|
-|RD-0410| |Restock LV-N410 "Cherenkov"|
-|RD-180|Atlas III & V|BDB Muo-V-DR180 "Czar"|
-|RD-191|Angara; Antares|Eisenhower AnR-191 "Bessemer"|
-|RD-704|MAKS|NFLV KR-74 'Lynx'|
 |S-3D|Jupiter/Juno II, Juno IV, Thor|Restock+ Valiant; BDB Chryslus-3DS "Polaris"|
 |STBE||NFLV KS-160 'Orca'; CE MR-8 'Allosaur'|
 |STME|National Launch System|RMM RM-122T 'Rainier'|
