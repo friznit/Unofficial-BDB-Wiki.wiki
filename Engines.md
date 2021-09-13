@@ -39,7 +39,7 @@ While there are many modded engines available, as a general rule the ones listed
 |LR-91-5|Titan II|BDB Prometheus-II LR91-167 “Lelantos”|
 |LR-91-11|Titan III, Titan IV|BDB Prometheus-IV LR91-177 "Asteria"|
 |LR-105|Atlas|Restock Swivel; BDB Bossart-IE-105 "Vulture"|
-|M-1|Saturn V, Nova|BDB MBC-1 "Megalodon"|
+|M-1|Saturn V, Nova|BDB MBC-1 "Megalodon", Restock Rhino|
 |M-10|Vega-E|CE MU-10 'Buzzard'|
 |NK-33|N-1; Soyuz|Restock Mainsail|
 |Prometheus|Ariane-Next|MR-1 'Compsognathus'|
