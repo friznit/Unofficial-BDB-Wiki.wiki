@@ -74,8 +74,8 @@ While there are many modded engines available, as a general rule the ones listed
 |RD-120|Zenit (USSR, Russia)|Tantares RD-120 "Vannbøtte"|
 |RD-170|Energia, Zenit (USSR, Russia)|Tantares RD-170 "Nordstjerne"|
 |RD-180|Atlas III & V|BDB Muo-V-DR180 "Czar"|
-|RD-191|Angara; Antares|Eisenhower AnR-191 "Bessemer"|
-|RD-704|MAKS|NFLV KR-74 'Lynx'|
+|RD-191|Angara (Russia); Antares|Eisenhower AnR-191 "Bessemer"|
+|RD-704|MAKS (USSR)|NFLV KR-74 'Lynx'|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
 |RL-10A-3|Centaur D, D1, G/T; S-IV|BDB Inon-R-10A "Isor" (& Upgrades)|
 |RL-10A-4-1N|Centaur II, III|BDB Inon-R-10A41 "Sorau"|
