@@ -58,7 +58,9 @@ While there are many modded engines available, as a general rule the ones listed
 |RD-107 Vernier|R-7|Restock+ Panda|
 |RD-0120|Energia (USSR/Ukraine)|CE CR-0120 "Erebus", Tantares RD-0120 "Snøstorm"|
 |RD-0122|Energia (USSR/Ukraine)|Tantares RD-0122 "Støvstorm"|
-|RD-0124|Soyuz-2-1b & 1v Block-I; Angara|Eisenhower AnR-0124;Restock "Poodle"|
+|RD-0124|Soyuz-2-1b & 1v Block-I; Angara|Eisenhower AnR-0124; Restock "Poodle"|
+|RD-214|Kosmos-2 (USSR)|Tantares RD-214 "Fjær"|
+|RD-216|Kosmos-3 (USSR)|Tantares RD-216 "Kongekrabbe"|
 |RD-0410| |Restock LV-N410 "Cherenkov"|
 |RD-180|Atlas III & V|BDB Muo-V-DR180 "Czar"|
 |RD-191|Angara; Antares|Eisenhower AnR-191 "Bessemer"|
