@@ -10,6 +10,8 @@ While there are many modded engines available, as a general rule the ones listed
 |AJ10-137|Apollo SPS|Wolfhound; Restock+ Schnauzer; BDB Kane-11-SE60|
 |AJ10-138|Titan III Transtage|BDB Prometheus-T Transtage|
 |AJ10-190|Space Shuttle OMS; Orion CEV|reDirect KJ-10 "Viking"|
+|AJ-26-58/59/62|Kistler K-1, Antares|AWSI SE-26-58 "Kangaroo"|
+|AJ-26-60|Kistler K-1|AWSI SE-26-60 "Wallaby"|
 |AR1||NFLV KS-10AJ 'Walrus'|
 |BE-3|New Shepard||
 |BE-3U|New Glenn Upper Stage|PA BE-3U|
@@ -28,7 +30,7 @@ While there are many modded engines available, as a general rule the ones listed
 |J-2X|S-IVB (Unused)|BDB Sarnus-HE2JX-447 "Dnoces"|
 |J-2X|Ares EDS; SLS Blk II EDS|CE CE-2X "Ulysses"; reDirect K-2X "Jackdaw"|
 |LE-5A|H-II (Japan)|Gemstone LE-5A "アシカ"|
-|LE-7|H-II (Japan)|Restock Skipper, Gemstone LE-7 "セイウチ"|
+|LE-7|H-II (Japan)|Restock Skipper; Gemstone LE-7 "セイウチ"|
 |LE-9|H-III (Japan)|CE CR-98 "Fuji"|
 |LR-79 / MB-3|Thor; Delta|BDB Fenris-215 "Odin"|
 |LR-87-3|Titan I|Bobcat; BDB Prometheus-I LR87-3 “Perses"|
@@ -40,7 +42,7 @@ While there are many modded engines available, as a general rule the ones listed
 |LR-91-5|Titan II|BDB Prometheus-II LR91-167 “Lelantos”|
 |LR-91-11|Titan III, Titan IV|BDB Prometheus-IV LR91-177 "Asteria"|
 |LR-105|Atlas|Restock Swivel; BDB Bossart-IE-105 "Vulture"|
-|M-1|Saturn V, Nova|BDB MBC-1 "Megalodon", Restock Rhino|
+|M-1|Saturn V, Nova|BDB MBC-1 "Megalodon"; Restock Rhino|
 |M-10|Vega-E|CE MU-10 'Buzzard'|
 |NK-33|N-1; Soyuz|Restock Mainsail|
 |Prometheus|Ariane-Next|MR-1 'Compsognathus'|
