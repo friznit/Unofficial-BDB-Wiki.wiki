@@ -29,6 +29,7 @@ While there are many modded engines available, as a general rule the ones listed
 |J-2T|Saturn MLV S-II, S-IVB (Unused)|BDB Sarnus HE2JT "Tohces"|
 |J-2X|S-IVB (Unused)|BDB Sarnus-HE2JX-447 "Dnoces"|
 |J-2X|Ares EDS; SLS Blk II EDS|CE CE-2X "Ulysses"; reDirect K-2X "Jackdaw"|
+|Katana|Masten Xeus|AWSI|
 |LE-5A|H-II (Japan)|Gemstone LE-5A "アシカ"|
 |LE-7|H-II (Japan)|Restock Skipper; Gemstone LE-7 "セイウチ"|
 |LE-9|H-III (Japan)|CE CR-98 "Fuji"|
