@@ -16,6 +16,7 @@ While there are many modded engines available, as a general rule the ones listed
 |BE-3|New Shepard||
 |BE-3U|New Glenn Upper Stage|PA BE-3U|
 |BE-4|New Glenn; Vulcan|CE MR-4 'Iguanodon'; PA Hephaistos KE-4 "Amun"|
+|Delphin Cluster|Rocket 3|ESR3x Bartlett Engine Cluster|
 |E-1|Titan I; Saturn I (Unused)|BDB Prometheus RB-1E471 "Cordele"|
 |F-1|Saturn V S-IC|Mastadon; BDB Sarnus-LE1F-2214 "Regor"|
 |F-1B|SLS Block 2|Restock+ Boar|
