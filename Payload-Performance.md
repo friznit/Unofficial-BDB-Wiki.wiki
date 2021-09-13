@@ -87,4 +87,4 @@ We shall look at the example of the Titan IV-B first to see a clear example the 
 
 *** One of many proposed upgrades to Delta IV, the twin RL10B2 upper stage despite the added dry mass achieves a notable increase in payload to LKO due to double the thrust and it does so relatively comfortably with only a minor loft to 120km. Final orbit 120x100km
 
-**** Just for fun, this one consists of nearly all the upgrades proposed for Delta IV heavy but never implemented. Including 6x GEM 60 boosters, twin RL10B2 engine upper stage, regenerative RS68K main engines and propellant crossfeed. KSPs 100% crossfeed efficiency is probably unrealistic compared to the real thing if it ever had gotten made. 120km slightly lofted trajectory for both LKO and GTO.
+**** Just for fun, this one consists of nearly all the upgrades proposed for Delta IV heavy but never implemented. Including 6x GEM 60 boosters, twin RL10B2 engine upper stage, regenerative RS68K main engines and propellant crossfeed. 120km slightly lofted trajectory for both LKO and GTO.
