@@ -53,6 +53,7 @@ While there are many modded engines available, as a general rule the ones listed
 |RL-10B-2|ICPS/DCSS|BDB Inon-R-10B2 "Eisorau"; reDirect KL-10B "Caesar"|
 |RL-10-C|DCSS, Centaur V, EUS, OmegA|CE CE-10 "Hecate"|
 |RL-10-C2 Cluster|EUS, ACES|Restock+ "Corgi" Cluster|
+|RL20-P3|Saturn II, Saturn INT|BDB PL20-X3 "Babylonia"|
 |RL-60||CE CE-60 "Pavonis"|
 |RL-60 Cluster|Constellation|CE CE-602 "Tharsis"|
 |RS-18|Constellation Altair Lander|CE MU-018 'Hawk'|
