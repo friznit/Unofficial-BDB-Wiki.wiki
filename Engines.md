@@ -52,6 +52,10 @@ While there are many modded engines available, as a general rule the ones listed
 |Pyrios|SLS Block 2|Restock Twin-Boar|
 |Raptor|SpaceX Super Heavy|CE MR-420 'Deinonychus'|
 |Raptor Vac|SpaceX Starship|CE MU-421 'Eagle'|
+|RD-0109|Vostok|Tantares RD-0109 "Branntemmet"|
+|RD-0110/A|Molniya, Soyuz|Tantares RD-0110 "Hageugle"; Tantares RD-0110A "Litenugle"|
+|RD-0109|Vostok, Semyorka|Tantares RD-0109 "Branntemmet"|
+|RD-0109|Vostok, Semyorka|Tantares RD-0109 "Branntemmet"|
 |RD-0109|Vostok, Semyorka|Tantares RD-0109 "Branntemmet"|
 |Redstone A6|Redstone|LV-T30 Reliant; BDB Etoh-140 "Sandstone"|
 |RL-10A-3|Centaur D, D1, G/T; S-IV|BDB Inon-R-10A "Isor" (& Upgrades)|
