@@ -9,7 +9,7 @@ Saturn C-4 consists of three stages: an S-IB-4 first stage, essentially the same
 
 The C-5 adds a fifth F-1 engine to the widened first stage tank of the C-3B and a fifth J-2 to the S-II stage, finalising the configuration that would become the Saturn V launch vehicle.
 
-Saturn C-8 is a larger than Saturn V concept proposed for Apollo direct ascent lunar missions.  Almost but not quite entirely identical to the post-Apollo Nova study for manned Mars missions, the C-8 features eight F-1 engines on a widened (7.6m KSP Scale) S-IC-8 first stage, eight J-2 engines on the S-II-8 second stage and a stretched S-IVB stage with a single J-2 engine.
+Saturn C-8 is a larger than Saturn V concept proposed for Apollo direct ascent lunar missions.  Almost but not quite entirely identical to the post-Apollo Nova study for manned Mars missions, the C-8 features eight F-1 engines on a widened (7.6m KSP Scale) S-IC-8 first stage, eight J-2 engines on the S-II-8 second stage and a stretched S-IVB stage with a single J-2 engine.  For the avoidance of doubt, C-8 is not a Nova and you can't build one out of BDB parts.
 
 ![image](https://user-images.githubusercontent.com/12999059/61652857-d6d4c280-acb0-11e9-8bed-62458e1a2ecd.png)
 
