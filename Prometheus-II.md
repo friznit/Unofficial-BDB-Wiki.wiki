@@ -15,7 +15,7 @@ For an historically accurate Gemini-Titan, build the Gemini spacecraft and then 
 
 ### Second Stage
 * Prometheus-II fairing base (23G) or -875 low profile stack decoupler (GLV)
-* Prometheus-III Avionics Truss (23G)
+* Prometheus-II 1.875m Structural Adapter (23G)
 * Prometheus-II-1160 Liquid fuel tank
 * 4x Titan IIG Control Pack in symmetry below the mid point of the second stage (23G)
 * Prometheus-II LR91-167 “Lelantos” liquid engine
