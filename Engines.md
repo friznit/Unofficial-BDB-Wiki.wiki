@@ -1,6 +1,6 @@
 This is a list of real life rocket engines and their in game analogues, with reference to appropriate mods.  The list of engines is not exhaustive.
 
-While there are many modded engines available, as a general rule the ones listed here are relatively up to date and being actively maintained by their authors.  So far the list includes: Restock, Restock+, Bluedog Design Bureau (BDB), CryoEngines (CE), reDirect, Near Future Launch Vehicles (NFLV), Provenance Aerospace (PA) & Eisenhower Astronautics.
+While there are many modded engines available, as a general rule the ones listed here are relatively up to date and being actively maintained by their authors.  So far the list includes: Restock, Restock+, Bluedog Design Bureau (BDB), CryoEngines (CE), reDirect, Near Future Launch Vehicles (NFLV), Provenance Aerospace (PA), Eisenhower Astronautics, Asbury Western Stars Industries (AWSI) & Rocket Motor Menagerie (RMM).
 
 |Engine|Vehicle|KSP Analogue|
 |---|---|---|
