@@ -35,6 +35,7 @@ While there are many modded engines available, as a general rule the ones listed
 |LE-5A|H-II (Japan)|Gemstone LE-5A "アシカ"|
 |LE-7|H-II (Japan)|Restock Skipper; Gemstone LE-7 "セイウチ"|
 |LE-9|H-III (Japan)|CE CR-98 "Fuji"|
+|LRBE|STS LRB|RMM RM-4LR-35 'Arenysaurus'|
 |LR-79 / MB-3|Thor; Delta|BDB Fenris-215 "Odin"|
 |LR-87-3|Titan I|Bobcat; BDB Prometheus-I LR87-3 “Perses"|
 |LR-87-5|Titan II|BDB Prometheus-II LR87-548 “Pallas”|
@@ -87,7 +88,7 @@ While there are many modded engines available, as a general rule the ones listed
 |RL-60||CE CE-60 "Pavonis"|
 |RL-60 Cluster|Constellation|CE CE-602 "Tharsis"|
 |RS-18|Constellation Altair Lander|CE MU-018 'Hawk'|
-|RS-25 (SSME)|STS; SLS|Restock Vector|
+|RS-25 (SSME)|STS; SLS|Restock Vector, RMM RM-25-69 'Cotopaxi'|
 |RS-25 Cluster|SLS|Mammoth|
 |RS-27|Delta 2K, 3K, 5K, 7K|BDB Daleth-SSR-27a "Darkah"|
 |RS-30|IPP Space Tug|BDB RXD-30 "Zhar-Ptitsa"|
@@ -96,6 +97,9 @@ While there are many modded engines available, as a general rule the ones listed
 |S-3D|Jupiter/Juno II, Juno IV, Thor|Restock+ Valiant; BDB Chryslus-3DS "Polaris"|
 |STBE||NFLV KS-160 'Orca'; CE MR-8 'Allosaur'|
 |STME|National Launch System|RMM RM-122T 'Rainier'|
+|SSME-35|STS LRB|RMM RM-25-35 'Kilimanjaro'|
+|SSME-50||RMM RM-25-50 'Osorno'|
+|SSME-50/150||RMM RM-25-50X 'Ishtar'|
 |TR-107||NFLV KS-107 'Porpoise'|
 |TQ-11/TQ-12|Landspace Zhuque-2|MU-11 'Harrier'|
 |Vulcain|Ariane 5|CE CR-2 "Vesuvius"|
