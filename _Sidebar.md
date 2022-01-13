@@ -74,7 +74,6 @@
 * [Launching and Trajectories](Launching-and-Trajectories)
 * [Payload Performance](Payload-Performance)
 * [Atlas Payload Performance](Atlas-Payload-Performance)
-* [Procedural Fairings Settings](Proc-Fairings)
 * [BDB Kerbalised Names](BDB-Names)
 * [Rocket Engine Analogues](Engines)
 * [Historical Launch Pads](Launch-Pads)
