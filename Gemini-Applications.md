@@ -28,7 +28,7 @@ Gemini Ferry was a conceptual design to transport crew and cargo to NASA and USA
 
 A 1967 McDonnell Douglas proposal aimed to shuttle crew and cargo to space stations planned by the Apollo Applications Project (AAP) using a "Big Gemini". Two baseline Big G spacecraft were outlined: a nine-man minimum modification version of Gemini B called Min-Mod Big G and a 12-man Advanced Big G.  Outwardly similar, they were designed for launch on the USAF Titan IIIG.  An alternative conical configuration was designed to mate with the S-IVB upper stage of a Saturn INT-20.
 
-![image](https://user-images.githubusercontent.com/12999059/66349235-50935880-e950-11e9-9621-2bc9677a23f0.png)
+![Gemini Big G](https://user-images.githubusercontent.com/12999059/160117949-77e5a173-a0d7-485a-9e60-bedf71f8c1bb.png)
 
 ![Titan IIIM Adv Big G 69 and Ferry](https://user-images.githubusercontent.com/12999059/66421714-4af54b80-ea00-11e9-8df8-b85cc6891fde.png)
 
