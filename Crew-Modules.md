@@ -1,5 +1,6 @@
 * [Hermes (Mercury)](#Mercury)
 * [Leo (Gemini)](#Gemini)
+* [Advanced Leo (Gemini Applications)](Gemini-Applications)
 * [Kane (Apollo)](#Apollo)
 
 ## Mercury
