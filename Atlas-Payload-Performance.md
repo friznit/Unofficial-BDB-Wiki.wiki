@@ -10,7 +10,7 @@ First let's understand the information in this chart.
 * The horizontal dotted lines show the TWR after skirt jettison, also in Gees. This is important to know because it affects the rocket's stability..
 * The two solid lines are the flight envelope boundaries, the bottom one represents a scenario where the skirt is jettisoned at launch (full sustainer phase) while the top one represents a scenario without skirt jettison (full booster scenario).
 
-The interaction between flight envelope limits and required TWR after skirt jettison allow us to classify the rocket configuration (payload mass and TWR at skirt jettison) in 5 categories:
+The interaction between flight envelope limits and required TWR after skirt jettison allow us to classify the rocket configuration (payload mass and TWR at skirt jettison) into 5 categories:
 1. Late Skirt Separation: TWR too high due to long booster phase, this results in Δv losses as the booster phase Isp is smaller than the sustainer phase. Consider using a smaller rocket.
 2. Good to go and Ideal configuration: booster and sustainer phases are well balanced, a steeper launch trajectory will benefit from having a higher TWR at a Δv cost.
 3. Separation at High altitude: longer sustainer phase increasing the Δv budget due to its higher Isp while keeping the TWR after skirt jettison at an acceptable value. Atlas II benefits the most from this configuration due to its long tanks.
