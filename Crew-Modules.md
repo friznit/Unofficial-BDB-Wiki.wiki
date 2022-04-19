@@ -35,6 +35,8 @@ Tags: Kane
 ### Block II
 ![Apollo 11 CSM](https://user-images.githubusercontent.com/12999059/136782138-6978bff8-6fc6-4143-a0f3-651770850b1b.png)
 
+The later Apollo missions included a suite of experiments packed inside the Service Module SIM bay.
+
 ![Apollo 17 CSM](https://user-images.githubusercontent.com/12999059/136782176-9c2e52f3-cadb-4c3d-92a6-a227f47e06e9.png)
 
 ### Block III
