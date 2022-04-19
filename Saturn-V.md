@@ -35,9 +35,6 @@ BDB Sarnus V is a little overpowered even on scaled up systems such as JNSQ or K
 ![Saturn V Staging](https://user-images.githubusercontent.com/12999059/140779974-0651d87a-dabc-4311-8d82-2e26a41a3f8f.png)
 
 ## Mission Profile
-
-![front_Saturn V 65x_1](https://user-images.githubusercontent.com/12999059/140773561-2ba06b48-3916-4311-9d2c-c2c8852fb7b1.png)
-
 1. Lift off & first stage burn
 1. Main Engine Cut Off; S-IC stage separation; S-II ullage motors fire & J2 engine startup
 1. Interstage ring decoupled; LES jettisoned
@@ -47,7 +44,7 @@ BDB Sarnus V is a little overpowered even on scaled up systems such as JNSQ or K
 1. After S-IVB cut off, Apollo CSM separates then turns, docks with & extracts the Munar Module / Flyby Module / Other Cargo as appropriate
 1. S-IVB jettisoned and APS used to fire it into the Mun/Sun/Deep Space
 
-
+![front_Saturn V 65x_1](https://user-images.githubusercontent.com/12999059/140773561-2ba06b48-3916-4311-9d2c-c2c8852fb7b1.png)
 
 ![Apollo TD E](https://user-images.githubusercontent.com/12999059/136784694-3bc49cce-28fe-48dc-b70a-8399f4234c05.png)
 
