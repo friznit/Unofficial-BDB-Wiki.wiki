@@ -18,7 +18,7 @@ Tags: Sarnus V
 From top to bottom
 
 ### Crew Module & Lander
-Based on the G-type configuration used for Apollo 11.  See [Crew Modules](Crew-Modules) for alternative configurations used in the later "J-type" Apollo missions.
+Based on the "G-type" configuration used for Apollo 11.  See [Crew Modules](Crew-Modules) for alternative configurations used in the later "J-type" Apollo missions.
 
 ![Apollo 11 CSM](https://user-images.githubusercontent.com/12999059/136782138-6978bff8-6fc6-4143-a0f3-651770850b1b.png)
 
