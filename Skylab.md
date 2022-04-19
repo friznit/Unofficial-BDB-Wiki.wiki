@@ -1,58 +1,59 @@
-![Skylab Full](https://user-images.githubusercontent.com/12999059/58372951-90b3ea80-7f1d-11e9-95c4-aa81702ca72d.png)
+![Skylab Top](https://user-images.githubusercontent.com/12999059/137488895-18010a47-5b08-4227-8e5b-bc5ff60e88df.png)
 
 Skylab is a large orbital lab supporting up to 6 scientists. Two wet lab variants and parts to build Spacelab (from the [Eyes Turned Skyward](https://www.alternatehistory.com/wiki/doku.php?id=timelines:eyes_turned_skyward_spacecraft_and_launch_vehicle_technical_data) alternate history timeline, not to be confused with the the Space Shuttle Spacelab), and the Venus Flyby craft are available.
 
 Tags: Hokulani
 
 ## Basic Build Guide
+Start by placing a Sarnus-S-IVB-IU Instrument Unit as the root part, then add the Hokulani-OWS Orbital Workshop and RMPS Radiator Unit below.  Stack the ALM Airlock and MDA Multiple Docking Adapter above the IU.  The RT90 Truss Structure attaches to a hidden node in the Airlock Module so that it sits over the top of Docking Adapter assembly.  Finally, assemble the Telescope on the truss and add the external experiments, antennae, solar panels and RCS units.  Make sure that the OWS Orbital workshop is not the root part.  It causes a bug with the shield jettison.
 
-![image](https://user-images.githubusercontent.com/12999059/58293981-b6c37880-7dbf-11e9-8138-045aa4dcab81.png)
+![Skylab Offset](https://user-images.githubusercontent.com/12999059/137493788-8206f07d-e968-4d5d-b03e-20226ff59c56.png)
 
-* ATM Apollo Telescope Mount
-* Apollo Active Docking Mechanism (placed upside down on forward docking port of MDA)
-   - 4x Apollo DTS RCS Thruster Quads on the small platforms on sides of ATM
-   - 4x PP Solar Panels at 45 degrees on side of ATM
-* MDA Multiple Docking Adapter with 3x Apollo Passive Docking Ports
-* RAM Adapter Module
-* S-IVB Instrument Unit
-* OWS Orbital Workshop
-* RMPS Radiator Unit
-* External Fittings:
-   - 2x PPA Solar Panels on the sides of the lab. These are installed off centre and the panel on the
-right side goes between the pipe and the white stripe
-   - 2x ACT RCS Unit top and bottom at the rear of the lab
-   - 2x DCA Discone Antennas inside the ALM on the bottom about 45 degrees apart (mirrored placement) and rotated so they
-stick straight up when stowed.
+From Top to Bottom:
 
-Skylab is launched on a two stage Saturn V rocket: the lower S-IC first stage and S-II second stage.  Skylab itself replaces the S-IVB upper stage and Apollo crew module.  Once in orbit, undock the Telescope Mount from its launch position and use the RCS to fly it to the upper docking port of the MDA.  Note that the white side should face towards the sun.
+- Kane-OCO Telescope Mount Experiments
+  - Hokulani EVE Lightbulb (placed on the block at the top of the ladder)
+  - 4x Kane-OCO-PP Solar Panel (1x FMU config, 1x Triangle config)
+- Kane-OCO Telescope Mount (Ladder config on)
+  - Kane-OCO-CA Command Antenna
+- Hokulani RT90 Truss Structure (attaches to hidden node in Airlock Module)
+- Hokulani-MDA Multiple Docking Adapter
+  - 2x Kane-11-DDM6 Passive Docking Mechanism
+  - Hokulani Experiments (see diagram)
+- Hokulani-ALM Airlock Module
+  - 2x Hokulani-DCA Discone Antenna (rotated to extend at 45 degrees)
+- Sarnus-SIVB-IU Instrument Unit (must be the root part)
+- Hokulani-OWS Orbital Workshop
+  - 2x Hokulani-PPA Solar Panel (these are installed off centre and the panel on the right sits just behind the longer raceway)
+- Hokulani-RMPS Radiator Unit
+  - 2x Hokulani-ACT RCS Units (placed top and bottom on the flat part of the radiator)
+
+![Skylab Side Labelled](https://user-images.githubusercontent.com/12999059/137493732-d7059e86-d598-4d77-b2c2-796214cc5fdf.png)
+
+Skylab is surrounded by a sun shield with the white part of the Workshop facing 'up' towards the sun.  Historically, the shield was accidentally torn off during ascent leaving a small panel of shielding underneath a single surviving solar panel.  A parasol sunshield (Hokulani-UB22 "Brolly") was installed on EVA to provide emergency cooling.  There is a B9 Switch to recreate the historical look:
+
+1) Launch as planned - Shield On (Auto Jettison Off); Panel On
+2) Launch as it happened - Shield On (Auto Jettison to simulate the accident); Panel On
+3) Ahistorical, all gold Skylab - Shield Off; Panel Off (Texture Unlimited mod required for extra shiny gold)
+
+Skylab is launched on a two stage Saturn V rocket: the lower S-IC first stage and S-II second stage. Skylab itself replaces the S-IVB upper stage and Apollo crew module. Once in orbit, the Truss Structure is rotated to place the Telescope Mount in position (requires Breaking Ground DLC).
+
+![Skylab Launch Config](https://user-images.githubusercontent.com/12999059/137493869-bf4cc1f2-94ea-40c5-aa44-6fc2975fe0e5.png)
 
 ## Wetlab Configuration
-The original plan was to launch Skylab on a Saturn 1B rocket as a wetlab.  Once in orbit, the modified S-IVB stage would be drained of fuel and converted into a lab.  The ATM would be attached to a LEM Ascent Module and launched with the crew separately. This assembly replaces the S-IVB stage.
+The original plan was to launch Skylab on a Saturn 1B rocket as a wetlab. Once in orbit, the modified S-IVB stage would be drained of fuel and converted into a lab. The ATM would be attached to a LEM Ascent Module and launched with the crew separately. This assembly replaces the S-IVB stage.
 
-![image](https://user-images.githubusercontent.com/12999059/58294037-f2f6d900-7dbf-11e9-9474-c31b04e6092b.png)
+- Replace OWS Orbital Workshop with a WWS Wet Workshop.
+- Replace RMPS Radiator Unit with an S-IVB Engine Mount and J2 Engine
+- Remove the Truss Structure
+- Replace the upper docking port with an Apollo Active Docking Port
 
-* Replace OWS Orbital Workshop with a WWS Wet Workshop.
-* Replace RMPS Radiator Unit with an S-IVB Engine Mount and J2 Engine
-* Replace the upper docking port with an Apollo Active Docking Port.  A small extension under the port is needed to allow the LEM to clear the MDA (such as the AARDV Node Adapter).
+## ETS Spacelab
+Additional parts are provided to build the Spacelab concept from the Eyes Turned Skyward alternate history timeline.
 
-The second launch is a crewed Apollo Saturn 1B. The ATM should be built upside down attached to the bottom of a LEM Ascent Module (use the move tool to align it and expect it to block the door). RCS thrusters on the ATM are not required.
+- Hokulani-RAM Adapter Module replaces the Airlock Module
+- Hokulani-PPAx Double Solar Panel replace the regular short panels
+- Hokulani-FRM Foreign Research Module - Flown up separately and docked to the end of the MDA
+- Hokulani-EALM Expansion Airlock Module - Also flown up separately and docked to the upper docking node.  Final assembly requires some EVA to attach 4 EAS Struts.
 
-![image](https://user-images.githubusercontent.com/12999059/58294071-1a4da600-7dc0-11e9-8b9f-913df5e888da.png)
-
-Unneeded Liquid Fuel and Oxidizer in the Ascent Module and Monopropellant in the ATM should be removed to save weight. The LEM/ATM is stored in the SLA and extracted by the CSM once in orbit in the same way a Lunar LEM would be. Then the CSM/LEM/ATM flys to Skylab, crew is transferred to the LEM/ATM and the CSM and LEM/ATM separately dock with Skylab.
-
-![image](https://user-images.githubusercontent.com/12999059/58294101-318c9380-7dc0-11e9-9851-704485edbb24.png)
-
-## Extras
-* Hokulani-ALM Airlock Module  (Spacelab) - replaces the RAM Adapter Module
-* Hokulani-EALM Expansion Airlock Module (Spacelab) - Used to add an airlock to Spacelab. Generally flown up later.
-* Hokulani-FRM Foreign Research Module (Spacelab) - 4 tons, 4 scientists, equal to the WWS lab. For when one lab isn't enough. Flown up later as well.
-
-![image](https://user-images.githubusercontent.com/12999059/58294118-3ea98280-7dc0-11e9-97ab-195a9417bdfc.png)
-_ETS Spacelab & Venus Flyby_
-
-![image](https://user-images.githubusercontent.com/12999059/58321347-cff71400-7e15-11e9-8c70-1e53474cd7b1.png)
-
-![Skylab Launch Ready](https://user-images.githubusercontent.com/12999059/58321875-48120980-7e17-11e9-8ff5-e375d0d77d51.png)
-
-_Skylab in launch ready configuration_
+![Spacelab Assembled PS](https://user-images.githubusercontent.com/12999059/137494766-dd0f6c40-5e06-44f0-8f5b-a4325128ad79.png)
