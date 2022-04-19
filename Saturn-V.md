@@ -29,19 +29,25 @@ Three stage LV comprising of the S-IC, S-II and S-IVB upper stage.
 
 ![Saturn V Build](https://user-images.githubusercontent.com/12999059/138138153-1b39148c-bd75-4dbf-8193-fdb67a6e87e0.png)
 
-## Staging & Launch Sequence
+## Staging Setup
 BDB Sarnus V is a little overpowered even on scaled up systems such as JNSQ or KSRSS 2.5x.  For a more realistic flight profile the S-IC stage should be set to 80% fuel then adjusted for extra payload mass such as Life Support mods.
 
-1. Launch & first stage burn
-1. Main engine cut off; S-IC stage separation; S-II ullage motors fire & J2 engine startup
+![Saturn V Staging](https://user-images.githubusercontent.com/12999059/140779974-0651d87a-dabc-4311-8d82-2e26a41a3f8f.png)
+
+## Mission Profile
+
+![front_Saturn V 65x_1](https://user-images.githubusercontent.com/12999059/140773561-2ba06b48-3916-4311-9d2c-c2c8852fb7b1.png)
+
+1. Lift off & first stage burn
+1. Main Engine Cut Off; S-IC stage separation; S-II ullage motors fire & J2 engine startup
 1. Interstage ring decoupled; LES jettisoned
-1. S-II engine cut off; S-IVB separates & engines startup
+1. S-II Engine Cut Off; S-IVB separates & engines startup
 1. Parking orbit reached; S-IVB engines shut down; await departure point
 1. S-IVB burn for Trans Munar Injection or Kerbin Departure as required
 1. After S-IVB cut off, Apollo CSM separates then turns, docks with & extracts the Munar Module / Flyby Module / Other Cargo as appropriate
 1. S-IVB jettisoned and APS used to fire it into the Mun/Sun/Deep Space
 
-![Saturn V Staging](https://user-images.githubusercontent.com/12999059/140779974-0651d87a-dabc-4311-8d82-2e26a41a3f8f.png)
+
 
 ![Apollo TD E](https://user-images.githubusercontent.com/12999059/136784694-3bc49cce-28fe-48dc-b70a-8399f4234c05.png)
 
