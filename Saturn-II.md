@@ -9,13 +9,13 @@ Tags: Sarnus
 
 ## Variants
 
-Variant | First Stage | Second Stage | Third Stage | Boosters |
--- | -- | -- | -- | -- |
-INT-17 |   | MS-II-2; 4-7xRL20 | MS-IVB; 1xRL-20 or J-2T |   |  
-INT-18 |   | S-II | S-IVB | UA-1205 or 1207 |  
-INT-19 |   | S-II | S-IVB | Minute Man SRBs |  
-INT-20 | S-IC; 3-5xF1 |   | S-IVB |   |
-INT-21 | S-IC | S-II |   |   |  
+Variant | First Stage | Second Stage | Third Stage | Boosters
+-- | -- | -- | -- | --
+INT-17 |   | MS-II-2; 4-7xRL20 | MS-IVB; 1xRL-20 or J-2T |
+INT-18 |   | S-II | S-IVB | UA-1205 or 1207
+INT-19 |   | S-II | S-IVB | Minute Man SRBs
+INT-20 | S-IC; 3-5xF1 |   | S-IVB |
+INT-21 | S-IC | S-II |   |
 
 ## Basic Build Guide
 From top to bottom
