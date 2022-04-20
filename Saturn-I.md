@@ -25,3 +25,27 @@ From top to bottom
 ![Saturn I Blk 2 AS101 (BP13)   Saturn IB](https://user-images.githubusercontent.com/12999059/152380239-5614d754-8841-48e6-bf97-c2c1769fa615.png)
 
 _Saturn I Blk 2 AS101 (BP13) & Saturn IB_
+
+## Saturn IB SRM & MLV
+Saturn IB SRM was a 1966 study by UA to pitch the concept of using various combinations of solid rocket booster to augment or replace the Saturn first stage (INT-05 to INT-27).  Meanwhile, NASA's Apollo Applications Program considered the Saturn IB Modified Launch Vehicle (1967) to reuse existing hardware for Earth Orbital Missions.  These builds are essentially the same as Saturn IB with various stretched tanks, strap on boosters and staging setups.
+
+Variant | First Stage |  Second Stage | Boosters |
+-- | -- | -- | --
+INT-05 | AJ-260-2 (1/2 Length) | S-IVB |  
+INT-05A | AJ-260X (Full Length) | S-IVB |  
+INT-11 | S-IB-11 (19m = 3.8m stretch) | S-IVB | 4x UA1207 (Stage 0)
+INT-12 | S-IB-4; 4x H1 | S-IVB | 4x UA1205 (or 1207 with stretch S-IB)
+INT-13 | S-IB | S-IVB | 2x UA1205 (or 1207 with stretch S-IB)
+INT-14 | S-IB (+0 / 2 / 4m stretch) | S-IVB | 4x Minuteman-1
+INT-15 | S-IB (+0 / 2 / 4m stretch) | S-IVB | 8x Minuteman-1
+INT-16 | 2-5 UA1205/6/7 Cluster | S-IVB |  
+INT-27 | 156" SRM | S-IVB | 2 -4 156" SRM
+MLV-S-IB-11.5 | S-IB | S-IVB | 4x UA1205 (Stage 0)
+MLV-S-IB-11.5A | S-IB (4+4 ignition) (+3.8m) | S-IVB | 4x UA1205
+MLV-S-IB-11.7A | S-IB (4+4 ignition) (+3.8m) | S-IVB | 4x UA1207
+MLV-S-IB-13.7 | S-IB (+3.8m) | S-IVB | 2x UA1207
+MLV-S-IB-14 | S-IB (+2m) |   | 4x Minuteman-1
+
+![S-IB INT-05A](https://user-images.githubusercontent.com/12999059/142665127-a56b0514-73af-4a73-952a-e743e5f87e92.png)
+
+_S-IB INT-5A_
