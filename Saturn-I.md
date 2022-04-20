@@ -47,5 +47,3 @@ MLV-S-IB-13.7 | S-IB (+3.8m) | S-IVB | 2x UA1207
 MLV-S-IB-14 | S-IB (+2m) |   | 4x Minuteman-1
 
 ![S-IB INT-05A](https://user-images.githubusercontent.com/12999059/142665127-a56b0514-73af-4a73-952a-e743e5f87e92.png)
-
-_S-IB INT-5A_
