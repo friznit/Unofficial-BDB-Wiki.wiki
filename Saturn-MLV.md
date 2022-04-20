@@ -5,14 +5,14 @@ Constrained mainly by the height of the VAB and launch infrastructure, Saturn ML
 
 Other designs including the Saturn V/4-260, which works around load bearing challenges by adding liquid fuel tanks on top of massive AJ-260X solid rocket boosters. An alternate approach employed by the Saturn V-23(L) uses strap on liquid rocket boosters with 2x F1A engines each.
 
-**Build Guide Notes**
+## Variants
 The naming conventions from the various MLV studies can be confusing so they have been slightly simplified for the purpose of this guide.
 
 The source docs refer to "Advanced Upper Stage Engines", often considered to be a reference to the conceptual HG-3, which was never developed.  The RL20-P3 is used as a drop in replacement here.
 
 The fins on the S-IC stage provided aerodynamic stability in the event of a main engine failure to support a successful abort with the Launch Escape System.  Although many of the source doc images shows fins, it is likely that they would have been omitted from all post-Apollo Saturn builds to save weight.
 
-The proposed length of fuel tanks varied a fair amount as studies matured over the years.  The tank extensions listed here have been rationalised, rescaled to KSP scale and rounded to the nearest available size in BDB.
+The proposed length of fuel tanks varied a fair amount as studies matured over the years.  The tank extensions have been rationalised, rescaled to KSP scale and rounded to the nearest available size in BDB to create a set of baseline "building blocks" for the MLV rocket builds.
 
 Baseline Stage | B9 Tank Extension | Engine Number & Type
 ---|---|---
