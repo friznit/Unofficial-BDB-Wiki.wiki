@@ -134,7 +134,7 @@ The Transtage used on Titan 3A & 3C uses﻿ 2x linear and 2x 3-way RCS and also 
 ### S-IV
 S-IV uses a cluster of six RL10-A3 engines.
 * Saturn I
-![image](https://user-images.githubusercontent.com/12999059/57922674-2bfeed00-7898-11e9-9fb0-3cbb301d1def.png)
+![S-IV](https://user-images.githubusercontent.com/12999059/142457619-72155c86-f8a8-4ed7-a5b3-05c7bea2ab10.png)
 
 ### S-IVB
 * Saturn IB, IC
@@ -142,13 +142,9 @@ S-IV uses a cluster of six RL10-A3 engines.
 * Saturn II INT-18, INT-20
 * Saturn V (Third Stage)
 * Saturn M42
+* Saturn M43, H03 (S-IVC)
 
-![image](https://user-images.githubusercontent.com/12999059/57922693-3caf6300-7898-11e9-8475-09bc5a2666ef.png)
-
-### S-IVC
-* Saturn M43, H03
-
-![S-IVC](https://user-images.githubusercontent.com/12999059/57931673-e0a50880-78b0-11e9-85ee-cb46d4c7fd54.png)
+![S-IVB](https://user-images.githubusercontent.com/12999059/142429033-6f63043c-3c13-4bfc-89eb-9c8bbb6dc3e6.png)
 
 ### S-II
 * Saturn V (Second Stage)
