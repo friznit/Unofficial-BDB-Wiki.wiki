@@ -5,8 +5,27 @@ Constrained mainly by the height of the VAB and launch infrastructure, Saturn ML
 
 Other designs including the Saturn V/4-260, which works around load bearing challenges by adding liquid fuel tanks on top of massive AJ-260X solid rocket boosters. An alternate approach employed by the Saturn V-23(L) uses strap on liquid rocket boosters with 2x F1A engines each.
 
+![Saturn MLV-V-1 Baseline](https://user-images.githubusercontent.com/12999059/140526596-3472931e-8cd0-43c4-8482-f4daa088c03e.png)
+
 ## Variants
 The naming conventions from the various MLV studies can be confusing so they have been slightly simplified for the purpose of this guide.
+
+Variant | First | Second | Third | Boosters | Comments
+-- | -- | -- | -- | -- | --
+MLV-V-1 | MS-IC-1 | MS-II-1; 5xJ2 or J-2T | S-IVB |   | J-2T allows short S-II interstage
+MLV-V-1A | MS-IC-1; 6xF1 | MS-II-2;  7xJ2 | MS-IVB |   |  
+MLV-V-2 | MS-IC-1 | MS-II-1 | MS-IVB; 1xRL-20 |   |  
+MLV-V-3 | MS-IC-1 | MS-II-2 | MS-IVB; 1xRL-20 |   |  
+MLV-V-3B | MS-IC-1 | MS-II-2; 4-7xRL20 | MS-IVB; 1xRL-20 or J-2T |   | Uprated S-IC with INT-17 on top
+MLV-V-4(S) | S-IC | S-II | S-IVB | 4x UA-1205 |  
+MLV-V-4(S)A | MS-IC-4 | MS-II-1 | MS-IVB | 4x UA-1205 |  
+MLV-V-4(S)B | MS-IC-4 | S-II | S-IVB | 4x UA-1207 | V-22(S) with stretched tanks & adv engines dropped after Phase 1 study
+MLV-V-23(L) | MS-IC-1; 5xF1 | S-II | MS-IVB | 25x4m (KSP Scale) LRB; 2x F1 | 24(L) with adv engines dropped after Phase 1 study
+MLV-V-25(S) | MS-IC-25 | S-II | MS-IVB | 4x UA-1207 |
+ELV | MS-IC-4 | MS-II-1; 7xJ2 | MS-IVB | 4x UA-1207 | NASA no size limit study
+V/4-260 | S-IC | MS-II-2 |   | 4x AJ-260X with addt'l fuel tanks | Boeing study
+
+## Basic Build Guide
 
 The source docs refer to "Advanced Upper Stage Engines", often considered to be a reference to the conceptual HG-3, which was never developed.  The RL20-P3 is used as a drop in replacement here.
 
@@ -26,25 +45,6 @@ S-IC       |                      | 5x F1
 MS-IC-1| 3m                | 5x F1A
 MS-IC-4| 6m                | 5x F1
 MS-IC-25| 9m              | 5x F1
-
-
-![Saturn MLV-V-1 Baseline](https://user-images.githubusercontent.com/12999059/140526596-3472931e-8cd0-43c4-8482-f4daa088c03e.png)
-
-
-Variant | First | Second | Third | Boosters | Comments
--- | -- | -- | -- | -- | --
-MLV-V-1 | MS-IC-1 | MS-II-1; 5xJ2 or J-2T | S-IVB |   | J-2T allows short S-II interstage
-MLV-V-1A | MS-IC-1; 6xF1 | MS-II-2;  7xJ2 | MS-IVB |   |  
-MLV-V-2 | MS-IC-1 | MS-II-1 | MS-IVB; 1xRL-20 |   |  
-MLV-V-3 | MS-IC-1 | MS-II-2 | MS-IVB; 1xRL-20 |   |  
-MLV-V-3B | MS-IC-1 | MS-II-2; 4-7xRL20 | MS-IVB; 1xRL-20 or J-2T |   | Uprated S-IC with INT-17 on top
-MLV-V-4(S) | S-IC | S-II | S-IVB | 4x UA-1205 |  
-MLV-V-4(S)A | MS-IC-4 | MS-II-1 | MS-IVB | 4x UA-1205 |  
-MLV-V-4(S)B | MS-IC-4 | S-II | S-IVB | 4x UA-1207 | V-22(S) with stretched tanks & adv engines dropped after Phase 1 study
-MLV-V-23(L) | MS-IC-1; 5xF1 | S-II | MS-IVB | 25x4m (KSP Scale) LRB; 2x F1 | 24(L) with adv engines dropped after Phase 1 study
-MLV-V-25(S) | MS-IC-25 | S-II | MS-IVB | 4x UA-1207 |
-ELV | MS-IC-4 | MS-II-1; 7xJ2 | MS-IVB | 4x UA-1207 | NASA no size limit study
-V/4-260 | S-IC | MS-II-2 |   | 4x AJ-260X with addt'l fuel tanks | Boeing study
 
 ![Saturn MLV](https://user-images.githubusercontent.com/12999059/142425393-a7ddd427-7649-44ee-a110-49b29854452e.png)
 
