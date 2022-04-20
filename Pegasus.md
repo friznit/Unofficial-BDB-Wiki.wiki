@@ -1,0 +1,3 @@
+Pegasus satellites were designed to measure the impact of micrometeorites on orbiting spacecraft.  They were launched on Saturn I test flights together with a boilerplate Apollo Command Module, Launch Escape System and the Pegasus experiment folded inside the Service Module.  The LES is jettisoned after second stage ignition, followed by the Apollo CSM once orbit is reached and finally the Pegasus "wings" are deployed.
+
+![Saturn I Pegasus](https://user-images.githubusercontent.com/12999059/164185450-67f34d18-fade-4420-ae80-0b896a2c2a9f.png)
