@@ -46,3 +46,5 @@ C | S-ID |   | S-IVB | Optional Centaur (S-V)
 D (Uprated) | S-ID (+8m); 5x F1A | S-II; 5x J2S | S-IVB | 2/4x 120"; 156" or 260" SRB
 
 ![front_Saturn V-B Offset_1](https://user-images.githubusercontent.com/12999059/141980798-815e6df9-0f3f-4249-829f-9903d4f9c523.png)
+
+_Saturn V-B_
