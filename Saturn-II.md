@@ -1,5 +1,5 @@
 ## Background
-Saturn intermediate payload concepts are intended to create lower-cost launch vehicle based on Saturn V hardware to bridge the gap between Saturn IB and Saturn V MLV.  Proposals include using the S-II as a first stage with modified sea-level J2 engines or standard J2's air lit after 'Stage 0' solid booster burn out.
+The Saturn intermediate payload study (1966) intended to create lower-cost launch vehicle based on Saturn V hardware to bridge the gap between Saturn IB and Saturn V MLV.  Proposals include using the S-II as a first stage with modified sea-level J2 engines or standard J2's air lit after 'Stage 0' solid booster burn out.
 
 Saturn V INT-20 uses the S-IC and S-IVB, skipping the S-II altogether and optionally reducing the number of first stage engines to compensate for the lower overall mass. INT-21 uses the S-IC and S-II second stage with no S-IVB upper stage. A similar design launched Skylab, given that the orbital workshop was a converted S-IVB stage.
 
