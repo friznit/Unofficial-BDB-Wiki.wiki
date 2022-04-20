@@ -1,4 +1,4 @@
-* [Skylab](#Skylab)
+
 
 ![Skylab Top](https://user-images.githubusercontent.com/12999059/137488895-18010a47-5b08-4227-8e5b-bc5ff60e88df.png)
 
@@ -6,7 +6,12 @@ Skylab is a large orbital lab supporting up to 6 scientists. Two wet lab variant
 
 Tags: Hokulani
 
-## Basic Build Guide
+* [Skylab](#Skylab)
+* [Wetlab](#Wetlab)
+* [Spacelab](#Spacelab)
+* [Venus Flyby](#Venus Flyby)
+
+## Skylab
 Start by placing a Sarnus-S-IVB-IU Instrument Unit as the root part, then add the Hokulani-OWS Orbital Workshop and RMPS Radiator Unit below.  Stack the ALM Airlock and MDA Multiple Docking Adapter above the IU.  The RT90 Truss Structure attaches to a hidden node in the Airlock Module so that it sits over the top of Docking Adapter assembly.  Finally, assemble the Telescope on the truss and add the external experiments, antennae, solar panels and RCS units.  Make sure that the OWS Orbital workshop is not the root part.  It causes a bug with the shield jettison.
 
 ![Skylab Offset](https://user-images.githubusercontent.com/12999059/137493788-8206f07d-e968-4d5d-b03e-20226ff59c56.png)
@@ -42,7 +47,7 @@ Skylab is launched on a two stage Saturn V rocket: the lower S-IC first stage an
 
 ![Skylab Launch Config](https://user-images.githubusercontent.com/12999059/137493869-bf4cc1f2-94ea-40c5-aa44-6fc2975fe0e5.png)
 
-## Wetlab Configuration
+## Wetlab
 The original plan was to launch Skylab on a Saturn 1B rocket as a wetlab. Once in orbit, the modified S-IVB stage would be drained of fuel and converted into a lab. The ATM would be attached to a LEM Ascent Module and launched with the crew separately. This assembly replaces the S-IVB stage.
 
 - Replace OWS Orbital Workshop with a WWS Wet Workshop.
@@ -50,7 +55,7 @@ The original plan was to launch Skylab on a Saturn 1B rocket as a wetlab. Once i
 - Remove the Truss Structure
 - Replace the upper docking port with an Apollo Active Docking Port
 
-## ETS Spacelab
+## Spacelab
 Additional parts are provided to build the Spacelab concept from the Eyes Turned Skyward alternate history timeline.
 
 - Hokulani-RAM Adapter Module replaces the Airlock Module
