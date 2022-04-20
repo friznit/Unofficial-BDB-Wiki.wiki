@@ -10,20 +10,20 @@ Other designs including the Saturn V/4-260, which works around load bearing chal
 ## Variants
 The naming conventions from the various MLV studies can be confusing so they have been slightly simplified for the purpose of this guide.
 
-Variant | First | Second | Third | Boosters | Comments
+Variant | First Stage | Second Stage | Third Stage | Boosters
 -- | -- | -- | -- | -- | --
-MLV-V-1 | MS-IC-1 | MS-II-1; 5xJ2 or J-2T | S-IVB |   |
-MLV-V-1A | MS-IC-1; 6xF1 | MS-II-2;  7xJ2 | MS-IVB |   |
-MLV-V-2 | MS-IC-1 | MS-II-1 | MS-IVB; 1xRL-20 |   |  
-MLV-V-3 | MS-IC-1 | MS-II-2 | MS-IVB; 1xRL-20 |   |  
-MLV-V-3B | MS-IC-1 | MS-II-2; 4-7xRL20 | MS-IVB; 1xRL-20 or J-2T |   | Uprated S-IC with INT-17 on top
-MLV-V-4(S) | S-IC | S-II | S-IVB | 4x UA-1205 |  
-MLV-V-4(S)A | MS-IC-4 | MS-II-1 | MS-IVB | 4x UA-1205 |  
-MLV-V-4(S)B | MS-IC-4 | S-II | S-IVB | 4x UA-1207 | V-22(S) with stretched tanks & adv engines dropped after Phase 1 study
-MLV-V-23(L) | MS-IC-1; 5xF1 | S-II | MS-IVB | 25x4m (KSP Scale) LRB; 2x F1 | 24(L) with adv engines dropped after Phase 1 study
-MLV-V-25(S) | MS-IC-25 | S-II | MS-IVB | 4x UA-1207 |
-ELV | MS-IC-4 | MS-II-1; 7xJ2 | MS-IVB | 4x UA-1207 | NASA no size limit study
-V/4-260 | S-IC | MS-II-2 |   | 4x AJ-260X with addt'l fuel tanks | Boeing study
+MLV-V-1 | MS-IC-1 | MS-II-1; 5xJ2 or J-2T | S-IVB |
+MLV-V-1A | MS-IC-1; 6xF1 | MS-II-2;  7xJ2 | MS-IVB |
+MLV-V-2 | MS-IC-1 | MS-II-1 | MS-IVB; 1xRL-20 |
+MLV-V-3 | MS-IC-1 | MS-II-2 | MS-IVB; 1xRL-20 |
+MLV-V-3B | MS-IC-1 | MS-II-2; 4-7xRL20 | MS-IVB; 1xRL-20 or J-2T |
+MLV-V-4(S) | S-IC | S-II | S-IVB | 4x UA-1205
+MLV-V-4(S)A | MS-IC-4 | MS-II-1 | MS-IVB | 4x UA-1205
+MLV-V-4(S)B | MS-IC-4 | S-II | S-IVB | 4x UA-1207
+MLV-V-23(L) | MS-IC-1; 5xF1 | S-II | MS-IVB | 25x4m (KSP Scale) LRB; 2x F1
+MLV-V-25(S) | MS-IC-25 | S-II | MS-IVB | 4x UA-1207
+ELV | MS-IC-4 | MS-II-1; 7xJ2 | MS-IVB | 4x UA-1207
+V/4-260 | S-IC | MS-II-2 |   | 4x AJ-260X with addt'l fuel tanks
 
 ## Basic Build Guide
 
