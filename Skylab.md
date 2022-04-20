@@ -66,9 +66,9 @@ Additional parts are provided to build the Spacelab concept from the Eyes Turned
 ![Spacelab Assembled PS](https://user-images.githubusercontent.com/12999059/137494766-dd0f6c40-5e06-44f0-8f5b-a4325128ad79.png)
 
 ## Venus Flyby
+The VFB Service Module uses a a dual mount with 2x Lunar Module Descent Engines engines.
+
 
 ![front_Venus Flyby_3](https://user-images.githubusercontent.com/12999059/164062472-dcc4f706-4eb8-4e1d-95a3-7a86f39f64f1.png)
 
 ![front_Venus Flyby_2](https://user-images.githubusercontent.com/12999059/142035053-71d5e3df-fc3a-4933-b47a-abcd37bdde3d.png)
-
-Note: The Service Module uses a a dual mount for 2x LMDE engines.
