@@ -1,17 +1,21 @@
 ## Background
-The Saturn II concept was intended to create a lower-cost heavy launch vehicle based on Saturn V hardware and phase out production of the Saturn IB.  Saturn II variants use the S-II as a first stage and S-IVB as the upper stage.  INT-17 uses seven HG-3 engines on the first stage and is a bit underwhelming, even after reducing the fuel load to compensate.  The J-2 engine modified to work at sea level and coupled with strap on boosters from Titan (INT-18) or Minuteman (INT-19) provide a better lift capability.
+Saturn intermediate payload concepts are intended to create lower-cost launch vehicle based on Saturn V hardware to bridge the gap between Saturn IB and Saturn V MLV.  Proposals include using the S-II as a first stage with modified sea-level J2 engines or standard J2's air lit after 'Stage 0' solid booster burn out.
 
-The conceptual HG-3 is not included in BDB but the RL20-P3 can act as a drop in replacement.
+Saturn V INT-20 uses the S-IC and S-IVB, skipping the S-II altogether and optionally reducing the number of first stage engines to compensate for the lower overall mass. INT-21 uses the S-IC and S-II second stage with no S-IVB upper stage. A similar design launched Skylab, given that the orbital workshop was a converted S-IVB stage.
+
+Where source docs refer to an "advanced upper stage engine", which is often assumed to be the conceptual HG-3, this guide uses the BDB RL20-P3 as a drop in replacement.
 
 Tags: Sarnus
 
 ## Variants
 
-|Launch Vehicle|First Stage|Boosters|Second Stage|
-|---|---|---|---|
-|Saturn II INT-17 |Sarnus S-II (7x HG-3SL)|                      | S-IVB     |
-|Saturn II INT-18 |Sarnus S-II (5x J-2SL)| 2/4x SRB1205 or 1207 | S-IVB     |
-|Saturn II INT-19 |Sarnus S-II (5x J-2SL)| 4-12x Minuteman SRB  | S-IVB     |
+Variant | First Stage | Second Stage | Third Stage | Boosters | Comments
+-- | -- | -- | -- | -- | --
+INT-17 |   | MS-II-2; 4-7xRL20 | MS-IVB; 1xRL-20 or J-2T |   |  
+INT-18 |   | S-II | S-IVB | UA-1205 or 1207 |  
+INT-19 |   | S-II | S-IVB | Minute Man SRBs |  
+INT-20 | S-IC; 3-5xF1 |   | S-IVB |   | 4x F1 Standard
+INT-21 | S-IC | S-II |   |   |  
 
 ## Basic Build Guide
 From top to bottom
@@ -22,14 +26,11 @@ From top to bottom
 ### First Stage & Boosters
 
 + Sarnus-SIVB Interstage adapter
-+ S-II
-   + Sarnus SII-47k Cryogenic fuel tank
-   + Sarnus SII-2300 Engine mount
-   + Sarnus HESL2J-475 "Dnoces Sea Level" Cryogenic engine
++ S-II with Sarnus HESL2J-475 "Dnoces Sea Level" Cryogenic engine
 + Sarnus SII Interstage
 + 0-4x Prometheus-1205 or 1207 SRB (INT-18)
 + 4-12x Dioscuri-MGU27A "Perseir" SRB (INT-19)
 
-![image](https://user-images.githubusercontent.com/12999059/58336440-a355f300-7e3b-11e9-93a0-556e1fbede3b.png)
+![Saturn INT](https://user-images.githubusercontent.com/12999059/151790930-51edc302-e7b4-4e9f-bcbe-1be7a8c28718.png)
 
-_Saturn II INT-18_
+_Saturn INT-17, INT-18, INT-20, INT-21_
