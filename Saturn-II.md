@@ -34,3 +34,15 @@ From top to bottom
 ![Saturn INT](https://user-images.githubusercontent.com/12999059/151790930-51edc302-e7b4-4e9f-bcbe-1be7a8c28718.png)
 
 _Saturn INT-17, INT-18, INT-20, INT-21_
+
+## Saturn Derivatives
+Saturn V-A is identical to INT-20 but uses a 2-2 main engine shutdown sequence 61s apart. Saturn V-B/C/D concepts are stage and a half designs, similar to Atlas. The first stage consists of five F1 engines, of which four are jettisoned leaving the single sustainer engine to carry the payload into orbit. The engine fairing can be equipped with parachutes to enable the engines to be recovered. S-IVB stage is added to the V-C for achieving higher orbits and an optional Centaur upper stage for deep space missions. The V-D is essentially a fully upgraded Saturn V with the addition of 4 massive SRBs. Truly a bonkers rocket.
+
+Variant | First Stage | Second Stage | Third Stage | Comments
+-- | -- | -- | -- | --
+A | S-IC |   | S-IVB |
+B | S-ID | S-IC tank | |
+C | S-ID |   | S-IVB | Optional Centaur (S-V)
+D (Uprated) | S-ID (+8m); 5x F1A | S-II; 5x J2S | S-IVB | 2/4x 120"; 156" or 260" SRB
+
+![front_Saturn V-B Offset_1](https://user-images.githubusercontent.com/12999059/141980798-815e6df9-0f3f-4249-829f-9903d4f9c523.png)
