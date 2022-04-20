@@ -11,7 +11,7 @@ Other designs including the Saturn V/4-260, which works around load bearing chal
 The naming conventions from the various MLV studies can be confusing so they have been slightly simplified for the purpose of this guide.
 
 Variant | First Stage | Second Stage | Third Stage | Boosters
--- | -- | -- | -- | -- | --
+-- | -- | -- | -- | --
 MLV-V-1 | MS-IC-1 | MS-II-1; 5xJ2 or J-2T | S-IVB |
 MLV-V-1A | MS-IC-1; 6xF1 | MS-II-2;  7xJ2 | MS-IVB |
 MLV-V-2 | MS-IC-1 | MS-II-1 | MS-IVB; 1xRL-20 |
