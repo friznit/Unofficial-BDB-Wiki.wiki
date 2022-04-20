@@ -54,6 +54,7 @@
    * [Nimbus](Nimbus)
    * [Keyhole](Keyhole)
    * [Strawman](Strawman)
+   * [Pegasus](Pegasus)
    * [Communications](Communications)
    * [Science & Exploration](Science)
 
