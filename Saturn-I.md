@@ -1,5 +1,5 @@
 ## Background
-Saturn (literally "the one after Jupiter") is the first dedicated heavy-lift space launcher.  Designed specifically to launch large payloads into low orbit, it's main historical use was testing the boilerplate version of the Apollo Command & Service Modules although it was considered for launch of the X-20 Dyna-Soar spaceplane and the Gemini Big G for lunar missions.
+Saturn is the first dedicated heavy-lift space launcher.  Designed specifically to launch large payloads into low orbit, it's main historical use was testing the boilerplate version of the Apollo Command & Service Modules although it was considered for launch of the X-20 Dyna-Soar spaceplane and the Gemini Big G for lunar missions.
 
 Most of the rocket's power comes from clustered tanks and modified engines taken from older Jupiter rockets strapped together to make a single large S-I first stage.  The second stage (S-IV) clusters six of the same RL-10 engines used on Centaur (BDB Inon), which gives it a relatively high ISP but low thrust-to-weight ratio.
 
