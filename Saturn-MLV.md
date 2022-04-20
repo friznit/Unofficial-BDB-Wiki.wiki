@@ -1,5 +1,5 @@
 ## Background
-Successive Saturn Modified Launch Vehicle studies as part of the Apollo Applications Program proposed a dazzling array of Saturn derived concepts, intended to deliver uprated heavy launch vehicles based on existing hardware.
+Successive Saturn Modified Launch Vehicle studies (1965-68) as part of the Apollo Applications Program proposed a dazzling array of Saturn derived concepts, intended to deliver uprated heavy launch vehicles based on existing hardware.
 
 Constrained mainly by the height of the VAB and launch infrastructure, Saturn MLV features upgraded F1A engines, stretched fuel tanks and improved upper stage engines such as the J-2T or a hypothetical "Advanced Engine." Meanwhile, Saturn ELV is the result of a NASA in-house study given no height restrictions.
 
