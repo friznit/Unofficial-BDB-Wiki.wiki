@@ -147,12 +147,6 @@ S-IV uses a cluster of six RL10-A3 engines.
 
 ![S-IVB](https://user-images.githubusercontent.com/12999059/142429033-6f63043c-3c13-4bfc-89eb-9c8bbb6dc3e6.png)
 
-### S-II
-* Saturn V (Second Stage)
-* Saturn II INT-21
-
-![image](https://user-images.githubusercontent.com/12999059/57922721-4fc23300-7898-11e9-800c-0262dac6cdfd.png)
-
 ### PAM
 Apogee Kick Motors, Payload Assist Modules and MSPB-II Upper Stage Kit for Burner / Burner-2
 * Thor-Burner
