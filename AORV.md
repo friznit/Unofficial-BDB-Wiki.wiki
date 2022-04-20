@@ -14,6 +14,6 @@ The Rhea ORV is based on the Titan Transtage and is large enough to mount a MOS-
 ![front_Transtage MOS ORV_1](https://user-images.githubusercontent.com/12999059/88414753-43f3ca00-cdd5-11ea-9996-d0e976179ae4.png)
 
 ## Advanced Automated Rendezvous Docking Vehicle (AARDV)
-The Aardvark is the Apollo programme's answer to an autonomous resupply vehicle.  Designed primarily to service the ETS Spacelab, the Block I has a pressurised container for cargo deliveries and trash removal, whilst the Block II adds an unpressurised compartment for shipping hardware and components to the station.  A cut down variants without cargo also serves as a tug for manoeuvering space station modules into position.
+The Aardvark is the Apollo programme's answer to an autonomous resupply vehicle.  Designed primarily to service the ETS Spacelab, the Block I has a pressurised container for cargo deliveries and trash removal, whilst the Block II adds an unpressurised compartment for shipping hardware and components to the station.  A cut down variants without cargo also serves as a tug for manoeuvring space station modules into position.
 
-![image](https://user-images.githubusercontent.com/12999059/58754668-89688000-84cd-11e9-961a-56822fd9368d.png)
+![ETS_AARDV Blk 1-2](https://user-images.githubusercontent.com/12999059/150132820-e0747935-aa86-45d9-bd66-6253e5353c3a.png)
