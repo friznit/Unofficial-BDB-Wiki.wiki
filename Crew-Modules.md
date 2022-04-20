@@ -2,6 +2,7 @@
 * [Leo (Gemini)](#Gemini)
 * [Advanced Leo (Gemini Applications)](Gemini-Applications)
 * [Kane (Apollo)](#Apollo)
+* [ASTP](#ASTP)
 
 ## Mercury
 This one man capsule sees use on the Etoh (Mercury-Redstone Launch Vehicle) for sub-orbital test flights and later the Bossart-D (Atlas-D Mercury) for orbital flights.
@@ -52,3 +53,10 @@ Block III was conceptualised for the Apollo Applications Project as a cut down C
 Block V is a a developmental crew transport vehicle for Project Constellation, aiming to carry crew to the Earth-Moon L2 Lagrange region.
 
 ![Apollo ETS Block V](https://user-images.githubusercontent.com/12999059/142886215-6ae75bd7-2a72-4501-92f9-bd58ae67297f.png)
+
+### ASTP
+The Apollo-Soyuz Test Project (ASTP) was the first crewed international space mission and the last manned US spaceflight until the launch of the Space Shuttle six years later.  The mission required a modified Apollo with extra propellant tanks and a specialised docking module compatible with both spacecraft.  Historically, Apollo was the 'active' spacecraft that manoeuvred into position to dock with Soyuz.
+
+The Apollo command and service module is launched on a Saturn IB with the ASTP docking module stowed in the launch-vehicle adapter using a purpose-built SLA truss.  Once in orbit, the CSM extracts the docking module and manoeuvres into position to dock with Soyuz.  Soyuz 7K-TM and compatible docking ports are available in the Tantares mod and a build guide is available on the [Unofficial Tantares Wiki](https://github.com/friznit/Unofficial-Tantares-Wiki/wiki).
+
+![ASTP](https://user-images.githubusercontent.com/12999059/153195184-504c14e6-1bc1-41f4-8201-f8e0f1a84ba3.png)
