@@ -67,7 +67,6 @@
 ### Other (Non BDB)
 - - - -
 * [Antares](Antares)
-* [H-II](H-II)
 * [Shuttle Derived LV](Shuttle-Derived-Launchers)
 * [International Space Station](International-Space-Station)
 
