@@ -3,7 +3,7 @@ Successive Saturn Modified Launch Vehicle studies (1965-68) as part of the Apoll
 
 Constrained mainly by the height of the VAB and launch infrastructure, Saturn MLV features upgraded F1A engines, stretched fuel tanks and improved upper stage engines such as the J-2T or a hypothetical "Advanced Engine." Meanwhile, Saturn ELV is the result of a NASA in-house study given no height restrictions.
 
-Other designs including the Saturn V/4-260, which works around load bearing challenges by adding liquid fuel tanks on top of massive AJ-260X solid rocket boosters. An alternate approach employed by the Saturn V-23(L) uses strap on liquid rocket boosters with 2x F1A engines each.
+Other designs included the Saturn V/4-260, which works around load bearing challenges by adding liquid fuel tanks on top of massive AJ-260X solid rocket boosters. An alternate approach employed by the Saturn V-23(L) uses strap on liquid rocket boosters with 2x F1A engines each.
 
 ![Saturn MLV-V-1 Baseline](https://user-images.githubusercontent.com/12999059/140526596-3472931e-8cd0-43c4-8482-f4daa088c03e.png)
 
