@@ -160,7 +160,7 @@ The two Stage Inertial Upper Stage is an Orbus-6 Solid Rocket Motor atop an Orbu
 
 * Titan 34D
 * Titan IV (Third Stage)
-* Space Shuttle
+* [Space Shuttle](https://forum.kerbalspaceprogram.com/index.php?/topic/186023-111-shuttle-orbiter-construction-kit-stockalike-space-shuttle-orbiter-tubes-v116/) (with [SPDS](https://forum.kerbalspaceprogram.com/index.php?/topic/208905-112x-breaking-ground-shuttle-payload-delivery-systems-10/))
 
 ![Untitled](https://user-images.githubusercontent.com/12999059/59868416-c1563b00-9388-11e9-9c31-ff7ff9fadebc.png)
 
