@@ -38,6 +38,7 @@
 - - - -
 * [Upper Stages](Upper-Stages)
 * [Rocket Engines](Rocket-Engines)
+* [Nuclear Engines](Nuclear-Engines)
 
 ### Crew Modules & Payloads
 - - - -
