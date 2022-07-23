@@ -6,13 +6,13 @@
 
 * NERVA II (BDB Redwood) is built around the incredibly powerful Phoebus II reactor and emphasises relatively higher thrust for demanding interplanetary missions.
 
-* SNTP 75 TIMBER WIND (BDB LUMBER GUST) is a nuclear thermal rocket powered by a high temperature particle bed reactor.
+* SNTP 75 TIMBER WIND (BDB LUMBER GUST II) is a nuclear thermal rocket powered by a high temperature particle bed reactor (PBR). PBR reactors allow for higher efficiency and higher thrust to weight ratio than traditional fuel rod based designs. SNTP 75 is a dual mode engine where it can either run on pure LH2 like most nuclear engines or in an Oxidiser augmented mode for a significant increase in thrust at the cost of efficiency. In the Ox augmented mode SNTP 75 is a very viable sea level sustainer engine and can be switched in flight to LH2 only at higher altitudes. Finding the perfect switchover point can be an interesting challenge.
 
-* SNTP 45 is a smaller, vacuum optimised version of the TIMBER WIND with lower thrust but very high efficiency.
+* SNTP 45 is a smaller, vacuum optimised version of the TIMBER WIND with lower thrust but very high efficiency. This engine does not feature an Ox augmented mode unlike its larger sibling.
 
 ### Nuclear Stages
 
-Nuclear engines enjoy very high ISP when using pure Liquid Helium (LH2) as fuel.  However, LH2 is a low density fuel compared to LFO so an equivalent size of fuel tank produce lower dV.  To get equivalent dV with LH2, you'd need a lot more volume (a bigger fuel tank).  Of course the dry mass of tankage weighs more so you get diminishing returns and the large size can make rocket designs awkward.  Very large nuclear tugs for interplanetary missions are therefore typically assembled in orbit. Alternatively, considering that an LH2 stage is much lighter than a similar size LFO stage, nuclear upper stages can be useful since the main booster stages of a rocket have less overall mass to lift.
+Nuclear engines enjoy very high ISP when using pure Liquid Hydrogen (LH2) as fuel.  However, LH2 is a low density fuel compared to LFO so an equivalent size of fuel tank produce lower dV.  To get equivalent dV with LH2, you'd need a lot more volume (a bigger fuel tank).  Of course the dry mass of tankage weighs more so you get diminishing returns and the large size can make rocket designs awkward.  Very large nuclear tugs for interplanetary missions are therefore typically assembled in orbit. Alternatively, considering that an LH2 stage is much lighter than a similar size LFO stage, nuclear upper stages can be useful since the main booster stages of a rocket have less overall mass to lift.
 
 ### Example Uses
 
