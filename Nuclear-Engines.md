@@ -13,14 +13,17 @@
 * SNTP 45 is a smaller, vacuum optimised version of the TIMBER WIND with lower thrust but very high efficiency.
 
 **Nuclear Stages**
+
 Nuclear engines enjoy very high ISP when using pure Liquid Helium (LH2) as fuel.  However, LH2 is a low density fuel compared to LFO so an equivalent size of fuel tank produce lower dV.  To get equivalent dV with LH2, you'd need a lot more volume (a bigger fuel tank).  Of course the dry mass of tankage weighs more so you get diminishing returns and the large size can make rocket designs awkward.  Very large nuclear tugs for interplanetary missions are therefore typically assembled in orbit. Alternatively, considering that an LH2 stage is much lighter than a similar size LFO stage, nuclear upper stages can be useful since the main booster stages of a rocket have less overall mass to lift.
 
 **Example Uses**
+
 Nuclear Upper Stage - heavy lift vehicle for high orbit insertion requiring very high dV but low thrust in the upper stage, such as launching a large satellite directing into geostationary orbit
 
 Interplanetary Tug - extremely high dV requirements for long interplanetary ejection burns.  The massive tanks typically require assembly in orbit.
 
 **Cryofuel Boil Off**
+
 LH2 is subject to boiloff: cryogenically cooled fuel dissipates due to heating from external sources (engines, radiation, friction, the sun etc), making these stages less efficient to use for long duration missions.  Cryo stages are generally best used for early phases, such as ejection burns from the home planet.  However, boiloff can be mitigated by insulating the tanks or using radiators.
 
 BDB includes an (optional) integration with System Heat to support boiloff mitigation.
