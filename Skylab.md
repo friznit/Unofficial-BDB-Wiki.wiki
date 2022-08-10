@@ -7,7 +7,6 @@ Skylab is a large orbital lab supporting up to 6 scientists. Two wet lab variant
 * [Skylab](#Skylab)
 * [Wetlab](#Wetlab)
 * [Spacelab](#Spacelab)
-* [Venus Flyby](#Venus-Flyby)
 
 Tags: Hokulani; VFB
 
