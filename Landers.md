@@ -31,6 +31,6 @@ The Apollo Applications Programme proposed a number of modified Lunar Modules fo
 ![front_LM Truck_1](https://user-images.githubusercontent.com/12999059/169543340-4fd46d7f-c846-465f-8cbd-aaea59f022de.png)
 
 ### Other Applications
-- **LM Lab** is an ascent stage with the engine and fuel removed to provide space for science experiments and supplies to support 3 crew for up to 30 days in orbit.  It is launched on Saturn V or Saturn IB.
+**LM Lab** is an ascent stage with the engine and fuel removed to provide space for science experiments and supplies to support 3 crew for up to 30 days in orbit.  It is launched on Saturn V or Saturn IB.
 
 ![front_LM Lab_1](https://user-images.githubusercontent.com/12999059/169543344-b486b6e8-0a9f-47ec-b855-cb13a34a851f.png)
