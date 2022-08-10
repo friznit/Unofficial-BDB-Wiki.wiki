@@ -4,14 +4,14 @@
 
 Skylab is a large orbital lab supporting up to 6 scientists. Two wet lab variants and parts to build Spacelab from the [Eyes Turned Skyward](https://www.alternatehistory.com/wiki/doku.php?id=timelines:eyes_turned_skyward_spacecraft_and_launch_vehicle_technical_data) alternate history timeline are available (not to be confused with the the Space Shuttle Spacelab).
 
-* [Skylab](#Skylab)
+* [Skylab](#Basic-Build-Guide)
 * [Wetlab](#Wetlab)
 * [Spacelab](#Spacelab)
 * [Skylab Reactivation Proposal](#Skylab-Reactivation-Proposal)
 
 Tags: Hokulani; VFB
 
-## Skylab
+## Basic Build Guide
 Start by placing a Sarnus-S-IVB-IU Instrument Unit as the root part, then add the Hokulani-OWS Orbital Workshop and RMPS Radiator Unit below.  Stack the ALM Airlock and MDA Multiple Docking Adapter above the IU.  The RT90 Truss Structure attaches to a hidden node in the Airlock Module so that it sits over the top of Docking Adapter assembly.  Finally, assemble the Telescope on the truss and add the external experiments, antennae, solar panels and RCS units.  Make sure that the OWS Orbital workshop is not the root part.  It causes a bug with the shield jettison.
 
 ![Skylab Offset](https://user-images.githubusercontent.com/12999059/137493788-8206f07d-e968-4d5d-b03e-20226ff59c56.png)
