@@ -3,7 +3,7 @@ The Restone (BDB Etoh) family of rockets were derived from the PGM-11 ballistic 
 
 ![front_Jupiter-A_Sketch](https://user-images.githubusercontent.com/12999059/70802868-90d8e200-1daa-11ea-84b9-91bf03a0d8a5.png)
 
-_Jupiter A_
+[_Jupiter A_](#Jupiter-A)
 
 Tags: Etoh
 
