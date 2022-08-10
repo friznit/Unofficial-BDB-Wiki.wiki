@@ -64,3 +64,22 @@ Additional parts are provided to build the Spacelab concept from the Eyes Turned
 - Hokulani-EALM Expansion Airlock Module - Also flown up separately and docked to the upper docking node.  Final assembly requires some EVA to attach 4 EAS Struts.
 
 ![Spacelab Assembled PS](https://user-images.githubusercontent.com/12999059/137494766-dd0f6c40-5e06-44f0-8f5b-a4325128ad79.png)
+
+## Skylab Reactivation Proposal
+A 1978 proposal using the Space Shuttle to reactive Skylab and extend its operational life.
+
+- Mission 1 STS-2A (Columbia) boosts Skylab to a higher orbit using a remote-controlled Teleoperator Retrieval System, adding five years of operational life.
+
+![image](https://user-images.githubusercontent.com/12999059/169514575-190a87c6-bd19-4867-bfcd-c44144fe8bf2.png)
+
+- Missions 2 & 3 attach a docking adapter, conduct repairs & replace worn system components.  The adapter can be fitted with either Apollo Docking Mechanisms or APAS75 docking ports.
+
+![Skylab Docking Adapter](https://user-images.githubusercontent.com/12999059/182851650-c40b2480-ee5e-4eed-87c4-7fa2306625c4.png)
+
+- Mission 4 attaches a 25kw solar-powered Power Expansion Package built on two repurposed Hubble service modules.  The 4x square Power Module Passive Berthing Ports are used for stowage in the Space Shuttle cargo bay.  They also allow for deployment of the PEP in different orientations when used on the STS itself.  The radiator is optional.
+
+![Skylab Power Tower](https://user-images.githubusercontent.com/12999059/182852371-2ea0cf90-058b-4b51-a4fa-931ab77a1eab.png)
+
+- Over the next five years, Skylab is expanded to accommodate eight crew with a new docking module, additional logistics modules, Spacelab modules and pallets and an orbital vehicle space dock using the shuttle's external tank.
+ 
+![Skylab Reactivation Proposal](https://user-images.githubusercontent.com/12999059/182853548-44f42c0d-5e93-4f46-9a87-354a1c645489.png)
