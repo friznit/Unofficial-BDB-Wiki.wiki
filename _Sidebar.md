@@ -64,6 +64,7 @@
 * [Manned Orbital Lab](MOL)
 * [Gemini Program C](Gemini-Prog-C)
 * [Skylab](Skylab)
+* [EOSS](EOSS)
 * [Venus Flyby](Venus-Flyby)
 
 ### Other (Non BDB)
