@@ -10,7 +10,7 @@ Tags: MRV
 - The MRV in its transit configuration is stored in the cut out portion of the MLEM Descent Stage (use the "J-Class" config switch) attached to a hinge joint and slider for deployment on the surface
 - Fill the MLEM Q3 Cargo Bay with additional MRV parts to balance the load during landing.  Any remaining parts can go in the Descent Stage cargo storage
 - The cargo space on the MRV itself is intended for ALSEP stations and experiments.  Do not put anything in the rover storage during transit
-- The additional parts are fitted to the MRV by an engineer once deployed on the surface.  Point the MRB due North before starting so you don't have to rotate parts as much
+- The additional parts are fitted to the MRV by an engineer once deployed on the surface.  Point the MRV due North before starting so you don't have to rotate parts as much
 - Recommended settings for hinge parts to minimise issues:  keep motors engaged; lock only the base deployment hinge; do not lock the chassis hinges; do not use autostruts.
 
 ![LRV Build Guide](https://user-images.githubusercontent.com/12999059/178555981-c2d1f4db-be45-4ebe-b07a-3caac53ef696.png)
