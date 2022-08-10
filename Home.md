@@ -56,10 +56,11 @@ BDB uses [Kerbalised names](BDB-Names) by default but there is an optional Real 
 ## Upper Stages & Crew Modules
 [![Icon_upper](https://user-images.githubusercontent.com/12999059/64911052-0e8e4280-d715-11e9-85a2-11e7051c38c9.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Upper-Stages)
 [![Icon_CSM](https://user-images.githubusercontent.com/12999059/64911058-15b55080-d715-11e9-93f7-17324d8c4531.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Crew-Modules)
-[![Landers](https://user-images.githubusercontent.com/12999059/183916288-8eed1541-972a-4237-9f61-f5a0e7980708.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Landers)
+[![Landers](https://user-images.githubusercontent.com/12999059/183917896-11409f09-216c-473e-83b4-fe0229dc83e8.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Landers)
 [![Icon_AORV](https://user-images.githubusercontent.com/12999059/64899323-b3ac0b00-d682-11e9-8db9-8150b74ed01d.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/AORV)
 
 ## Satellites & Orbitals
 [![Icon_Sats](https://user-images.githubusercontent.com/12999059/64899335-bad31900-d682-11e9-97c8-1db53beb38a0.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Satellites)
 [![Icon_MOL](https://user-images.githubusercontent.com/12999059/64899339-c0c8fa00-d682-11e9-9744-39e8517cb910.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/MOL "MOL")
 [![Icon_skylab](https://user-images.githubusercontent.com/12999059/64899342-c45c8100-d682-11e9-98e2-f38a449a925e.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Skylab "Hokulani")
+[![VFB](https://user-images.githubusercontent.com/12999059/183918267-bf5bd4f4-42f6-411e-a71d-97991b6e9dbb.png)](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Venus-Flyby)
