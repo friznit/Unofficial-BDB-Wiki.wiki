@@ -1,4 +1,5 @@
 ## Early Lander Concept
+The BDB Dona lander is a fictional concept derived from the many design proposals for a Lunar Orbit Rendezvous (LOR) lander which separates from the mothership before landing on the surface, as opposed to a Direct Ascent lander where the whole spacecraft lands.
 
 Tags: Dona
 
