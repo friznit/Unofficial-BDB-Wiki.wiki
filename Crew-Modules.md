@@ -24,6 +24,8 @@ Tags: Leo
 
 The [Advanced Gemini](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Gemini-Applications) programme proposed a range of applications for the spacecraft.  There are several Gemini Ferry propositions for both manned and unmanned cargo flights and Big Gemini or "Big G" is intended to provide large-capacity, all-purpose access to space for up to 12 crew.
 
+![Gemini Big G](https://user-images.githubusercontent.com/12999059/160117949-77e5a173-a0d7-485a-9e60-bedf71f8c1bb.png)
+
 ## Apollo
 Block 1 was abandoned during testing and replaced with the safer and more capable Block 2. With a 3 man crew, the design was meant to be a general purpose orbiter but was modified for a Direct Ascent Mun landing before being pressed into service for Munar Orbit Rendezvous. The flexibility of the design is testament to its superb engineering.
 
