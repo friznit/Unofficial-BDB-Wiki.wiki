@@ -2,13 +2,13 @@ Atlas (Bossart) Performance calculations
 ----------------------------------------
 The atlas launch vehicle uses a stage and half design so the process to calculate its Δv capability is more complicated than for a standard launch vehicle like the Titan II. A stage and half rocket has two flight phases, the booster phase (before the booster skirt jettison) and the sustainer phase. The Δv budget depends on the payload mass AND the propellant burned by the sustainer phase while in standard rockets the Δv capability depends only on the payload mass. The Δv budget can also be calculated as a function of TWR at booster skirt jettison to better integrate with the skirt autojettison module.
 
-![Picture1](https://user-images.githubusercontent.com/28099190/162621178-f8362d6a-5a8e-49a8-bd2e-570df40af074.png)
-
 First let's understand the information in this chart.
 * On the horizontal axis we have the _payload mass_ in tons (same unit as ksp). It includes everything that goes on top of the rocket (spacecraft, upper stage, fairing, decoupler and so on).
 * On the vertical axis we have the _TWR at booster skirt jettison_ in Gees (1 Gee = 9.8m/s²).
 * The horizontal dotted lines show the TWR after skirt jettison, also in Gees. This is important to know because it affects the rocket's stability..
 * The two solid lines are the flight envelope boundaries, the bottom one represents a scenario where the skirt is jettisoned at launch (full sustainer phase) while the top one represents a scenario without skirt jettison (full booster scenario).
+
+![Picture1](https://user-images.githubusercontent.com/28099190/162621178-f8362d6a-5a8e-49a8-bd2e-570df40af074.png)
 
 The interaction between flight envelope limits and required TWR after skirt jettison allow us to classify the rocket configuration (payload mass and TWR at skirt jettison) into 5 categories:
 1. Late Skirt Separation: TWR too high due to long booster phase, this results in Δv losses as the booster phase Isp is smaller than the sustainer phase. Consider using a smaller rocket.
