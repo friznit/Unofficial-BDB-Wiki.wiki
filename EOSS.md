@@ -1,4 +1,4 @@
-EOSS is a pre-Skylab concept (1967) for an advanced orbital workshop based on the S-IVB stage of Saturn V.  The S-II booster stage is jettisoned but the interstage remains attached to S-IVB and the space utilised for scientific and orbital observation equipment.  The Interstage Station Module is fitted with a passive docking port under a jettisonable cover for docking an Apollo (BDB Kane) spacecraft.
+Early Orbital Space Station is a pre-Skylab concept (1967) for an advanced orbital workshop based on the S-IVB stage of Saturn V.  The S-II booster stage is jettisoned but the interstage remains attached to S-IVB and the space utilised for scientific and orbital observation equipment.  The Interstage Station Module is fitted with a passive docking port under a jettisonable cover for docking an Apollo (BDB Kane) spacecraft.
 
 An alternative concept retained the the S-II to provide space for a crew of up to 9.  In this configuration the EOSS could be tumbled end over end to provide artificial gravity.
 
