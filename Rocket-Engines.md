@@ -7,6 +7,9 @@ XLR-129 is a direct successor to the RL20 and has a similar powerhead where the 
 ### RS-30
 Rocketdyne's RS-30 resulted from a study to select an optimum configuration for a 20 klbf hydrolox topping-cycle engine (old terminology for staged combustion).  While slightly less powerful than late model RL10 engines, it could serve as a drop in replacement and the extraordinarily high vacuum ISP makes the engine ideal for long duration on orbit applications, such as the IPP space tug.
 
+### MB-60
+The MARC-60 Mitsubishi Aerojet Rocketdyne Collaboration (aka MB-60 or RS-73) was a proposal for future Delta IV and H2A upgrades and was briefly considered for the SLS EUS.  The engine is an expander bleed design with additional boost pumps for high chamber pressure. The bleed exhaust is injected into the nozzle extension for film cooling, which recovers some ISP from the open cycle. The film cooling also allows the use of a simple sheet metal nozzle extension.
+
 ### E-1
 Occupying a middle ground between the H-1 and the F-1 booster engines, the E-1 is a bit of a curious use case. Originally developed for the Titan I first stage (where it would be accompanied by a pair of LR-101 verniers), it was later proposed in a 4-engine cluster for the Saturn I first stage.
 
