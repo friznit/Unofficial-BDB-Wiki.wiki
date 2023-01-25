@@ -1,5 +1,5 @@
 ## Background
-Over the course of its long life, there have been many [proposed Atlas designs](https://www.spacelaunchreport.com/atlasnot.html) that were never developed.  Some are essentially early concepts for launch vehicles that flew many years later.  Some of the more unique variants that can be built with BDB parts are listed below.
+Over the course of its long life, there have been many [proposed Atlas designs](https://web.archive.org/web/20220406013828/http://www.spacelaunchreport.com/atlasnot.html) that were never developed.  Some are essentially early concepts for launch vehicles that flew many years later.  Some of the more unique variants that can be built with BDB parts are listed below.
 
 Tags: Bossart, SLV3X, CELV
 
