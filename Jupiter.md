@@ -17,8 +17,7 @@ Tags: Chryslus
 The Jupiter first stage tank and 6K third stage tank are under-fuelled by default.  Propellant loading should be adjusted depend on the mission profile with reduced upper stage loading offset by increased first stage propellant and vice-versa.
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/96153801-026f4880-0f06-11eb-95a0-c5d5375d5d18.png
-" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/96153801-026f4880-0f06-11eb-95a0-c5d5375d5d18.png" align="right" />
 </p>
 
 ### Fourth Stage
