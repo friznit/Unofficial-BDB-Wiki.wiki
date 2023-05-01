@@ -21,7 +21,7 @@ Tags: Bossart
 |---|---|---|---|
 | Atlas-Able           | BMT LR89-5            | Alpha        |                  |
 | Atlas-Agena LV-3A    | BMT LR89-5            | Belle A/B/D  |                  |
-| Atlas-Mercury LV-3B  | BMT LR89-5            | Hermes       |                  |
+| Atlas-Mercury LV-3B  | BMT LR89-5            | Hermes       | Use 1.25m Part Swith |
 | Atlas-Centaur LV-3C  | BMM LR89-5            | Inon D       |                  |
 | Atlas SLV-3          | BMT LR89-7            | Belle D      |                  |
 | Atlas SLV-3A         | BMST LR89-7           | Belle D      |                  |
