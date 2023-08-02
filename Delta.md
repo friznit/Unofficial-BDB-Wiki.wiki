@@ -7,7 +7,7 @@ Tags: Daleth
 
 Variants | First Stage | Boosters | Second Stage | Third Stage |
 -- | -- | -- | -- | --
-Delta II-6920  | RS-27A | 9x Dioscuri 4A | Daleth K |
+Delta II-6920  | RS-27  | 9x Dioscuri 4A | Daleth K |
 Delta II-7925H | RS-27A | 9x GEM-46 | Daleth K | Staara-48B
 Delta III-8940 | RS-27A | 9x GEM-46  | DCSS RL10B-2 |
 
