@@ -65,9 +65,9 @@
 
 ### Stations
 - - - -
-* [Manned Orbital Lab](MOL)
-* [Manned Orbital Research Lab](MORL)
 * [Gemini Program C](Gemini-Prog-C)
+* [Manned Orbital Research Lab](MORL)
+* [Manned Orbital Lab](MOL)
 * [Skylab](Skylab)
 * [EOSS](EOSS)
 * [Venus Flyby](Venus-Flyby)
