@@ -1,5 +1,7 @@
 ## Background
-Peacekeeper (also known as MX for Missile eXperimental) was originally a land based ICBM. The private launch firm Orbital Sciences Corporation subsequently developed Minotaur, a civilian satellite launch system using old Peacekeeper components.   
+LGM-30 Minuteman (BDB Mutineer) and Peacekeeper (also known as MX for Missile eXperimental) were originally land based ICBMs.  The private launch firm Orbital Sciences Corporation subsequently developed Minotaur, a civilian satellite launch system using old Minuteman and Peacekeeper components.
+
+Pegasus (BDB Hippogriff) is a privately developed air-launched vehicle capable of carrying small payloads into low orbit.  It is released from a carrier aircraft and its first stage wing and tail provide lift and attitude control while in the atmosphere.  Minotaur-C (BDB Aldebaran), formerly known as Taurus, is based on Pegasus but uses a "zeroth" solid stage instead of an aircraft launch.
 
 Athena is a purpose built solid-fuelled SLV developed by Lockheed.  The Athena III proposal features a Space Shuttle Solid Rocket Booster topped by a Castor 120 with Castor 30 upper stage and OAM.
 
@@ -9,16 +11,23 @@ Pitch over immediately after launch, ending at 65-75 degrees before hitting mach
 
 Tags: MX, Minotaur, Athena
 
+![Solids](https://github.com/friznit/Unofficial-BDB-Wiki/assets/12999059/7bec8de5-32fd-4c8b-ace6-e777123210a3)
+
 ## Variants
 
 |Launch Vehicle|First Stage|Second Stage|Third Stage|Fourth Stage|Remarks|
 |---|---|---|---|---|---|
-|Peacekeeper/MX|SR-118|SR-119|SR-120|Paxus Post Boost Vehicle|Black paint|
-|Minotaur IV|SR-118|SR-119|SR-120|Pulgasari Guidance & Control Assembly|White paint|
+|Minuteman 3|M-55A1|SR-119|SR-73|Propulsion System Rocket Engine|||
+|Minotaur I|M-55A1|SR-119|Orion-50XL|Orion-38 + HAPS||
+|Peacekeeper/MX|SR-118|SR-119|SR-120|Post Boost Vehicle|Black paint|
+|Minotaur III|SR-118|SR-119|SR-120|Guidance & Control Assembly + HAPS|White paint|
+|Minotaur IV|SR-118|SR-119|SR-120|Guidance & Control Assembly + Orion-38/Star-48BV|White paint|
 |Minotaur V|SR-118|SR-119|SR-120|Star-48BV|Star-37FM Fifth Stage|
 |Minotaur VI|SR-118|SR-118|SR-119|SR-120|Star-48BV Fifth Stage|
-|Athena Ic|Castor 120|Castor 30||Minerva Orbit Adjust Module||
-|Athena IIc|Castor 120|Castor 120|Castor 30|Minerva Orbit Adjust Module||
+|Minotaur-C|Castor 120|Orion-50ST|Orion-50XL|Orion-38 / Star-37FM||
+|Pegasus XL|Orion-50SXL|Orion-50XL|Orion-38|Control Module + HAPS|Air Launched|
+|Athena Ic|Castor 120|Castor 30||Orbit Adjust Module||
+|Athena IIc|Castor 120|Castor 120|Castor 30|Orbit Adjust Module||
 
 The first Athena I and II designs featured an Orbus 21D upper stage but this was later changed to the Castor 30 (technically Athena Ic & IIc)
 
