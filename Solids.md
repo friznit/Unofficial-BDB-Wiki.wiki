@@ -1,9 +1,9 @@
 ## Background
 LGM-30 Minuteman (BDB Mutineer) and Peacekeeper (also known as MX for Missile eXperimental) were originally land based ICBMs.  The private launch firm Orbital Sciences Corporation subsequently developed Minotaur (BDB Pulgasari), a civilian satellite launch system using old Minuteman and Peacekeeper components.
 
-Pegasus (BDB Hippogriff) is a privately developed air-launched vehicle capable of carrying small payloads into low orbit.  It is released from a carrier aircraft and its first stage wing and tail provide lift and attitude control while in the atmosphere.  Minotaur-C (BDB Aldebaran), formerly known as Taurus, is based on Pegasus but uses a "zeroth" solid stage instead of an aircraft launch.
-
 Athena (BDB Minerva) is a purpose built solid-fuelled SLV developed by Lockheed.  The Athena III proposal features a Space Shuttle Solid Rocket Booster topped by a Castor 120 with Castor 30 upper stage and OAM.
+
+Pegasus (BDB Hippogriff) is a privately developed air-launched vehicle capable of carrying small payloads into low orbit.  It is released from a carrier aircraft and its first stage wing and tail provide lift and attitude control while in the atmosphere.  Minotaur-C (BDB Aldebaran), formerly known as Taurus, is based on Pegasus but uses a "zeroth" solid stage instead of an aircraft launch.
 
 These solid-fuelled rockets have a very high TWR and will flip if not flown properly.  The first stage thrust slider can be set to 75% or so to reduce dynamic pressure loads and permit more steering during ascent.  All rockets require RCS turned on for roll control. It is advisable to start with the RCS of your payload disabled so it is not used during ascent.
 
@@ -24,10 +24,10 @@ Tags: MX, Minotaur, Athena
 |Minotaur IV|SR-118|SR-119|SR-120|Guidance & Control Assembly + Orion-38/Star-48BV|White paint|
 |Minotaur V|SR-118|SR-119|SR-120|Star-48BV|Star-37FM Fifth Stage|
 |Minotaur VI|SR-118|SR-118|SR-119|SR-120|Star-48BV Fifth Stage|
-|Minotaur-C|Castor 120|Orion-50ST|Orion-50XL|Orion-38 / Star-37FM||
-|Pegasus XL|Orion-50SXL|Orion-50XL|Orion-38|Control Module + HAPS|Air Launched|
 |Athena Ic|Castor 120|Castor 30||Orbit Adjust Module||
 |Athena IIc|Castor 120|Castor 120|Castor 30|Orbit Adjust Module||
+|Minotaur-C|Castor 120|Orion-50ST|Orion-50XL|Orion-38 / Star-37FM||
+|Pegasus XL|Orion-50SXL|Orion-50XL|Orion-38|Control Module + HAPS|Air Launched|
 
 The first Athena I and II designs featured an Orbus 21D upper stage but this was later changed to the Castor 30 (technically Athena Ic & IIc)
 
@@ -61,6 +61,11 @@ The Athena first stage Castor 120 is a civilian variant of the MX missile's SR-1
 \
 \
 ![image](https://user-images.githubusercontent.com/12999059/63597860-47c01080-c5b6-11e9-9320-e5e43194cea4.png)
+
+### Hippogriff (Pegasus)
+The Pegasus wing has a node for attaching to decoupler on the parent aircraft.  The Control Module has a recess to house HAPS and sits on top of an Orion-38 Solid Rocket Motor inside the fairing. The Minotaur-C Control Module sits on top of the interstage and has an integrated adapter for the SRM.
+
+![Minotaur-C 2210_offset](https://github.com/friznit/Unofficial-BDB-Wiki/assets/12999059/5b50c9fa-28f6-4ec6-b8ec-6119fb2541c5)
 
 _Kerbal Koncepts: [Athena IIcS](https://www.spacelaunchreport.com/athenachart.jpg)_ features up to 6x Orion 50SX SRB affixed to the first stage motor.  The closest analogue in BDB is the Castor IV radial SRM.  They do not separate and instead should be turned to have identical burn times to the Castor 120.
 \
