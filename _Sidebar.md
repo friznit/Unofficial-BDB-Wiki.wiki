@@ -7,7 +7,7 @@
    * [Redstone/Juno I](Redstone)
 * 1.5m
    * [Jupiter/Juno II-IV](Jupiter)
-   * [MX/Minotaur/Athena](Solids)
+   * [Minuteman/MX/Minotaur/Athena](Solids)
    * [Thor/Delta](Thor)
    * [Long Tank Thor](Long-Tank-Thor)
    * [Delta II & III](Delta)
