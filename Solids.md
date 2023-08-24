@@ -62,12 +62,12 @@ The Athena first stage Castor 120 is a civilian variant of the MX missile's SR-1
 \
 ![image](https://user-images.githubusercontent.com/12999059/63597860-47c01080-c5b6-11e9-9320-e5e43194cea4.png)
 
+_Kerbal Koncepts: [Athena IIcS](https://www.spacelaunchreport.com/athenachart.jpg)_ features up to 6x Orion 50SX SRB affixed to the first stage motor.  The closest analogue in BDB is the Castor IV radial SRM.  They do not separate and instead should be turned to have identical burn times to the Castor 120.
+
 ### Hippogriff (Pegasus)
 The Pegasus wing has a node for attaching to decoupler on the parent aircraft.  The Control Module has a recess to house HAPS and sits on top of an Orion-38 Solid Rocket Motor inside the fairing. The Minotaur-C Control Module sits on top of the interstage and has an integrated adapter for the SRM.
 
 ![Minotaur-C 2210_offset](https://github.com/friznit/Unofficial-BDB-Wiki/assets/12999059/5b50c9fa-28f6-4ec6-b8ec-6119fb2541c5)
-
-_Kerbal Koncepts: [Athena IIcS](https://www.spacelaunchreport.com/athenachart.jpg)_ features up to 6x Orion 50SX SRB affixed to the first stage motor.  The closest analogue in BDB is the Castor IV radial SRM.  They do not separate and instead should be turned to have identical burn times to the Castor 120.
 \
 \
 \
