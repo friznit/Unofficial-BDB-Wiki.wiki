@@ -23,7 +23,7 @@ Based on the "G-type" configuration used for Apollo 11.  See [Crew Modules](Crew
 ![Apollo 11 CSM](https://user-images.githubusercontent.com/12999059/136782138-6978bff8-6fc6-4143-a0f3-651770850b1b.png)
 
 ### Lander
-Based on the "G-type" configuration used for Apollo 11.  The descent stage has cargo space for the Apollo Lunar Surface Experiments Package (ALSEP).  The The Extended Lunar Module (ELM) used on "J-class" missions (Apollo 15, 16, 17) has space for a folded [Lunar Roving Vehicle](Rovers) in Quadrant 1 of the descent stage.
+Based on the "G-type" configuration used for Apollo 11.  The descent stage has cargo space for the Apollo Lunar Surface Experiments Package (ALSEP).  The The Extended Lunar Module (ELM) used on "J-class" missions (Apollo 15, 16, 17) has space for a folded [Lunar Roving Vehicle](Rovers) in Quadrant 1 of the descent stage.  The lander is attached to the payload structure of the SLA base via a hidden node in the descent stage, not the bottom of the engine.
 
 ![Apollo 11 MLEM](https://user-images.githubusercontent.com/12999059/136782150-dbb942f7-e7e7-4e9f-93fd-8452ce696881.png)
 
