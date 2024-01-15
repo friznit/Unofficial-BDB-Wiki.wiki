@@ -3,7 +3,7 @@ Saturn (literally "the one after Jupiter") development studies oversaw the evolu
 
 The earliest "Super-Jupiter" studies involved strapping a Titan I rocket on top of a cluster of Jupiter tanks and explored three, four and even five stage launch vehicles using an early Centaur cryogenic upper stage.
 
-Saturn C-2 is a four-stage launch vehicle using the S-I and S-IV stages from Saturn I, and inserting either an S-III second stage powered by four J-2 engines or a stretched S-II (a smaller variant of the five engine S-II used on Saturn V) and an S-V on top.
+Saturn C-2 is a four-stage launch vehicle using the S-I and S-IV stages from Saturn I, and inserting either an S-III second stage powered by two J-2 engines or a stretched S-II (a smaller variant of the five engine S-II used on Saturn V) and an S-V on top.
 
 Saturn C-3 features a widened S-IB-2 first stage tank with two F-1 engines, a widened S-II of the same diameter and topped by the S-III, S-IV and S-V stages.  Other considerations included a three engines C-3B with a first stage tank widened even further (6.25m KSP Scale) and the C-3N, which features a nuclear NERVA engine in the third stage.
 
@@ -27,7 +27,7 @@ A-1 | S-I | Titan 1-1 | Centaur C |  
 A-2 | S-IB 8x H1 (15x4) | Jupiter Cluster | Centaur C |  
 B-1 | S-IB | Titan Cluster 4xLR-89-5 (10x4) | S-IV 6xRL-10 (8x3.75) | S-V (Centaur C) (1.875x5.6)
 C-1 | S-I (Bl. 1) | S-IV | S-V |  
-C-2 (1959) | S-I | S-III 4xJ2 (8x4) [SIVB Tank] | S-IV |  
+C-2 (1959) | S-I | S-III 2xJ2 (8x4) [SIVB Tank] | S-IV |  
 C-2 (1961) | S-I | S-II 4xJ2 (14x4) [SIVB+6m] | S-IV | S-V
 C-3 (1959) | S-IB-2 2xF1 (22x5) | S-II-C3 4xJ2 (8.75x5) | S-III | S-IV + S-V
 C-3 (1961) | S-IB-2 | S-II-C3 4xJ2 (13.5x5) | S-IV | S-V
@@ -46,7 +46,7 @@ The S-V stage is a Centaur C or E (both the same, just renamed by Nasa) powered 
 - **A-1**: Inon D (insulation installed), Prometheus I first stage, Sarnus-SIVB-425 adapter, standard length S-I tank & S-I engine mount (Block 1 config) with 4x Sarnus-HD1-270 outer and 4x Sarnus-HC1-280 inner engines
 - **A-2 / B-1**: BDB does not feature any upper stage Jupiter or Titan clustered tanks
 - **C-1**: Same build as a Sarnus I except the engine fairing uses Block 1 config with no fins
-- **C-2**: Use Inon D (insulation installed) as the S-V stage; S-IV stage is the same as Sarnus I; S-III uses standard length Sarnus-SIVB tank (1959 variant) or 6m extension (1961 variant), SIVB Engine Mount (S-II Config) and 4x Sarnus HE2J "Dnoces" cryogenic engines; S-I stage same as Sarnus I
+- **C-2**: Use Inon D (insulation installed) as the S-V stage; S-IV stage is the same as Sarnus I; S-III uses standard length Sarnus-SIVB tank (1959 variant) or 6m extension (1961 variant), SIVB Engine Mount and 2x Sarnus HE2J "Dnoces" cryogenic engines; S-I stage same as Sarnus I
 - **C-3 / C-4**: KSP scale would be 5.25m diameter. 5m stock (or Restock) tanks can be substituted to get a roughly close enough fit
 - **C-5**: S-II is actually a slightly different diameter to the Saturn V but not available in game so go with the Saturn V build!
 
