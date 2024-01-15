@@ -46,7 +46,7 @@ The S-V stage is a Centaur C or E (both the same, just renamed by Nasa) powered 
 - **A-1**: Inon D (insulation installed), Prometheus I first stage, Sarnus-SIVB-425 adapter, standard length S-I tank & S-I engine mount (Block 1 config) with 4x Sarnus-HD1-270 outer and 4x Sarnus-HC1-280 inner engines
 - **A-2 / B-1**: BDB does not feature any upper stage Jupiter or Titan clustered tanks
 - **C-1**: Same build as a Sarnus I except the engine fairing uses Block 1 config with no fins
-- **C-2**: Use Inon D (insulation installed) as the S-V stage; S-IV stage is the same as Sarnus I; S-III uses standard length Sarnus-SIVB tank (1959 variant) or 6m extension (1961 variant), SIVB Engine Mount and 2x Sarnus HE2J "Dnoces" cryogenic engines; S-I stage same as Sarnus I
+- **C-2**: Use Inon D (insulation installed) as the S-V stage; S-IV stage is the same as Sarnus I; S-III uses standard length Sarnus-SIVB tank, SIVB Engine Mount and 2x Sarnus HE2J "Dnoces" cryogenic engines; S-II (used on the 1961 version of C-2) is a Sarnus-SIVB tank with 6m stretch; S-I stage same as Sarnus I
 - **C-3 / C-4**: KSP scale would be 5.25m diameter. 5m stock (or Restock) tanks can be substituted to get a roughly close enough fit
 - **C-5**: S-II is actually a slightly different diameter to the Saturn V but not available in game so go with the Saturn V build!
 
