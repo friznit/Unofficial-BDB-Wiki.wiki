@@ -102,12 +102,28 @@ Also known as "Baby Centaur," Centaur DM is a kick stage powered by a single RL1
 ### Centaur II
 Centaur II extends the fuel tank further and uses one or two RL10 engines. Atlas II used used 2xRL10-A3 engines which were upgraded to 2xRL10-A4 engines for Atlas IIA and IIAS. Atlas IIIA used only a single engine version of Centaur II with 2xRL10-A4 engines.
 
+
+| LV   | Engine |
+| -------- | ------- |
+| Atlas II  | 2xRL10A-3-3A   |
+| Atlas II-A | 2xRL-10A-4    |
+| Atlas II-AS    | 2xRL-10A-4   |
+| Atlas III-A | 1xRL10A-4 |
+
 * Atlas II, III
 
 ![CentaurII](https://user-images.githubusercontent.com/12999059/182866371-b41bd852-98c2-4d74-b49b-c8922947a427.png)
 
 ### Centaur III (Common Centaur)
-Like Centaur II, Centaur III can use either one (Single Engine Centaur) or two (Dual Engine Centaur) RL-10A-4 engines. Some missions used the RL-10A-41N with the extendable nozzle although the fixed nozzle version has been favored more recently.  Often referred to as Atlas V Centaur.  Use the regular Inon Engine Mounting Plate for DEC.
+Like Centaur II, Centaur III can use either one (Single Engine Centaur) or two (Dual Engine Centaur) RL-10A-4 engines. Some missions used the RL-10A-41N with the extendable nozzle although the fixed nozzle version has been favored more. More recently RL10-A-4 engines were replaced with the RL10-C.  Often referred to as Atlas V Centaur.  Use the regular Inon Engine Mounting Plate for DEC.
+
+| LV   | Engine |
+| -------- | ------- |
+| Atlas III-B  | 1x or 2x RL10A-4  |
+| Atlas II-A | 1x or 2x RL-10A-4   |
+| Atlas V | 1x or 2x RL-10A4-2 |
+| Atlas V (present day) | 1x or 2x RL-10C-1 |
+
 * Atlas IIIB, V, V Heavy
 
 ![Centaur III](https://user-images.githubusercontent.com/12999059/182866386-183d3ac6-3190-446d-985d-a672af58a10b.png)
