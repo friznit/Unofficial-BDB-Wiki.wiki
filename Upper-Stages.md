@@ -121,7 +121,7 @@ Like Centaur II, Centaur III can use either one (Single Engine Centaur) or two (
 | -------- | ------- |
 | Atlas III-B  | 1x or 2x RL10A-4  |
 | Atlas II-A | 1x or 2x RL-10A-4   |
-| Atlas V | 1x or 2x RL-10A4-2 |
+| Atlas V | 1x or 2x RL-10A4 |
 | Atlas V (present day) | 1x or 2x RL-10C-1 |
 
 * Atlas IIIB, V, V Heavy
