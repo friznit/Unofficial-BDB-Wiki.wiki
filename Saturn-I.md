@@ -3,7 +3,7 @@ Saturn is the first dedicated heavy-lift space launcher.  Designed specifically 
 
 Most of the rocket's power comes from clustered tanks and modified engines taken from older Jupiter rockets strapped together to make a single large S-I first stage.  The second stage (S-IV) clusters six of the same RL-10 engines used on Centaur (BDB Inon), which gives it a relatively high ISP but low thrust-to-weight ratio.
 
-Launching the Apollo CSM into low orbit is challenging and the dV margins are very tight but it is possible to do in 2.5x scaled planet packs (JNSQ / KSRSS).  More info in the [Launch & Trajectories guide](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Launching-and-Trajectories#saturn-ib)
+Launching the Apollo CSM into low orbit is challenging and the dV margins are very tight but it is possible to do in 2.7x scaled planet packs (JNSQ / KSRSS).  More info in the [Launch & Trajectories guide](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/Launching-and-Trajectories#saturn-ib)
 
 The Saturn IB upgrade replaces the S-IV upper stage with a more powerful S-IVB driven by a single J-2 engine and features 8x advanced aerodynamic fins on the lower stage.  There are a number of proposed upgrades to Saturn IB, including adding a Centaur D third stage (IB-CE), using the uprated HG-3 engine on a stretched second stage (IB-B), strapping on up to 4x UA1205 SRB's (IB-D) as used on Titan IIIE or even UA1207 SRB's on a stretched first stage (INT-11/13/14/15).
 
