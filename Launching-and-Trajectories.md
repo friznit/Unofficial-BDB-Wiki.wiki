@@ -14,9 +14,9 @@ Calculating the exact burn time needed for solid rocket motors is challenging.  
 
 ## Mechjeb Prime Vector Guidance and single burn to orbit
 
-Mechjebs launch settings have an additional option called PVG, which was derived and built upon further on top of real world Atlas Centaur guidance algorithms. PVG was developed for playing at real scale such as Real Solar Solar system but it is usually quite effective at 2.5x/2.7x stock scale for which BDB is optimised.
+Mechjebs Ascent Guidance has an additional option called PVG, which was derived from real world Atlas Centaur guidance algorithms. PVG was developed for playing at real scale such as Real Solar Solar system but it is quite effective at 2.5x/2.7x stock scale, for which BDB is optimised.
 
-Compared to the standard mechjeb ascent mode, which aims to follow a fixed trajectory, PVG dynamically adjusts the trajectory based on the TWR (thrust to weight ratio) of the stages. However it is not an AI and still needs some set up.
+Compared to the standard Mechjeb ascent mode, which aims to follow a fixed trajectory, PVG dynamically adjusts the trajectory based on the thrust to weight ratio (TWR) of the stages. However it is not an AI and still needs some set up.
 
 ### 1. Set desired altitude and inclination
  - Somewhat counter intuitively, the first thing you need to set up is the ``Target Periapsis``. Normally you think of the altitude you are aiming for as an Apoapsis but this field is the periapsis of your final orbit. So for instance if you want to enter into a 90km orbit, set 90 in the ``Target Periapsis`` field. This will send you into a 90km circular orbit
@@ -26,15 +26,15 @@ Compared to the standard mechjeb ascent mode, which aims to follow a fixed traje
 
 This method can be used to launch directly into GTO. Set 100km for Per and GEO altitude as Ap and you will launch into an elliptical transfer orbit.
 
-## 2. Pitch settings
-- ``Booster pitch start`` sets the velocity at which the gravity turn begins (when the rocket begins pitching over). The default value of ``50 m/s`` works well for most craft but you can increase to ``100 m/s`` to be safer if you have trouble with rockets burning up before reaching orbit. 
+## 2. PVG Settings Submenu
 
-Increasing is safer for lower TWR craft as it will start the turn later and decreasing is more efficient for rockets with very high TWR (over 2) at lift off.
+- ``Last Stage`` and ``Early shutoff stage`` define which stages on your launch vehicle stack PVG uses to reach orbit. ``Last Stage`` is the final stage that provides thrust for orbital insertion (even if it's a solid rocket motor). ``Early shutoff stage`` is the final liquid stage in the launch vehicle, and can shut off before full fuel depletion to prevent overshoot or to allow a solid rocket motor to perform the final orbital insertion burn with a precise dV.
+
+- The default setting ``Coast After`` will enable PVG to calculate the optimal time to restart the upper stage engine for the final burn to target Ap. Set the ``Coast Stage`` to the upper stage that is doing the coasting.  If ``Cost Stage`` is unchecked, PVG will do the whole ascent in a single continuous burn. This is closer to most real world rocket launches but can be very inefficient if your upper stage TWR is too high. If you see the upper stage burning radially downwards towards the planet by a large angle at the end of the ascent, then either include a coast stage or use a lower TWR upper stage.
+
+- ``Booster pitch start`` sets the velocity at which the gravity turn begins (when the rocket begins pitching over). The default value of ``50 m/s`` works well for most craft but you can increase to ``100 m/s`` to be safer if you have trouble with rockets burning up before reaching orbit. Increasing is safer for lower TWR craft as it will start the turn later and decreasing is more efficient for rockets with very high TWR (over 2) at lift off.
 
 - ``Booster pitch rate`` controls the maximum rate at which the turn is executed. The default value of ``0.5`` degrees per second generally works well. Special cases are discussed below.
-
-### 3. Coast
-- If you leave ``Omit Coast`` unchecked, PVG will usually burn until the Per is established and then circularise on a second burn. If you check Omit Coast it will do the ascent in a single continuous burn. This is closer to most real world rocket launches. However ``Omit Coast`` can be very inefficient if your upper stage TWR is too high. If you see the upper stage burning radially downwards towards the planet by a large angle at the end of the ascent, then either uncheck omit coast or use a lower TWR upper stage.
 
 ### 4. Other settings
 - The rest of the settings are the same as normal mechjeb ascent. Usually there is no need to limit Q (basically makes MJ throttle down to limit Q or dynamic pressure to the set limit). If you have a very high TWR craft and you feel the need to limit Q, make sure to set ``keep limited throttle over`` to something reasonable like 70% or higher. I find it unnecessary usually although players using FAR might find more use for it.
