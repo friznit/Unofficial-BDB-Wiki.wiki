@@ -18,7 +18,7 @@ Mechjebs Ascent Guidance has an additional option called PVG, which was derived 
 
 Compared to the standard Mechjeb ascent mode, which aims to follow a fixed trajectory, PVG dynamically adjusts the trajectory based on the thrust to weight ratio (TWR) of the stages. However it is not an AI and still needs some set up.
 
-### 1. Set desired altitude and inclination
+### Set desired altitude and inclination
  - Somewhat counter intuitively, the first thing you need to set up is the ``Target Periapsis``. Normally you think of the altitude you are aiming for as an Apoapsis but this field is the periapsis of your final orbit. So for instance if you want to enter into a 90km orbit, set 90 in the ``Target Periapsis`` field. This will send you into a 90km circular orbit
  - For the Ap leave it at 0 if you want to enter a circular orbit. As long as the Ap field is smaller than the Per field, PVG will aim for a circular orbit equal to the Per field.
  - If you want to launch directly into a high orbit, the ``Target Apoapsis`` field becomes quite useful. Rather than setting the ``Target Periapsis`` field high, you leave it at a low figure such as 100km and then enter your desired ``Target Apoapsis`` such as 300km. PVG will then initially raise your altitude to 100km and then when circularising at 100km will contiue to burn until your apoapsis is raised to 300km. So your final orbit at the end of launch guidance will be 100km x 300km. You can then use a relatively small burn to circularise at 300km.
@@ -26,7 +26,7 @@ Compared to the standard Mechjeb ascent mode, which aims to follow a fixed traje
 
 This method can be used to launch directly into GTO. Set 100km for Per and GEO altitude as Ap and you will launch into an elliptical transfer orbit.
 
-## 2. PVG Settings Submenu
+## PVG Settings Submenu
 
 - ``Last Stage`` and ``Early shutoff stage`` define which stages on your launch vehicle stack PVG uses to reach orbit. ``Last Stage`` is the final stage that provides thrust for orbital insertion (even if it's a solid rocket motor). ``Early shutoff stage`` is the final liquid stage in the launch vehicle, and can shut off before full fuel depletion to prevent overshoot or to allow a solid rocket motor to perform the final orbital insertion burn with a precise dV.
 
@@ -36,8 +36,8 @@ This method can be used to launch directly into GTO. Set 100km for Per and GEO a
 
 - ``Booster pitch rate`` controls the maximum rate at which the turn is executed. The default value of ``0.5`` degrees per second generally works well. Special cases are discussed below.
 
-### 4. Other settings
-- The rest of the settings are the same as normal mechjeb ascent. Usually there is no need to limit Q (basically makes MJ throttle down to limit Q or dynamic pressure to the set limit). If you have a very high TWR craft and you feel the need to limit Q, make sure to set ``keep limited throttle over`` to something reasonable like 70% or higher. I find it unnecessary usually although players using FAR might find more use for it.
+### Ascent Settings
+- The rest of the settings are the same as normal Mechjeb ascent. Usually there is no need to limit Q (basically makes MJ throttle down to limit Q or dynamic pressure to the set limit). If you have a very high TWR craft and you feel the need to limit Q, make sure to set ``keep limited throttle over`` to something reasonable like 70% or higher. I find it unnecessary usually although players using FAR might find more use for it.
 
 ## Lofted trajectories
 
