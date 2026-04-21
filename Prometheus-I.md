@@ -6,7 +6,7 @@ Though the real Titan I never orbited anything, this version is quite overpowere
 * Prometheus-I Separation Bottle (x2)
 * Prometheus-I LR9103-133 “Leto” liquid engine
 ### First Stage
-* Prometheus-II 1.875m Stack decoupler
+* Prometheus-I 1.5m Interstage adapter
 * Prometheus-I-1700 Liquid fuel tank
 * Prometheus-I-1200 Liquid fuel tank
 * Prometheus-I LR8703-367 “Perses” liquid engine
