@@ -10,10 +10,8 @@ Though the real Titan I never orbited anything, this version is quite overpowere
 * Prometheus-I-1700 Liquid fuel tank
 * Prometheus-I-1200 Liquid fuel tank
 * Prometheus-I LR8703-367 “Perses” liquid engine
-
 \
-\
-<img width="687" height="1432" alt="Titan I" src="https://github.com/user-attachments/assets/f918116c-7f81-4e29-a5ca-ecc7d3c11533" />
+<img width="640" height="1144" alt="image" src="https://github.com/user-attachments/assets/345f7548-01c8-4cbc-bb6e-a14647abc3e3" />
 \
 \
 ![image](https://user-images.githubusercontent.com/12999059/60458394-6cdb7700-9c36-11e9-9442-ad0da55a33e5.png)
