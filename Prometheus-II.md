@@ -14,18 +14,18 @@ For an historically accurate Gemini-Titan, build the Gemini spacecraft and then 
 * Leo (Gemini) Command Pod (Titan II GLV)
 
 ### Second Stage
-* Prometheus-II fairing base (23G) or -875 low profile stack decoupler (GLV)
+* Prometheus-II Fairing Base (23G) or -875 Low Profile Stack Decoupler (GLV)
 * Prometheus-II 1.875m Structural Adapter (23G)
-* Prometheus-II-1160 Liquid fuel tank
+* Prometheus Second Stage Liquid Fuel Tank (Prometheus II-1160; Bare interstage mount)
 * 4x Titan IIG Control Pack in symmetry below the mid point of the second stage (23G)
-* Prometheus-II LR91-167 “Lelantos” liquid engine
+* Prometheus-II LR91-167 “Lelantos” Liquid Engine (Compact housing)
 * 2x Titan II Velocity Adjustment Motor tucked under the engine mount (Used on the original ICBM, removed for GLV and 23G)
 
 ### First Stage
-* Prometheus-II-875 stack decoupler
-* Prometheus-II-2480 Liquid fuel tank
-* Prometheus-II-1960 Liquid fuel tank
-* Prometheus-II LR87-548 “Pallas” liquid engine
+* Prometheus Vented Interstage (Prometheus II)
+* Prometheus First Stage Upper Liquid Fuel Tank (Prometheus II-2480)
+* Prometheus First Stage Lower Liquid Fuel Tank (Prometheus II-1960)
+* Prometheus LR87-548 “Pallas” liquid engine (Prometheus II Engine Shroud)
 
 ![Titan II GLV Build Guide](https://user-images.githubusercontent.com/12999059/88388695-f06d8600-cdac-11ea-99ff-ab63df6a837b.png)
 
