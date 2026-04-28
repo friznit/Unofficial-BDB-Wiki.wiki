@@ -26,4 +26,4 @@ _Titan IVB with Cassini-Huygens_
 
 ![image](https://user-images.githubusercontent.com/12999059/61072875-20e5ba80-a40c-11e9-913f-cde85eae3842.png)
 
-_Kerbal Koncepts: [Alliant Systems Low Cost Launch System](https://i.imgur.com/Il81lUn.png) / Evolved Expendable Launch Vehicle_
+_Kerbal Koncepts: Alliant Systems Low Cost Launch System / Evolved Expendable Launch Vehicle_
