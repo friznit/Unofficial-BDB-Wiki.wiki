@@ -91,6 +91,7 @@ Titan 34D forms the basis of Commercial Titan III (aka CT-3), which has its own 
 
 
 <img width="800" height="1106" alt="Titan 34D Transtage" src="https://github.com/user-attachments/assets/da93b00e-5279-4c89-9a1e-2dcb7c7fedb2" />
+
 _Titan 34D Transtage_
 
 ![image](https://user-images.githubusercontent.com/12999059/60297069-532ced80-991f-11e9-9b33-ff9576acdf4a.png)
