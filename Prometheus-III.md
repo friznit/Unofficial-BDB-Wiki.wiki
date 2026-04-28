@@ -89,8 +89,8 @@ Titan 34D forms the basis of Commercial Titan III (aka CT-3), which has its own 
 |Titan 34D  | Titan IIIM tanks; LR-87-11 | 2x UA1206 | LR-91-11 | _IUS/Transtage_ |
 |Titan CT-3 | Titan IIIM tanks; LR-87-11 | 2x UA1206 | Titan IV-1400 Tank; LR-91-11 | _TOS/Orbus6_ |
 
-_Titan 34D_
-![image](https://user-images.githubusercontent.com/12999059/59499739-eb42c580-8e8f-11e9-9fc5-e0aae3fd7ed2.png)
+_Titan 34D Transtage_
+<img width="800" height="1106" alt="Titan 34D Transtage" src="https://github.com/user-attachments/assets/da93b00e-5279-4c89-9a1e-2dcb7c7fedb2" />
 
 ![image](https://user-images.githubusercontent.com/12999059/60297069-532ced80-991f-11e9-9b33-ff9576acdf4a.png)
 
