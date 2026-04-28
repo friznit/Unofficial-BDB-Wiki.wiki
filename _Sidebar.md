@@ -1,5 +1,4 @@
 ### Launch Vehicles
-- - - -
 * 0.9375m
    * [Scout](Scout)
    * [Vanguard](Vanguard)
