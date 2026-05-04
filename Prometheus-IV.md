@@ -14,7 +14,7 @@ The Titan IV can launch with either a Centaur T (a modified Centaur G Prime), In
 * Prometheus Vented Interstage (Titan 3 Fairing)
 * Prometheus-S1U First Stage Upper Liquid Fuel Tank (Prometheus-III-3080)
 * Prometheus-S1L First Stage Lower Liquid Fuel Tank (Prometheus-III-2740)
-* Prometheus-IV LR8711-605-A "Astreous" Liquid engine (Titan I Shroud)
+* Prometheus-IV LR8711-605-A "Astreous" Liquid engine (Titan III Shroud)
 ### Boosters (Stage 0)
 * 2x Prometheus SRB-U250 "Selene" Solid Rocket Boosters
 
