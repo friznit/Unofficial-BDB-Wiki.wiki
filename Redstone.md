@@ -19,7 +19,7 @@ Tags: Etoh
 ## Basic Build Guide
 Instructions for how to build the Mercury pod can be found in [Crew Modules](Crew-Modules#Mercury).  Attach the fins to the base of the rocket individually and then match up the paint scheme with the engine mount.  Juno I's spin table functionality requires the Dock Rotate mod.
 
-![Juno](https://github.com/user-attachments/assets/2d29e6c5-8b05-44b8-90db-efbe9b2d4b9d)
+<img width="713" height="800" alt="Jupiter-C_2" src="https://github.com/user-attachments/assets/ba6bfdb8-4b80-46b4-8666-6675a0eaaefd" />
 
 _Juno I (Jupiter-C derived) & Mercury Redstone Launch Vehicle_
 
