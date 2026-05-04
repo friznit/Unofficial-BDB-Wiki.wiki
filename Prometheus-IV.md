@@ -18,7 +18,7 @@ The Titan IV can launch with either a Centaur T (a modified Centaur G Prime), In
 ### Boosters (Stage 0)
 * 2x Prometheus SRB-U250 "Selene" Solid Rocket Boosters
 
-![image](https://user-images.githubusercontent.com/12999059/61550801-5e20fc80-aa4b-11e9-88df-2a93b74f0882.png)
+<img width="800" height="1158" alt="Titan IV" src="https://github.com/user-attachments/assets/52504e2c-d18a-4bf8-aad2-bb0c7f64e5ff" />
 
 ![Titan IVB Centaur T Cassini Huygens](https://user-images.githubusercontent.com/12999059/62795947-d40b0780-bacf-11e9-8b08-5fbbf11db8f6.png)
 
