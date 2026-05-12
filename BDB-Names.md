@@ -17,6 +17,7 @@ If this is all too much for you, there is a Real Names MM patch in BDB Options f
 1. Daleth - Delta is the fourth letter of the greek alphabet. Daleth is the fourth letter of the Hebrew alphabet.
 1. Dioscuri - Another name for the star Castor.
 1. Prometheus - In Greek mythology, Prometheus was one of the Titans, specifically the one who gave man fire. All the Prometheus parts are named after Titans, or phonetic alterations to the names of the Titans after BDB ran out of Titan names.
+1. Navi, Regor, Dnoces - Saturn series engines are a reference to the informal nicknames of stars given by the Apollo 1 crew for navigational purposes, with the names of the astronauts reversed - Navi is Gus Grissom's middle name reversed (Ivan), Regor is Roger Chaffee's first name reversed, Dnoces is in reference to Edward White having second in his full name (Edward H. White II) and also in reference to being the second human to conduct a spacewalk.
 
 ### Crew Modules
 * Hermes = Mercury
